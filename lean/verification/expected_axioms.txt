@@ -35,3 +35,27 @@ TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_sum_sq: propext
 TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_nonneg: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_zero_iff: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_zeroRay_add: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_diag: none
+TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_symm: none
+TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_sq: none
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEnergy_census: none
+TavisRudd.Papers.ConferenceNoiseMetastability.twoByTwo_singular_count: none
+TavisRudd.Papers.ConferenceNoiseMetastability.twoByTwo_singular_per_pair: none
+TavisRudd.Papers.ConferenceNoiseMetastability.twoByThree_injective: none
+TavisRudd.Papers.ConferenceNoiseMetastability.threeByThree_nonsingular: none
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryConfiguration_sixPhaseEnergy: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.sixPhaseEnergy_thirds: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhaseTable_shape: none
+TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_energy: propext
+TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_sixPhaseEnergy: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_distinct: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.petersenAdjacent_degree: none
+TavisRudd.Papers.ConferenceNoiseMetastability.petersenLabel_injective: propext
+TavisRudd.Papers.ConferenceNoiseMetastability.minimumAdjacent_iff_petersen: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.representative_minima_adjacent: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.sixPhaseEnergy_torusSlice: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis: propext
+TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_sizes: none
+TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_eigenpairs: propext
+TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_minors: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_minor: propext

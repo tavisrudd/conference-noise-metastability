@@ -13,6 +13,11 @@ roots = [
   "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts",
   "TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedronData",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
 ]
 

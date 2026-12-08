@@ -10,7 +10,7 @@ digraph manuscript {
   "thm:markov" [fillcolor="#ffffff", tooltip="absent"];
   "thm:mass" [fillcolor="#ffffff", tooltip="absent"];
   "thm:poincare" [fillcolor="#ffffff", tooltip="absent"];
-  "thm:six-census" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:six-census" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:time" [fillcolor="#ffffff", tooltip="absent"];
   "Bovier:capacitary-identity" [shape=note, fillcolor="#eeeeee"];
   "Halmos:two-subspaces" [shape=note, fillcolor="#eeeeee"];

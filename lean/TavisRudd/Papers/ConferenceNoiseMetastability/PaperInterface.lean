@@ -2,6 +2,10 @@ import TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix
 import TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy
 import TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts
 import TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic
+import TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference
+import TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum
+import TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph
+import TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy
 
 /-!
 # Reviewer-facing paper interface
@@ -36,6 +40,14 @@ the edges of `K_5` on the other five labels (switched binary vectors
 form, `Q ≥ 0`, the zero set (the five lines through the permutations of
 `(4, -1, -1, -1, -1)`), and the normal Hessian `100 I` along those lines.
 
+`OrderSixConference`, `DodecahedralGraph`, `DodecahedralSpectrum` and
+`OrderSixEnergy` treat the order-six matrix `C_6`: `C_6^2 = 5 I_6`, the
+energies of the thirty-two binary configurations, the finite block facts of the
+boundary-support argument, twenty three-phase vectors of energy `-6` forming a
+graph isomorphic to `G(10, 2)` under an explicit phase-distance adjacency, an
+eigenvector certificate for the Laplacian of `G(10, 2)`, and the
+sum-of-squares form of the energy on the invariant two-torus.
+
 Scope and trust boundary: the energy statements are the energy bound, the
 eigenspace description of the ground states, and the inclusion of the fifteen
 circles in the ground-state locus, which are parts of the manuscript's
@@ -48,7 +60,10 @@ eigenvalue formula, the general order-`n` statement, and the manuscript's
 analytic and stochastic results are not formalized. The quartic statements are
 the algebraic properties of `Q` used in the uniform quartic comparison lemma;
 the identification of `Q` with the quartic part of the effective energy and
-the two-sided comparison bounds are not formalized. The integer identities are
+the two-sided comparison bounds are not formalized. The order-six statements are
+parts of the manuscript's census theorem; its scheme, degree, Morse and
+saddle statements, and the identification of the adjacency with saddle
+connections are not formalized. The integer identities are
 checked by Lean kernel reduction (`decide`, and `decide +kernel` for
 `W_1^3 = 8 W_1`); the remaining proofs are Mathlib algebra over commutative
 rings, `ℂ` and `ℝ`. No native evaluation, external certificate, or

@@ -21,7 +21,7 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 10 claims; 7 absent; 3 fragmentary; 0 conditional; 0 complete; 36 reviewer terminals, of which 0 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 6 absent; 4 fragmentary; 0 conditional; 0 complete; 60 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`fragment`):** for the order-ten signed symmetric conference
@@ -65,20 +65,37 @@ What Lean certifies:
   effective energy to `Q`, and the comparison inequalities for `U_eff` and `U`
   are proved in the manuscript only.
 
-What Lean does **not** certify (`absent`, 7 of 10 claims):
+- **`thm:six-census` (`fragment`):** for the order-six conference matrix
+  `C_6`: symmetry, zero diagonal and `C_6^2 = 5 I_6`; the thirty-two binary
+  configurations have energies `-5, -3, +3, +5` with multiplicities
+  `6, 10, 10, 6`; the finite block facts of the boundary argument (exactly
+  thirty ordered disjoint `(2, 2)` pairs with `det C_6[T, S] = 0`, two per `S`;
+  every disjoint `(2, 3)` block injective; every disjoint `(3, 3)` block
+  nonsingular); twenty three-phase phase vectors, distinct modulo rotation,
+  each of energy `-6`, forming a graph isomorphic to `G(10, 2)` when two are
+  joined if they differ by a total circular phase change of `2π/3` after the
+  best common rotation, with the manuscript's representative pair an edge; and
+  `E(θ(ψ, φ)) + 6 = 2 (cos ψ - cos φ)^2 + (2 sin φ + 1)^2` on the invariant
+  two-torus. The scheme and its degree `252`, the three-phase and quartic
+  point counts, criticality, Morse indices, global minimality, the saddle
+  energies, the trapping argument, and the identification of this adjacency
+  with the descending saddle connections are proved in the manuscript only.
+  Machinery serving the Section 9 prose rather than a theorem: an eigenvector
+  certificate for the Laplacian of `G(10, 2)`, which with standard linear
+  algebra gives its characteristic polynomial
+  `λ (λ - 5)^4 (λ - 3)^4 (λ - 2)^5 (λ^2 - 6 λ + 4)^3`.
+
+What Lean does **not** certify (`absent`, 6 of 10 claims):
 - **Finite algebraic and combinatorial claims verified only by the
   manuscript and the symbolic/stdlib bundles under `../verification/`:** the exact conductance algebra
-  `g = sqrt(30) pi^4 / 96` and doubled-`K_6` Laplacian spectrum (`thm:cap`),
-  and the order-six conference matrix `C_6`, binary/boundary/saddle census, and
-  `G(10,2)` dodecahedral graph isomorphism (`thm:six-census`).
+  `g = sqrt(30) pi^4 / 96` and doubled-`K_6` Laplacian spectrum (`thm:cap`).
 - **Analytic, geometric, and stochastic-process theorems primary in the
   manuscript:** singular Laplace mass law
   (`thm:mass`), two-sided Dirichlet-form capacity limit (`thm:cap`),
   capacitary first-passage law (`thm:time`), general quartic-junction graph
   principle (`thm:general`), local Poincaré inequality (`thm:poincare`),
   `L^2` resolvent and finite-dimensional Markov-chain convergence
-  (`thm:markov`), and Bézout degree saturation plus 2D gradient-flow trapping
-  (`thm:six-census`).
+  (`thm:markov`).
 
 ## Toolchain
 
@@ -107,6 +124,21 @@ What Lean does **not** certify (`absent`, 7 of 10 claims):
   incidence `junctionIncidence`, the quartic `junctionQuartic`, its pair values
   `pairDefect`, the zero rays `zeroRay`, and the junction identities listed
   above.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference` — the
+  order-six matrix `orderSixConference`, the binary census, and the boundary
+  block facts.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedronData` — generated
+  witness tables (definitions only; generator
+  `verification/generate_dodecahedron_data.py`): the twenty three-phase phase
+  vectors, the map to `G(10, 2)`, and the Laplacian eigenvector families.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum` —
+  `G(10, 2)`, its Laplacian, and the eigenvector certificate.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph` — energies,
+  distinctness and adjacency of the twenty minima, and the isomorphism with
+  `G(10, 2)`.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy` — the real
+  energy `sixPhaseEnergy`, its exact values at phases in `(π/3) ℤ`, and the
+  two-torus identity.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface` — thin
   reviewer-facing aggregate of public paper terminals.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit` —
@@ -127,7 +159,12 @@ which is still checked by the kernel) and depend only on `propext` and
 `Classical.choice`. In `K5Quartic` the incidence identities are kernel
 reductions (`propext`, `Quot.sound`) and the quartic identities are Mathlib
 polynomial algebra over `ℝ` (`propext`, `Classical.choice`, `Quot.sound`).
-There is no
+The order-six finite statements are kernel reductions (`decide`) over the
+listed index sets and the witness tables; their axiom reports range from none
+to `propext`, `Classical.choice`, `Quot.sound` (from core list and arithmetic
+lemmas), and the real-energy statements use Mathlib's values of `cos`. The
+witness tables are generated, but every property used is checked by the
+kernel, so the generator is not trusted. There is no
 `sorry`, no project axiom, and no `native_decide`; the kernel's axiom report
 for every terminal is checked against `verification/expected_axioms.txt`.
 
@@ -140,6 +177,7 @@ graph; it needs no Lean build:
 
 ```text
 python3 lean/verification/check_formal_artifact.py --source-only
+python3 lean/verification/generate_dodecahedron_data.py --check
 ```
 
 The axiom audit builds the package, elaborates the audit module, which runs

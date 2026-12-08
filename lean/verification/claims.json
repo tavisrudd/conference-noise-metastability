@@ -5,7 +5,11 @@
     "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix",
     "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy",
     "TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -144,14 +148,61 @@
     },
     {
       "manuscript_label": "thm:six-census",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "The bihomogeneous (1,1) critical-point scheme in P^5_z x P^5_w for the order-six signed conference matrix C_6, its 30 boundary double points, its 192 reduced interior points, its 132 physical Morse equilibria on T^6/S^1, and the descending saddle graph.",
-      "hypotheses": "Fixed order-six signed conference matrix C_6 with C_6^2 = 5 I_6.",
-      "conclusion": "The scheme is a zero-dimensional complete intersection of Bezout degree 252 = 60 + 32 + 40 + 120; exactly 132 points are physical and all are Morse (20 global minima at E = -6, 30 index-one saddles at E = -sqrt(13 + 16 sqrt(2)), 32 binary equilibria, 20 maxima, 30 index-four saddles); and the descending saddle connections form the dodecahedral graph G(10,2).",
-      "cautions": "Absent from Lean. Proved in Appendix A using Bezout degree saturation, an invariant 2-torus sum-of-squares argument, and the exact symbolic bundle six-mode-dodecahedron (with independent stdlib rational/combinatorial replay).",
-      "statement_digest": "8de3a0b9749e66d8437afa6c1ce9f643cce1138c075fa4d42aa39e8d3d5e86ff"
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_diag",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_symm",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderSixConference_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEnergy_census",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.twoByTwo_singular_count",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.twoByTwo_singular_per_pair",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.twoByThree_injective",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.threeByThree_nonsingular",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryConfiguration_sixPhaseEnergy",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.sixPhaseEnergy_thirds",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhaseTable_shape",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_energy",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_sixPhaseEnergy",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.minimumPhase_distinct",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.petersenAdjacent_degree",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.petersenLabel_injective",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.minimumAdjacent_iff_petersen",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.representative_minima_adjacent",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.sixPhaseEnergy_torusSlice"
+      ],
+      "objects": "The order-six conference matrix orderSixConference; the 32 binary configurations with z_0 = 1; disjoint index sets S, T of Fin 6 and the blocks C_6[T, S]; the Kuramoto energy sixPhaseEnergy theta = -(1/2) sum C_jk cos(theta_k - theta_j); twenty three-phase phase vectors (minimumPhaseTable, witness data) with the shift-distance adjacency; the generalized Petersen graph G(10, 2) (petersenAdjacent); and the two-torus slice theta(psi, phi) = (psi, pi/2, pi - psi, -pi/2, phi, -phi).",
+      "hypotheses": "Explicit finite definitions; phases in units of pi/3 bounded by 6 for sixPhaseEnergy_thirds; psi, phi arbitrary reals.",
+      "conclusion": "C_6 symmetric with zero diagonal and C_6^2 = 5 I_6; the 32 binary configurations have energies -5, -3, +3, +5 with multiplicities 6, 10, 10, 6; exactly 30 ordered pairs of disjoint 2-sets (S, T) have det C_6[T, S] = 0, two per S; every disjoint (2,3) block has a nonzero 2x2 minor and every disjoint (3,3) block is nonsingular; the twenty listed three-phase vectors are distinct modulo rotation and have energy -6; with adjacency 'total circular phase change 2 pi/3 after the best common rotation' they form a graph isomorphic to G(10, 2), in which the manuscript's representative pair of minima is an edge; and E(theta(psi, phi)) + 6 = 2 (cos psi - cos phi)^2 + (2 sin phi + 1)^2.",
+      "cautions": "Fragment. Not formalized: the projective scheme, its zero-dimensionality and Bezout degree 252, the boundary scheme lengths, the 40 three-phase and 120 quartic points, reducedness, the deduction from the finite block facts to the boundary classification, criticality and Morse indices, global minimality of -6, the saddle energies -sqrt(13 + 16 sqrt 2), the invariance of the two-torus and the trapping argument, and the identification of the Lean adjacency with the descending saddle connections (the minima list is generated as the orbit of the representative minimum under the signed automorphisms of C_6; the group action is not formalized). The 20 phase vectors and the isomorphism are witness data from lean/verification/generate_dodecahedron_data.py; every property stated is kernel-checked.",
+      "statement_digest": "8de3a0b9749e66d8437afa6c1ce9f643cce1138c075fa4d42aa39e8d3d5e86ff",
+      "terminal_digest": "6e677117d955ef535522931485bb742008837186759c0b514c7b7a713c695796"
     }
   ],
-  "machinery": []
+  "machinery": [
+    {
+      "declaration": "TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis",
+      "reason": "Certifies the Laplacian spectrum of G(10, 2): integer and Z[sqrt 5] eigenvector families for 0, 2, 3, 5, 3 + sqrt 5 with nonzero minors, giving (by standard linear algebra, not formalized) the characteristic polynomial lambda (lambda - 5)^4 (lambda - 3)^4 (lambda - 2)^5 (lambda^2 - 6 lambda + 4)^3 used in the Section 9 prose (eq:sixgap), which is outside a theorem environment.",
+      "terminal_digest": "9bf7af16a3b139f7ae299413d9fd5a769ba2eb73ad79ddbcd2e249fc2c5e3fe9"
+    },
+    {
+      "declaration": "TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_sizes",
+      "reason": "Certifies the Laplacian spectrum of G(10, 2): integer and Z[sqrt 5] eigenvector families for 0, 2, 3, 5, 3 + sqrt 5 with nonzero minors, giving (by standard linear algebra, not formalized) the characteristic polynomial lambda (lambda - 5)^4 (lambda - 3)^4 (lambda - 2)^5 (lambda^2 - 6 lambda + 4)^3 used in the Section 9 prose (eq:sixgap), which is outside a theorem environment.",
+      "terminal_digest": "1a40faedbe4c9b375eff52b49858013de88117a319668508f65fead1bc93dc6d"
+    },
+    {
+      "declaration": "TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_eigenpairs",
+      "reason": "Certifies the Laplacian spectrum of G(10, 2): integer and Z[sqrt 5] eigenvector families for 0, 2, 3, 5, 3 + sqrt 5 with nonzero minors, giving (by standard linear algebra, not formalized) the characteristic polynomial lambda (lambda - 5)^4 (lambda - 3)^4 (lambda - 2)^5 (lambda^2 - 6 lambda + 4)^3 used in the Section 9 prose (eq:sixgap), which is outside a theorem environment.",
+      "terminal_digest": "a14696c95519863be273617e2e51670801cd93c7b8a30144625329c5fd1620a2"
+    },
+    {
+      "declaration": "TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_minors",
+      "reason": "Certifies the Laplacian spectrum of G(10, 2): integer and Z[sqrt 5] eigenvector families for 0, 2, 3, 5, 3 + sqrt 5 with nonzero minors, giving (by standard linear algebra, not formalized) the characteristic polynomial lambda (lambda - 5)^4 (lambda - 3)^4 (lambda - 2)^5 (lambda^2 - 6 lambda + 4)^3 used in the Section 9 prose (eq:sixgap), which is outside a theorem environment.",
+      "terminal_digest": "4bbea2a87413cd4148df9ef6fe6b35bd17531aad4d63db5632110925f0e2c6a8"
+    },
+    {
+      "declaration": "TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_minor",
+      "reason": "Certifies the Laplacian spectrum of G(10, 2): integer and Z[sqrt 5] eigenvector families for 0, 2, 3, 5, 3 + sqrt 5 with nonzero minors, giving (by standard linear algebra, not formalized) the characteristic polynomial lambda (lambda - 5)^4 (lambda - 3)^4 (lambda - 2)^5 (lambda^2 - 6 lambda + 4)^3 used in the Section 9 prose (eq:sixgap), which is outside a theorem environment.",
+      "terminal_digest": "87b16e43407f3d5fdcd160fbfa16cc84bde2dab637d618d466b0ea09f54f716e"
+    }
+  ]
 }
