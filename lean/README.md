@@ -21,7 +21,7 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 10 claims; 6 absent; 4 fragmentary; 0 conditional; 0 complete; 60 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 68 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`fragment`):** for the order-ten signed symmetric conference
@@ -85,17 +85,32 @@ What Lean certifies:
   algebra gives its characteristic polynomial
   `λ (λ - 5)^4 (λ - 3)^4 (λ - 2)^5 (λ^2 - 6 λ + 4)^3`.
 
-What Lean does **not** certify (`absent`, 6 of 10 claims):
+- **`thm:time` (`fragment`):** the limit arithmetic of the first-passage law,
+  for abstract real functions of `ε`: if `T Cap = N`,
+  `massA ≤ N ≤ massA + rest`, `massA / ε^{7/2} → K w`, `rest / ε^{7/2} → 0` and
+  `Cap / ε^5 → G > 0`, then `ε^{3/2} T → K w / G` (and `K / (10 g)` when ten
+  arcs of conductance `g` meet at the vertex). The diffusion, hitting time,
+  capacity and measure are not defined in Lean; the capacitary identity and
+  the mass and capacity asymptotics that make these premises true are proved
+  in the manuscript only. The label is `fragment`, not `conditional_deduction`,
+  because the Lean conclusion concerns an abstract `T`, not the hitting time.
+- **`thm:markov` (`fragment`):** the six-state limit chain
+  `(Q a)_i = (1/m_i) ∑_j c_{ij} (a_j - a_i)`: its Dirichlet form,
+  reversibility, invariant law `π ∝ m`, invertibility of `λ - Q` for `λ > 0`,
+  and at `V = 0` the semigroup `mean(a) + e^{-12 g t / K}(a - mean(a))` with
+  stationary autocorrelation `1/6 + (5/6) e^{-12 g t / K}`. The resolvent
+  convergence in `L^2(μ_{ε,V})` and the finite-dimensional distribution limit
+  are proved in the manuscript only.
+
+What Lean does **not** certify (`absent`, 4 of 10 claims):
 - **Finite algebraic and combinatorial claims verified only by the
   manuscript and the symbolic/stdlib bundles under `../verification/`:** the exact conductance algebra
   `g = sqrt(30) pi^4 / 96` and doubled-`K_6` Laplacian spectrum (`thm:cap`).
 - **Analytic, geometric, and stochastic-process theorems primary in the
   manuscript:** singular Laplace mass law
   (`thm:mass`), two-sided Dirichlet-form capacity limit (`thm:cap`),
-  capacitary first-passage law (`thm:time`), general quartic-junction graph
-  principle (`thm:general`), local Poincaré inequality (`thm:poincare`),
-  `L^2` resolvent and finite-dimensional Markov-chain convergence
-  (`thm:markov`).
+  general quartic-junction graph principle (`thm:general`), and local
+  Poincaré inequality (`thm:poincare`).
 
 ## Toolchain
 
@@ -139,6 +154,9 @@ What Lean does **not** certify (`absent`, 6 of 10 claims):
 - `TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy` — the real
   energy `sixPhaseEnergy`, its exact values at phases in `(π/3) ℤ`, and the
   two-torus identity.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain` — the
+  first-passage limit arithmetic and the six-state chain `chainGenerator`,
+  its resolvent map, and the symmetric semigroup at `V = 0`.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface` — thin
   reviewer-facing aggregate of public paper terminals.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit` —

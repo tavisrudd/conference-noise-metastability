@@ -18,6 +18,7 @@ roots = [
   "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph",
   "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum",
   "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
 ]
 

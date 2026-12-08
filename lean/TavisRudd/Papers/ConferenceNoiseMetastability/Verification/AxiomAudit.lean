@@ -67,3 +67,11 @@ Prints the Lean axiom dependencies of every public terminal exported by
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_eigenpairs
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_minors
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_minor
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit_symmetric
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_dirichlet
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_selfAdjoint
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_stationary
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.chainResolvent_bijective
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_kolmogorov
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_autocorrelation

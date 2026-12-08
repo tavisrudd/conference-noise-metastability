@@ -7,11 +7,11 @@ digraph manuscript {
   "thm:cap" [fillcolor="#ffffff", tooltip="absent"];
   "thm:general" [fillcolor="#ffffff", tooltip="absent"];
   "thm:graph" [fillcolor="#fde8c8", tooltip="fragment"];
-  "thm:markov" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:markov" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:mass" [fillcolor="#ffffff", tooltip="absent"];
   "thm:poincare" [fillcolor="#ffffff", tooltip="absent"];
   "thm:six-census" [fillcolor="#fde8c8", tooltip="fragment"];
-  "thm:time" [fillcolor="#ffffff", tooltip="absent"];
+  "thm:time" [fillcolor="#fde8c8", tooltip="fragment"];
   "Bovier:capacitary-identity" [shape=note, fillcolor="#eeeeee"];
   "Halmos:two-subspaces" [shape=note, fillcolor="#eeeeee"];
   "six-mode-dodecahedron" [shape=note, fillcolor="#eeeeee"];

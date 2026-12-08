@@ -59,3 +59,11 @@ TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_sizes: none
 TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_eigenpairs: propext
 TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_eigenbasis_minors: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.laplacian_golden_minor: propext
+TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit_symmetric: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_dirichlet: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_selfAdjoint: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_stationary: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.chainResolvent_bijective: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_kolmogorov: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_autocorrelation: propext, Classical.choice, Quot.sound

@@ -9,7 +9,8 @@
     "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference",
     "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum",
     "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -108,13 +109,17 @@
     },
     {
       "manuscript_label": "thm:time",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "The reversible diffusion with generator L_{eps,V}, the hitting time tau_B of B = union_{j != i} A_j^delta, and the capacitary boundary starting law nu_{A,B} = e_{A,B} / cap(A,B) on partial A_i^delta.",
-      "hypotheses": "delta > 0 is fixed sufficiently small and V is smooth.",
-      "conclusion": "lim_{eps -> 0+} eps^{3/2} E_{nu_{A,B}}[tau_B] = K e^{-V(s_i)} / sum_{e ni i} g_{e,delta,V}, with the sequential limit delta -> 0+ replacing g_{e,delta,V} by g_{e,V} (giving K/(10 g) at V = 0).",
-      "cautions": "Absent from Lean. Proved in the manuscript from thm:mass, thm:cap, and the capacitary Green identity; applies to the capacitary starting law nu_{A,B}, not pointwise deterministic starts.",
-      "statement_digest": "229757b218e26d464bafc9d88dd2564a53de0d65c0df94d1456b6e8e17e506df"
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.firstPassage_limit_symmetric"
+      ],
+      "objects": "Arbitrary real functions T, N, Cap, massA, rest of the noise strength eps, and real constants K, w, G (or g); no diffusion, measure, capacity or hitting time is defined.",
+      "hypotheses": "For all eps > 0: T(eps) Cap(eps) = N(eps) and massA(eps) <= N(eps) <= massA(eps) + rest(eps); as eps -> 0+: massA/eps^{7/2} -> K w, rest/eps^{7/2} -> 0, Cap/eps^5 -> G with G > 0 (symmetric case: w = 1 and G = sum of ten conductances g > 0).",
+      "conclusion": "eps^{3/2} T(eps) -> K w / G as eps -> 0+; in the symmetric case the limit is K/(10 g).",
+      "cautions": "Fragment, not conditional_deduction: the diffusion, the capacitary starting law, the hitting time, the capacity and the Gibbs measure do not exist in the package, so the Lean conclusion is about an abstract function T rather than E_nu tau_B (a row whose objects are absent from the package is a fragment). The theorem is the limit arithmetic of the manuscript's proof: with T = E_nu tau_B, Cap = cap(A,B), N = int h e^{-U/eps - V}, massA = mass of A, rest = mass outside the six balls, w = e^{-V(s_i)} and G = sum of truncated conductances at s_i, the premises are Bovier's capacitary identity, 0 <= h <= 1 with h = 1 on A and h = 0 on B, and the asymptotics of thm:mass and thm:cap; all of these, and the sequential limit delta -> 0, are proved in the manuscript only.",
+      "statement_digest": "229757b218e26d464bafc9d88dd2564a53de0d65c0df94d1456b6e8e17e506df",
+      "terminal_digest": "71b05390e07bf01dbad9c09409715a30404a0c489c6acc878bcd4ba31bb467c6"
     },
     {
       "manuscript_label": "thm:general",
@@ -138,13 +143,21 @@
     },
     {
       "manuscript_label": "thm:markov",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "The sped-up order-ten diffusion X_{eps^{-3/2} t}^eps started from mu_{eps,V}, the valley indicator pi_delta, the resolvent f_{eps,delta} = (lambda - eps^{-3/2} L_{eps,V})^{-1} g_delta, and the six-state reversible Markov chain with generator Q.",
-      "hypotheses": "lambda > 0, g in R^6, and eps -> 0+ followed by delta -> 0+.",
-      "conclusion": "The resolvent f_{eps,delta} converges in L^2(mu_{eps,V}) to a_{pi_delta} where a = (lambda - Q)^{-1} g, and every finite-dimensional distribution of pi_delta(X_{eps^{-3/2} t}^eps) converges to that of the stationary six-state Markov chain with generator Q.",
-      "cautions": "Absent from Lean. Proved analytically in the manuscript from thm:mass, thm:cap, thm:poincare, Stone--Weierstrass, and the spectral theorem; Skorokhod path-space tightness and coupled delta = delta_eps -> 0 remain open.",
-      "statement_digest": "92edc69d00a1210f6d8b03132fa81a6f4783065ab8f53435de137e3db9c1d6ef"
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_dirichlet",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_selfAdjoint",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_stationary",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.chainResolvent_bijective",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_kolmogorov",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_autocorrelation"
+      ],
+      "objects": "The six-state generator (Q a)_i = (1/m_i) sum_j c_ij (a_j - a_i) on R^6 (chainGenerator) with weights m and conductances c; the resolvent map a -> lambda a - Q a; at V = 0 the weights K, conductances 2g between distinct states, and the explicit semigroup (P_t a)_i = mean(a) + e^{-12 g t/K}(a_i - mean(a)).",
+      "hypotheses": "m_i nonzero (positive for invertibility), c symmetric (nonnegative for invertibility), lambda > 0.",
+      "conclusion": "sum_i m_i b_i (Q a)_i = -(1/2) sum_ij c_ij (a_j - a_i)(b_j - b_i); Q self-adjoint in L^2(m); sum_i m_i (Q a)_i = 0 (pi proportional to m is invariant); lambda - Q is bijective on R^6; at V = 0, P_0 = I and d/dt P_t = Q P_t, and sum_i (1/6)(P_t e_i)_i = 1/6 + (5/6) e^{-12 g t/K}.",
+      "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
+      "statement_digest": "92edc69d00a1210f6d8b03132fa81a6f4783065ab8f53435de137e3db9c1d6ef",
+      "terminal_digest": "ab84f4520514a301588c635a3986432fa817c081024c88078b028de08c2d6078"
     },
     {
       "manuscript_label": "thm:six-census",

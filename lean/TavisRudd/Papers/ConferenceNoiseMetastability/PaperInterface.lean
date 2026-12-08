@@ -6,6 +6,7 @@ import TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixConference
 import TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum
 import TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph
 import TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy
+import TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain
 
 /-!
 # Reviewer-facing paper interface
@@ -48,6 +49,13 @@ graph isomorphic to `G(10, 2)` under an explicit phase-distance adjacency, an
 eigenvector certificate for the Laplacian of `G(10, 2)`, and the
 sum-of-squares form of the energy on the invariant two-torus.
 
+`FiniteChain` proves the limit arithmetic of the first-passage law from typed
+premises on abstract functions of `ε` (capacitary identity, mass sandwich, mass
+and capacity asymptotics), and the finite facts about the six-state limit
+chain: its Dirichlet form, reversibility, invariant law, invertibility of
+`λ - Q` for `λ > 0`, and at `V = 0` its semigroup and stationary
+autocorrelation `1/6 + (5/6) e^{-12 g t / K}`.
+
 Scope and trust boundary: the energy statements are the energy bound, the
 eigenspace description of the ground states, and the inclusion of the fifteen
 circles in the ground-state locus, which are parts of the manuscript's
@@ -63,7 +71,10 @@ the identification of `Q` with the quartic part of the effective energy and
 the two-sided comparison bounds are not formalized. The order-six statements are
 parts of the manuscript's census theorem; its scheme, degree, Morse and
 saddle statements, and the identification of the adjacency with saddle
-connections are not formalized. The integer identities are
+connections are not formalized. The diffusion, its hitting times and
+capacities, and the resolvent and finite-dimensional distribution limits are
+not formalized; they enter `FiniteChain` only through the premises of its
+theorems. The integer identities are
 checked by Lean kernel reduction (`decide`, and `decide +kernel` for
 `W_1^3 = 8 W_1`); the remaining proofs are Mathlib algebra over commutative
 rings, `ℂ` and `ℝ`. No native evaluation, external certificate, or

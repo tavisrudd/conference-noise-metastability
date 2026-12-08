@@ -224,7 +224,8 @@ Fix a vertex $i$ and set $A=A_i^\delta$, $B=\bigcup_{j\ne i}A_j^\delta$. Let $h$
 where $\D_{\varepsilon,V}(h,f)$ is the polarized form. By the maximum principle $e_{A,B}\ge0$, and its total mass is $\operatorname{cap}(A,B)=\D_{\varepsilon,V}(h)$. Set $\nu_{A,B}=e_{A,B}/\operatorname{cap}(A,B)$. This is the capacitary boundary starting law, not a point mass at $s_i$ or the stationary distribution conditioned on $A$.
 
 \begin{theorem}[Barrierless first-passage law]\label{thm:time}%
-\coverage{absent}%
+\coverage{fragment}%
+\lean{firstPassage_limit, firstPassage_limit_symmetric}%
 \uses{thm:cap}%
 For the diffusion \eqref{eq:generator}, with $\tau_B$ the hitting time of $B$,
 \begin{equation}\label{eq:time}
@@ -367,7 +368,8 @@ Write $\mathcal E_\delta=\bigcup_{i=1}^6\widetilde A_i^\delta$, $\widetilde m_i=
 acting on $\R^6$ with invariant distribution $\pi$.
 
 \begin{theorem}[Resolvent and finite-dimensional Markov-chain convergence]\label{thm:markov}%
-\coverage{absent}%
+\coverage{fragment}%
+\lean{chainGenerator_dirichlet, chainGenerator_selfAdjoint, chainGenerator_stationary, chainResolvent_bijective, symmetricSemigroup_kolmogorov, symmetricSemigroup_autocorrelation}%
 For the order-ten diffusion \eqref{eq:generator}, fix any $\lambda>0$ and $g=(g_1,\ldots,g_6)\in\R^6$, extended to $g_\delta(x)=g_i$ on $\widetilde A_i^\delta$ and $0$ on $\mathcal E_\delta^c$. Let $f_{\varepsilon,\delta}=(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})^{-1}g_\delta$ and $a=(\lambda-Q)^{-1}g\in\R^6$. Then
 \begin{equation}\label{eq:resolvent}
  \lim_{\delta\downarrow0}\limsup_{\varepsilon\downarrow0}\bigl\|f_{\varepsilon,\delta}-a_{\pi_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0,
