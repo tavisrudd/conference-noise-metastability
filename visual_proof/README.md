@@ -7,5 +7,7 @@ to *Noise Chooses Six States: Barrierless Metastability in a Conference Network*
 The two-dimensional quartic slice shown is a coordinate section, not a
 projection of the full four-dimensional sublevel geometry. The mean hitting
 time applies to the capacitary boundary starting law and the stated order of
-limits; full trace-process convergence remains open. The figures illustrate,
-but do not replace, the analytic estimates in `../main.tex`.
+limits; Section 8 of `../main.tex` establishes the local Poincaré inequality
+and finite-dimensional Markov-chain convergence (Skorokhod tightness and
+deterministic starts remain open). The figures illustrate, but do not replace,
+the analytic estimates in `../main.tex`.
