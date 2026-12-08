@@ -21,7 +21,7 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 10 claims; 9 absent; 1 fragmentary; 0 conditional; 0 complete; 16 reviewer terminals, of which 0 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 7 absent; 3 fragmentary; 0 conditional; 0 complete; 36 reviewer terminals, of which 0 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`fragment`):** for the order-ten signed symmetric conference
@@ -40,19 +40,39 @@ What Lean certifies:
   common phase times a circle point), the fact that distinct circles meet only
   at the six binary vertices, and the doubled-`K_6` topology with first Betti
   number `25` are proved in the manuscript only.
+- **`thm:bridge` (`fragment`):** the order-ten instance of the algebraic core.
+  For each of the thirty ordered pairs `a ≠ b`, switch `C` by `s_a`, cut
+  `Fin 10` into the agreement set `S = {k : s_a(k) = s_b(k)}` and its
+  complement, and write `W_0` and `W_1` for the block-diagonal and
+  off-diagonal parts and `G = W_1^2 = diag(R R^T, R^T R)`. Lean proves
+  `|S| = 4`, `W_0 W_1 + W_1 W_0 = 0`, `W_0^2 + W_1^2 = 9 I`, `W_1^3 = 8 W_1`,
+  `G^2 = 8 G`, `tr G = 48`, `tr_S G = 24`, and
+  `(W_0 + c W_1)^2 = 9 I - (1 - c^2) G`, in particular
+  `W(cos 2τ)^2 = 9 I - sin^2(2τ) G`. The deduction `k = 3`,
+  `h_1 = h_2 = h_3 = 8/9` from these identities, the identification of the
+  Hessian of the energy with `3 I - W(cos 2τ)`, the eigenvalue formula, the
+  transverse volume `w(τ)`, and the general order-`n` statement are proved in
+  the manuscript only.
+- **`lem:comparison` (`fragment`):** at each binary vertex `s_i`, the ten
+  coordinates are the edges of `K_5` on the other five labels
+  (`s_i s_j = 2 M_{·, j} - 1`, `M^T M = 3 I_5 + J_5`). For the junction quartic
+  `Q(u) = (13 p_2^2 - 20 p_4) / 8` on `∑_a u_a = 0`: an explicit
+  sum-of-squares form, `Q ≥ 0`, `Q(u) = 0` exactly on the five lines through
+  the permutations of `(4, -1, -1, -1, -1)`, and the expansion
+  `Q(zeroRay a + s v) = 50 s^2 p_2(v) + 10 s^3 p_3(v) + s^4 Q(v)` on the normal
+  space, so the normal Hessian is `100 I`. The two-sided bound
+  `c ‖x‖^2 dist(x, L)^2 ≤ q(x) ≤ C ‖x‖^2 dist(x, L)^2`, the expansion of the
+  effective energy to `Q`, and the comparison inequalities for `U_eff` and `U`
+  are proved in the manuscript only.
 
-What Lean does **not** certify (`absent`, 9 of 10 claims):
+What Lean does **not** certify (`absent`, 7 of 10 claims):
 - **Finite algebraic and combinatorial claims verified only by the
-  manuscript and the symbolic/stdlib bundles under `../verification/`:** the 15
-  pair-cut `4 + 6` blocks and optical eigenvalues `h_1 = h_2 = h_3 = 8/9`
-  (`thm:bridge`), the `K_5` incidence quartic `Q(u)` and its transverse Hessian
-  `100 I` (`lem:comparison`), the exact conductance algebra
+  manuscript and the symbolic/stdlib bundles under `../verification/`:** the exact conductance algebra
   `g = sqrt(30) pi^4 / 96` and doubled-`K_6` Laplacian spectrum (`thm:cap`),
   and the order-six conference matrix `C_6`, binary/boundary/saddle census, and
   `G(10,2)` dodecahedral graph isomorphism (`thm:six-census`).
 - **Analytic, geometric, and stochastic-process theorems primary in the
-  manuscript:** the general optical-dynamical identity (`thm:bridge`), uniform
-  quartic comparison (`lem:comparison`), singular Laplace mass law
+  manuscript:** singular Laplace mass law
   (`thm:mass`), two-sided Dirichlet-form capacity limit (`thm:cap`),
   capacitary first-passage law (`thm:time`), general quartic-junction graph
   principle (`thm:general`), local Poincaré inequality (`thm:poincare`),
@@ -79,6 +99,14 @@ What Lean does **not** certify (`absent`, 9 of 10 claims):
   commutative ring); the Kuramoto energy `phaseEnergy`, the matrix
   `negativeProjection`, the circle points `quadratureCircle`, and the energy
   theorems listed above.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts` — the switched
+  matrices, cuts and parts `W_0`, `W_1`, `G` for each ordered pair of binary
+  eigenvectors, the coupled matrix `switchedCoupling`, and the pair-cut
+  identities listed above.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic` — the junction
+  incidence `junctionIncidence`, the quartic `junctionQuartic`, its pair values
+  `pairDefect`, the zero rays `zeroRay`, and the junction identities listed
+  above.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface` — thin
   reviewer-facing aggregate of public paper terminals.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit` —
@@ -91,7 +119,15 @@ in `GroundStateEnergy`, are proved by Lean kernel reduction (`decide`) over
 the finite index sets `Fin 10` and `Fin 6`; each `OrderTenMatrix` theorem
 depends only on `propext` and `Quot.sound`. The theorems of
 `GroundStateEnergy` combine those identities with Mathlib algebra over `ℂ` and
-`ℝ` and depend on `propext`, `Classical.choice`, and `Quot.sound`. There is no
+`ℝ` and depend on `propext`, `Classical.choice`, and `Quot.sound`. The integer
+pair-cut identities in `PairCuts` are proved by kernel reduction over
+`Fin 6 × Fin 10 × Fin 10` (`decide`; `W_1^3 = 8 W_1` by `decide +kernel`,
+which is still checked by the kernel) and depend only on `propext` and
+`Quot.sound`; its matrix statements use Mathlib algebra and also depend on
+`Classical.choice`. In `K5Quartic` the incidence identities are kernel
+reductions (`propext`, `Quot.sound`) and the quartic identities are Mathlib
+polynomial algebra over `ℝ` (`propext`, `Classical.choice`, `Quot.sound`).
+There is no
 `sorry`, no project axiom, and no `native_decide`; the kernel's axiom report
 for every terminal is checked against `verification/expected_axioms.txt`.
 

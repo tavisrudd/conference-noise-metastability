@@ -63,7 +63,8 @@ The two nonzero real difference spans are perpendicular lines in $\C$. Each list
 
 \section{Transmission eigenvalues are relaxation eigenvalues}\label{sec:bridge}
 \begin{theorem}[General optical--dynamical identity]\label{thm:bridge}%
-\coverage{absent}%
+\coverage{fragment}%
+\lean{agreementSet_card, cutParts_anticommute, cutParts_sq_add_sq, cutOffDiagonalPart_symm, cutOffDiagonalPart_mul_cutGram, cutGram_trace, cutMatrices_anticommute, cutMatrices_sq_add_sq, cutOffDiagonalMatrix_cube, cutGramMatrix_sq, switchedCoupling_mul_self, switchedCoupling_cos_two_mul_sq}%
 Let $s,t$ be two nonproportional binary $+\ell$ eigenvectors of a real symmetric conference matrix of order $n$. Switch by $s$ and partition the coordinates into agreement and disagreement sets $S,T$. In block form write $\widehat C=\left(\begin{smallmatrix}A&R\\R^\top&B\end{smallmatrix}\right)$. Let $h_1,\ldots,h_k\in(0,1]$ be the positive eigenvalues of $RR^\top/\ell^2$. The full Hessian of $E$ at $z=s\cos\tau+i t\sin\tau$ has eigenvalues
 \begin{equation}\label{eq:rates}
  \lambda_j^\pm=\ell\bigl(1\pm\sqrt{1-h_j\sin^2(2\tau)}\bigr),\qquad 1\le j\le k,
@@ -108,7 +109,8 @@ This shows $\Q\ge0$. Equality holds iff $u_a u_b$ is additive in $a,b$. Mixed di
 Because $\Q$ vanishes on lines, a pointwise Taylor expansion does not by itself justify a singular Laplace integral.
 
 \begin{lemma}[Uniform quartic comparison]\label{lem:comparison}%
-\coverage{absent}%
+\coverage{fragment}%
+\lean{switched_binaryEigenstate_eq, junctionIncidence_row, junctionIncidence_rows_distinct, junctionIncidence_gram, junctionQuartic_eq_sum_sq, junctionQuartic_nonneg, junctionQuartic_eq_zero_iff, junctionQuartic_zeroRay_add}%
 Put $q(x)=\Q(u)$ for $x=Mu$ and let $\mathcal L$ be the union of the five zero lines. There exist positive constants $c,C$ such that
 \[
  c\|x\|^2\operatorname{dist}(x,\mathcal L)^2\le q(x)\le C\|x\|^2\operatorname{dist}(x,\mathcal L)^2.

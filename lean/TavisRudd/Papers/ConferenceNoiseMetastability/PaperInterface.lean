@@ -1,5 +1,7 @@
 import TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix
 import TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy
+import TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts
+import TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic
 
 /-!
 # Reviewer-facing paper interface
@@ -19,13 +21,36 @@ for the Kuramoto energy `E(z) = -(1/2) Re (z^* C z)` on vectors
 that `E(z) = -15` exactly when `C z = 3 z`; and that every point
 `s_a cos τ + i s_b sin τ` of a quadrature circle is such a minimizer.
 
-Scope and trust boundary: these are the energy bound, the eigenspace
-description of the ground states, and the inclusion of the fifteen circles in
-the ground-state locus, which are parts of the manuscript's ground-state graph
-theorem. The converse classification of ground states, the intersection
-pattern of the circles, and the graph topology are not formalized, nor are the
-manuscript's analytic and stochastic results. The integer identities are
-checked by Lean kernel reduction (`decide`); the remaining proofs are Mathlib
-algebra over `ℂ` and `ℝ`. No native evaluation, external certificate, or
+`PairCuts` treats, for each of the thirty ordered pairs `a ≠ b`, the matrix
+switched by `s_a` and its cut into the agreement set `S` (four elements) and
+its complement. With `W_0` its block-diagonal part, `W_1` its off-diagonal
+part and `G = W_1^2 = diag(R R^T, R^T R)`, it proves `W_0 W_1 + W_1 W_0 = 0`,
+`W_0^2 + W_1^2 = 9 I`, `W_1^3 = 8 W_1`, `G^2 = 8 G`, the traces `tr G = 48`
+and `tr_S G = 24`, and `(W_0 + c W_1)^2 = 9 I - (1 - c^2) G`, in particular
+`W(cos 2τ)^2 = 9 I - sin^2(2τ) G`.
+
+`K5Quartic` identifies, at each binary vertex `s_i`, the ten coordinates with
+the edges of `K_5` on the other five labels (switched binary vectors
+`2 M_{·, j} - 1`, `M^T M = 3 I_5 + J_5`), and proves for the junction quartic
+`Q(u) = (13 p_2^2 - 20 p_4) / 8` on `∑_a u_a = 0` an explicit sum-of-squares
+form, `Q ≥ 0`, the zero set (the five lines through the permutations of
+`(4, -1, -1, -1, -1)`), and the normal Hessian `100 I` along those lines.
+
+Scope and trust boundary: the energy statements are the energy bound, the
+eigenspace description of the ground states, and the inclusion of the fifteen
+circles in the ground-state locus, which are parts of the manuscript's
+ground-state graph theorem. The converse classification of ground states, the
+intersection pattern of the circles, and the graph topology are not
+formalized. The pair-cut statements are the order-ten instance of the
+algebraic core of the manuscript's optical-dynamical identity; the Hessian of
+the energy, the deduction of the optical eigenvalues `h_j = 8/9`, the
+eigenvalue formula, the general order-`n` statement, and the manuscript's
+analytic and stochastic results are not formalized. The quartic statements are
+the algebraic properties of `Q` used in the uniform quartic comparison lemma;
+the identification of `Q` with the quartic part of the effective energy and
+the two-sided comparison bounds are not formalized. The integer identities are
+checked by Lean kernel reduction (`decide`, and `decide +kernel` for
+`W_1^3 = 8 W_1`); the remaining proofs are Mathlib algebra over commutative
+rings, `ℂ` and `ℝ`. No native evaluation, external certificate, or
 project axiom is used.
 -/

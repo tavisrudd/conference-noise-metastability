@@ -2,8 +2,8 @@ digraph manuscript {
   rankdir=BT;
   node [shape=box, style=filled, fontname="Helvetica", fontsize=10];
   edge [fontname="Helvetica", fontsize=8];
-  "lem:comparison" [fillcolor="#ffffff", tooltip="absent"];
-  "thm:bridge" [fillcolor="#ffffff", tooltip="absent"];
+  "lem:comparison" [fillcolor="#fde8c8", tooltip="fragment"];
+  "thm:bridge" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:cap" [fillcolor="#ffffff", tooltip="absent"];
   "thm:general" [fillcolor="#ffffff", tooltip="absent"];
   "thm:graph" [fillcolor="#fde8c8", tooltip="fragment"];

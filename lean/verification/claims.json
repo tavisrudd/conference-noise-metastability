@@ -3,7 +3,9 @@
   "reviewer_module": "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
   "reviewer_modules": [
     "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.PairCuts",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.K5Quartic"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -38,23 +40,47 @@
     },
     {
       "manuscript_label": "thm:bridge",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "Two nonproportional binary +ell eigenvectors s, t of a real symmetric conference matrix C of order n, the switched block matrix C_hat with off-diagonal cut block R, the positive eigenvalues h_1, ..., h_k of R R^T / ell^2, and the Hessian of E along the quadrature circle z = s cos(tau) + i t sin(tau).",
-      "hypotheses": "C is a real symmetric order-n conference matrix (C^2 = ell^2 I), s and t are nonproportional binary +ell eigenvectors, and (for the volume formula) k = n/2 - 2 with sin(2 tau) != 0.",
-      "conclusion": "The full Hessian eigenvalues along the arc are ell(1 +/- sqrt(1 - h_j sin^2(2 tau))) together with 0 and 2 ell each of multiplicity n/2 - k, and for k = n/2 - 2 the transverse Gaussian volume per unit arc length is w(tau) = (2 pi)^{(n-2)/2} / (2 ell^{k+1} sqrt(prod h_j) |sin(2 tau)|^k).",
-      "cautions": "Absent from Lean. Proved in the manuscript using Halmos two-projection block reduction.",
-      "statement_digest": "07c093efd58d4e2440ea26580de7488a0a6cb5025068967932ce6c7a64e2ecae"
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.agreementSet_card",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutParts_anticommute",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutParts_sq_add_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalPart_symm",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalPart_mul_cutGram",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutGram_trace",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutMatrices_anticommute",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutMatrices_sq_add_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalMatrix_cube",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.cutGramMatrix_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.switchedCoupling_mul_self",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.switchedCoupling_cos_two_mul_sq"
+      ],
+      "objects": "For an ordered pair a != b in Fin 6: the order-ten conference matrix switched by binaryEigenstate a (switchedConference), the agreement set S = {k : s_a k = s_b k} (agrees) and its complement T, the block-diagonal part W_0 = A + B (cutDiagonalPart, cutDiagonalMatrix), the off-diagonal part W_1 with blocks R, R^T (cutOffDiagonalPart, cutOffDiagonalMatrix), G = W_1^2 = diag(R R^T, R^T R) (cutGram), and the coupled matrix W(c) = W_0 + c W_1 (switchedCoupling).",
+      "hypotheses": "a, b : Fin 6 with a != b (all thirty ordered pairs); c ranges over an arbitrary commutative ring, tau over the reals.",
+      "conclusion": "|S| = 4; W_0 W_1 + W_1 W_0 = 0; W_0^2 + W_1^2 = 9 I; W_1 = W_1^T; W_1^3 = 8 W_1 and G^2 = 8 G; tr G = 48 and the trace of G over S is 24; W(c)^2 = 9 I - (1 - c^2) G; and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G.",
+      "cautions": "Fragment: order-ten instance of the algebraic core only. For every ordered pair a != b of the six binary +3 eigenvectors of the order-ten conference matrix, Lean proves (kernel decide) |S| = 4, W_0 W_1 + W_1 W_0 = 0, W_0^2 + W_1^2 = 9 I, W_1 symmetric, W_1^3 = 8 W_1, tr G = 48 and tr_S G = 24 for G = W_1^2 = diag(R R^T, R^T R), and (Mathlib) W(c)^2 = 9 I - (1 - c^2) G over every commutative ring and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G over the reals, with G^2 = 8 G. Not formalized: the general order-n theorem; the Hessian of E and its identification with 3 I - W(cos 2 tau) after switching; the deduction k = 3, h_j = 8/9 from G^2 = 8 G and the traces; the eigenvalue formula ell(1 +/- sqrt(1 - h_j sin^2(2 tau))) with multiplicities; and the transverse Gaussian volume w(tau). The general statement is proved in the manuscript via Halmos two-projection block reduction.",
+      "statement_digest": "07c093efd58d4e2440ea26580de7488a0a6cb5025068967932ce6c7a64e2ecae",
+      "terminal_digest": "7e94daeb761c3423ce982b87456d4dba53c79291510087a8b474ce293f033c6b"
     },
     {
       "manuscript_label": "lem:comparison",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "The K_5 incidence quartic q(x) = Q(u) on the 4-dimensional slow kernel ker D^2 U(s_i), the union L of the five ground-state lines, the locally minimized effective potential U_eff(x) = U(x + y(x)), and the full potential U(x + y(x) + Y) in sheared vertex coordinates.",
-      "hypotheses": "x lies in a sufficiently small neighborhood of 0 in ker D^2 U(s_i) and Y lies in the 5-dimensional fast subspace im P_-.",
-      "conclusion": "q(x) is uniformly comparable to ||x||^2 dist(x, L)^2, U_eff(x) = q(x)(1 + O(|x|^2)) uniformly near 0, and U(x + y(x) + Y) >= c'(q(x) + |Y|^2) on a sufficiently small vertex neighborhood.",
-      "cautions": "Absent from Lean. Proved in the manuscript; the symbolic bundle ten-mode-metastability independently checks Q(u) and the transverse Hessian 100 I on the null ray.",
-      "statement_digest": "332f297a0003824a6e4d8c62e216e785578287014f46662278ff93bd94f2660e"
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.switched_binaryEigenstate_eq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_row",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_rows_distinct",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_gram",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_sum_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_nonneg",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_zero_iff",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_zeroRay_add"
+      ],
+      "objects": "At each binary vertex s_i: the K_5 incidence matrix M (junctionIncidence) on the ten coordinates and the five other labels; the junction quartic Q(u) = (13 p_2^2 - 20 p_4)/8 on u : Fin 5 -> R (junctionQuartic), the pair values pairDefect, and the zero rays zeroRay a = permutations of (4,-1,-1,-1,-1).",
+      "hypotheses": "i ranges over Fin 6 and labels j, j' over the five labels other than i; for the quartic statements sum_a u_a = 0, and for the expansion v_a = 0 and sum_k v_k = 0.",
+      "conclusion": "s_i s_j = 2 M_{.,j} - 1; each coordinate is incident to i and exactly two other labels, with distinct coordinates giving distinct pairs; M^T M = 3 I_5 + J_5; Q(u) = (3/2) sum over ordered pairs a != b of pairDefect(u,a,b)^2; Q(u) >= 0; Q(u) = 0 iff u = t zeroRay a for some a, t; Q(zeroRay a + s v) = 50 s^2 p_2(v) + 10 s^3 p_3(v) + s^4 Q(v), so the normal Hessian at each zero ray is 100 I.",
+      "cautions": "Fragment. Lean proves the qualitative content of the first comparison clause (q >= 0 with zero set exactly the five lines L, stated in the u coordinates where x = Mu) and the nondegenerate normal Hessian 100 I used in its proof, together with the K_5 incidence identification. Not formalized: the identification of pairDefect with P_- b, the two-sided bound c ||x||^2 dist(x,L)^2 <= q(x) <= C ||x||^2 dist(x,L)^2 (homogeneity, symmetry, compactness), U_eff(x) = q(x)(1 + O(|x|^2)), the degree-four expansion U_eff(Mu) = Q(u) + O(||u||^6), and the comparison inequality for U(x + y(x) + Y); those are proved in the manuscript.",
+      "statement_digest": "332f297a0003824a6e4d8c62e216e785578287014f46662278ff93bd94f2660e",
+      "terminal_digest": "bcc9ed1c6e0149398bf8de7e04dc7f0042dad7d3995c866f7445df272926ecbc"
     },
     {
       "manuscript_label": "thm:mass",

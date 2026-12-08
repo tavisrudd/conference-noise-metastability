@@ -15,3 +15,23 @@ TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_eq_neg_fifteen_iff: pr
 TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_normSq: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_quadratureCircle: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_quadratureCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.agreementSet_card: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutParts_anticommute: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutParts_sq_add_sq: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalPart_symm: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalPart_mul_cutGram: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutGram_trace: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutMatrices_anticommute: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutMatrices_sq_add_sq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutOffDiagonalMatrix_cube: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.cutGramMatrix_sq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.switchedCoupling_mul_self: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.switchedCoupling_cos_two_mul_sq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.switched_binaryEigenstate_eq: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_row: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_rows_distinct: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionIncidence_gram: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_sum_sq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_nonneg: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_eq_zero_iff: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.junctionQuartic_zeroRay_add: propext, Classical.choice, Quot.sound
