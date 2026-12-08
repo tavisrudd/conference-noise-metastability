@@ -1,4 +1,4 @@
-# Noise Chooses Six States: Barrierless Metastability in a Conference Network
+# Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24986561-blue.svg)](https://doi.org/10.5281/zenodo.24986561) · Originally published 2026-12-08 ([10.5281/zenodo.24986562](https://doi.org/10.5281/zenodo.24986562))
 
@@ -47,7 +47,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *Noise Chooses Six States: Barrierless Metastability in a Conference Network*, December 2026, DOI [10.5281/zenodo.24986561](https://doi.org/10.5281/zenodo.24986561). The repository is `tavisrudd/conference-noise-metastability` on GitHub.
+Tavis Rudd, *Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators*, December 2026, DOI [10.5281/zenodo.24986561](https://doi.org/10.5281/zenodo.24986561). The repository is `tavisrudd/conference-noise-metastability` on GitHub.
 
 ## License
 

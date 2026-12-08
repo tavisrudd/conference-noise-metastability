@@ -1,7 +1,7 @@
 # Visual companion
 
 Four-page visual companion (`noise_visual_proof.tex`, `noise_visual_proof.pdf`)
-to *Noise Chooses Six States: Barrierless Metastability in a Conference Network*
+to *Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators*
 (`../main.tex`). Rebuild from the parent paper directory with `make visual`.
 
 The two-dimensional quartic slice shown is a coordinate section, not a

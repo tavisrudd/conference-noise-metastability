@@ -1,8 +1,8 @@
 # Lean companion for `conference-noise-metastability`
 
 Paper-local Lean 4 package for the finite algebraic and combinatorial
-identities underlying *Noise Chooses Six States: Barrierless Metastability in a
-Conference Network*.
+identities underlying *Noise Chooses Six States: Barrierless Switching of Ten
+Kuramoto Oscillators*.
 
 ## Toolchain
 
