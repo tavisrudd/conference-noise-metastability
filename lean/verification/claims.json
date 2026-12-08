@@ -2,7 +2,8 @@
   "schema": "conference-noise-metastability-lean-claims-v1",
   "reviewer_module": "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
   "reviewer_modules": [
-    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -16,14 +17,24 @@
         "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_sq",
         "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_mul_binaryEigenstate",
         "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_gram",
-        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_outer"
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_outer",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.sumFin10_eq_sum",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.sumFin6_eq_sum",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mul_self",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_binaryEigenstate",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_add_fifteen_eq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.neg_fifteen_le_phaseEnergy",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_eq_neg_fifteen_iff",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_normSq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_quadratureCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_quadratureCircle"
       ],
-      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid) and its six binary +3 eigenstates binaryEigenstate indexed by Fin 6 and Fin 10.",
-      "hypotheses": "None beyond the explicit finite definitions on Fin 10 and Fin 6.",
-      "conclusion": "orderTenConference has zero diagonal, is symmetric, satisfies C^2 = 9 I_10, has each column of binaryEigenstate as a +3 eigenvector, and the six eigenstates satisfy V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C.",
-      "cautions": "Fragment. Lean proves the finite integer matrix identities for C and its six binary +3 eigenstates (including the simplex Gram identity V^T V = 12 I_6 - 2 J_6 and the outer-product identity V V^T = 6 I_10 + 2 C). It does not formalize the unit-modulus classification of all ground states on T^10/S^1, the 15 quadrature circles, or the topological identification of M with the doubled complete graph K_6 of Betti number 25; those remain proved in the manuscript.",
+      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid), its six binary +3 eigenstates binaryEigenstate, the same matrix over a commutative ring (orderTenConferenceMatrix), the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) of z : Fin 10 -> C, the matrix negativeProjection P_- = (I - C/3)/2, and the quadrature-circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau.",
+      "hypotheses": "Explicit finite definitions on Fin 10 and Fin 6; for the energy statements, every coordinate of z has modulus one (normSq (z k) = 1); a, b range over all of Fin 6 and tau over all reals.",
+      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15.",
+      "cautions": "Fragment. Lean proves that the minimum energy over unit-modulus vectors is -15, that its minimizers are exactly the unit-modulus +3 eigenvectors, and that each of the fifteen quadrature circles lies in the ground-state locus (the inclusion half and the energy value of the theorem). It does not formalize the converse classification (every ground state is a common phase times a quadrature-circle point), the quotient by common phase, the fact that distinct circles meet only at the six binary vertices, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
       "statement_digest": "bd77c8e3f998ee40997390c60e788e9b37204f3f642b5a78249b84c75349cead",
-      "terminal_digest": "a533be85d02cef92ae4c493bedec63f39298406c6d66394fe62d76cbe31c36fd"
+      "terminal_digest": "9bc37be42051c5f329bcda0cfee7931a53053a74a41265e562ef9e0fb50fa4cd"
     },
     {
       "manuscript_label": "thm:bridge",

@@ -5,3 +5,13 @@ TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_sq: propext, Qu
 TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_mul_binaryEigenstate: propext, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_gram: propext, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_outer: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.sumFin10_eq_sum: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.sumFin6_eq_sum: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mul_self: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_binaryEigenstate: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_add_fifteen_eq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.neg_fifteen_le_phaseEnergy: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_eq_neg_fifteen_iff: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_normSq: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_quadratureCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_quadratureCircle: propext, Classical.choice, Quot.sound

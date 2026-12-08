@@ -10,6 +10,7 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 name = "ConferenceNoiseMetastability"
 roots = [
   "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateEnergy",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
 ]
 
