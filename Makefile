@@ -6,14 +6,17 @@ PDFLATEX ?= $(TEXSHELL) pdflatex -interaction=nonstopmode -halt-on-error
 UV ?= uv
 SOURCE := main.tex
 
-.PHONY: all check verify verify-sources verify-diagnostics manuscript illustrated visual clean
+.PHONY: all check verify verify-formal verify-sources verify-diagnostics manuscript illustrated visual clean
 
-all: verify manuscript illustrated visual
+all: verify verify-formal manuscript illustrated visual
 
-check: verify verify-sources manuscript
+check: verify verify-formal verify-sources manuscript
 
 verify:
 	python3 verification/verify.py --check
+
+verify-formal:
+	python3 lean/verification/check_formal_artifact.py --source-only
 
 verify-sources:
 	$(UV) run --frozen python verification/evidence/ten_mode_metastability.py --check

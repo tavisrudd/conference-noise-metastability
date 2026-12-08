@@ -30,7 +30,7 @@ For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the fr
 | Ground-state graph (§2), optical–dynamical bridge (§3), uniform quartic comparison & Gibbs limit (§4), two-sided capacity limit (§5), capacitary hitting time & one-sided spectral upper bound (§6), general quartic-junction theorem (§7), local Poincaré inequality & Markov-chain convergence (§8), projective degree-252 properness & 2D sum-of-squares torus (Appendix A) | proved in the manuscript | reading |
 | Illustrative QMC estimate of $K \approx 122.87$–$122.89$ and 1000-start local search at $n = 10$ | non-load-bearing numerical diagnostics only | `make verify-diagnostics` |
 | Byte-reproducible manuscript & visual companion PDFs | pinned Nix TeX toolchain (`SOURCE_DATE_EPOCH=1767225600`) | `make manuscript visual` |
-| Paper-local Lean 4 companion (`lean/`, pinned `v4.36.0`) | base definitions (`OrderTenMatrix.lean`) | `lean/README.md` |
+| Lean 4 companion (`lean/`, Lean `v4.36.0`): integer matrix identities for the order-10 matrix and its six binary eigenstates ($C_{ii}=0$, $C=C^\top$, $C^2=9I$, $CV=3V$, $V^\top V=12I_6-2J_6$, $VV^\top=6I_{10}+2C$) | kernel-checked by exhaustive finite reduction; axioms `propext`, `Quot.sound`. Partial: these are the setup identities of §2; no theorem statement of the paper is formalized | `lean/README.md` |
 
 ## Acknowledgments
 

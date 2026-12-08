@@ -9,5 +9,12 @@ rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
 [[lean_lib]]
 name = "ConferenceNoiseMetastability"
 roots = [
-  "ConferenceNoiseMetastability.OrderTenMatrix",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
+]
+
+[[lean_lib]]
+name = "ConferenceNoiseMetastabilityVerification"
+roots = [
+  "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
 ]

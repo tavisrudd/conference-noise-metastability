@@ -1,0 +1,7 @@
+# Fully qualified terminal: exact kernel-reported axiom list
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_diag: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_symm: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_sq: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_mul_binaryEigenstate: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_gram: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_outer: propext, Quot.sound

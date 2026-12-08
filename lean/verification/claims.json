@@ -1,0 +1,120 @@
+{
+  "schema": "conference-noise-metastability-lean-claims-v1",
+  "reviewer_module": "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
+  "reviewer_modules": [
+    "TavisRudd.Papers.ConferenceNoiseMetastability.OrderTenMatrix"
+  ],
+  "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
+  "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
+  "claims": [
+    {
+      "manuscript_label": "thm:graph",
+      "coverage": "fragment",
+      "declarations": [
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_diag",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_symm",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_sq",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_mul_binaryEigenstate",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_gram",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_outer"
+      ],
+      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid) and its six binary +3 eigenstates binaryEigenstate indexed by Fin 6 and Fin 10.",
+      "hypotheses": "None beyond the explicit finite definitions on Fin 10 and Fin 6.",
+      "conclusion": "orderTenConference has zero diagonal, is symmetric, satisfies C^2 = 9 I_10, has each column of binaryEigenstate as a +3 eigenvector, and the six eigenstates satisfy V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C.",
+      "cautions": "Fragment. Lean proves the finite integer matrix identities for C and its six binary +3 eigenstates (including the simplex Gram identity V^T V = 12 I_6 - 2 J_6 and the outer-product identity V V^T = 6 I_10 + 2 C). It does not formalize the unit-modulus classification of all ground states on T^10/S^1, the 15 quadrature circles, or the topological identification of M with the doubled complete graph K_6 of Betti number 25; those remain proved in the manuscript.",
+      "statement_digest": "bd77c8e3f998ee40997390c60e788e9b37204f3f642b5a78249b84c75349cead",
+      "terminal_digest": "a533be85d02cef92ae4c493bedec63f39298406c6d66394fe62d76cbe31c36fd"
+    },
+    {
+      "manuscript_label": "thm:bridge",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Two nonproportional binary +ell eigenvectors s, t of a real symmetric conference matrix C of order n, the switched block matrix C_hat with off-diagonal cut block R, the positive eigenvalues h_1, ..., h_k of R R^T / ell^2, and the Hessian of E along the quadrature circle z = s cos(tau) + i t sin(tau).",
+      "hypotheses": "C is a real symmetric order-n conference matrix (C^2 = ell^2 I), s and t are nonproportional binary +ell eigenvectors, and (for the volume formula) k = n/2 - 2 with sin(2 tau) != 0.",
+      "conclusion": "The full Hessian eigenvalues along the arc are ell(1 +/- sqrt(1 - h_j sin^2(2 tau))) together with 0 and 2 ell each of multiplicity n/2 - k, and for k = n/2 - 2 the transverse Gaussian volume per unit arc length is w(tau) = (2 pi)^{(n-2)/2} / (2 ell^{k+1} sqrt(prod h_j) |sin(2 tau)|^k).",
+      "cautions": "Absent from Lean. Proved in the manuscript using Halmos two-projection block reduction.",
+      "statement_digest": "07c093efd58d4e2440ea26580de7488a0a6cb5025068967932ce6c7a64e2ecae"
+    },
+    {
+      "manuscript_label": "lem:comparison",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The K_5 incidence quartic q(x) = Q(u) on the 4-dimensional slow kernel ker D^2 U(s_i), the union L of the five ground-state lines, the locally minimized effective potential U_eff(x) = U(x + y(x)), and the full potential U(x + y(x) + Y) in sheared vertex coordinates.",
+      "hypotheses": "x lies in a sufficiently small neighborhood of 0 in ker D^2 U(s_i) and Y lies in the 5-dimensional fast subspace im P_-.",
+      "conclusion": "q(x) is uniformly comparable to ||x||^2 dist(x, L)^2, U_eff(x) = q(x)(1 + O(|x|^2)) uniformly near 0, and U(x + y(x) + Y) >= c'(q(x) + |Y|^2) on a sufficiently small vertex neighborhood.",
+      "cautions": "Absent from Lean. Proved in the manuscript; the symbolic bundle ten-mode-metastability independently checks Q(u) and the transverse Hessian 100 I on the null ray.",
+      "statement_digest": "332f297a0003824a6e4d8c62e216e785578287014f46662278ff93bd94f2660e"
+    },
+    {
+      "manuscript_label": "thm:mass",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The partition function Z_{eps,V}, the reversible Gibbs probability measure mu_{eps,V} on T^10/S^1, the finite vertex-mass constant K, and the rescaled local coordinates and energy defect U/eps.",
+      "hypotheses": "V is a fixed smooth real function on T^10/S^1 and eps -> 0+.",
+      "conclusion": "Z_{eps,V} ~ K eps^{7/2} sum_{i=1}^6 e^{-V(s_i)}, mu_{eps,V} converges weakly to the weighted sum of point masses at the six binary states, conditional rescaled vertex coordinates converge in law to the product quartic-Gaussian law, and U/eps converges in law to Gamma(7/2, 1).",
+      "cautions": "Absent from Lean. Proved analytically in the manuscript from thm:graph and lem:comparison via dominated convergence.",
+      "statement_digest": "ea2b20ee81fb9f2ab93dda9846c812fdc867a82ab75dc6b74db4290aa620037a"
+    },
+    {
+      "manuscript_label": "thm:cap",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed boundary values a in R^6 on disjoint small balls A_i^delta around the six binary vertices, and the truncated and full arc conductances g_{e,delta,V} and g_{e,V}.",
+      "hypotheses": "delta > 0 is fixed sufficiently small, V is smooth, and a in R^6.",
+      "conclusion": "lim_{eps -> 0+} eps^{-5} C_{eps,V}^delta(a) = sum_{e=ij} g_{e,delta,V}(a_i - a_j)^2, the sequential limit delta -> 0+ replaces g_{e,delta,V} by g_{e,V}, and at V = 0 every full arc has exact conductance g = sqrt(30) pi^4 / 96.",
+      "cautions": "Absent from Lean. Proved analytically in the manuscript via upper test functions and weak H^1 compactness on disjoint tubular charts; the symbolic bundle ten-mode-metastability checks the closed-form evaluation of g.",
+      "statement_digest": "7c8ff1bc06cd982de6c96626584331a6ef8bc8279bb70928068b9a965d0ba31e"
+    },
+    {
+      "manuscript_label": "thm:time",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The reversible diffusion with generator L_{eps,V}, the hitting time tau_B of B = union_{j != i} A_j^delta, and the capacitary boundary starting law nu_{A,B} = e_{A,B} / cap(A,B) on partial A_i^delta.",
+      "hypotheses": "delta > 0 is fixed sufficiently small and V is smooth.",
+      "conclusion": "lim_{eps -> 0+} eps^{3/2} E_{nu_{A,B}}[tau_B] = K e^{-V(s_i)} / sum_{e ni i} g_{e,delta,V}, with the sequential limit delta -> 0+ replacing g_{e,delta,V} by g_{e,V} (giving K/(10 g) at V = 0).",
+      "cautions": "Absent from Lean. Proved in the manuscript from thm:mass, thm:cap, and the capacitary Green identity; applies to the capacitary starting law nu_{A,B}, not pointwise deterministic starts.",
+      "statement_digest": "229757b218e26d464bafc9d88dd2564a53de0d65c0df94d1456b6e8e17e506df"
+    },
+    {
+      "manuscript_label": "thm:general",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "A smooth nonnegative potential U on a compact flat N-torus whose zero set M is a finite graph of embedded geodesic arcs meeting at quartically singular vertices of common kernel dimension d > 2 and fast dimension f = N - d.",
+      "hypotheses": "Positive normal Hessian along every open arc, incident arcs occupying whole line germs L_i at each vertex, U_{eff,i}(x) = q_i(x) + O(|x|^5) with nonnegative homogeneous quartic q_i vanishing precisely on L_i with positive normal spherical Hessian, and smooth perturbation V.",
+      "conclusion": "Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), capacity scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}.",
+      "cautions": "Absent from Lean. Proved analytically in the manuscript by generalizing lem:comparison, thm:mass, thm:cap, and thm:time.",
+      "statement_digest": "ccaddc1127ba20a6ab587a1ed16d896a2c61e2d297ab47ccd4a5bfec44008424"
+    },
+    {
+      "manuscript_label": "thm:poincare",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The sheared junction cylinder A_tilde_i^delta = {|x| <= delta, |y - y_i(x)| <= delta_f}, the conditioned Gibbs measure mu_i^{eps,delta}, and the local Dirichlet form D_{eps,V}(f; A_tilde_i^delta).",
+      "hypotheses": "Hypotheses of thm:general (in particular d > 2), with delta in (0, delta_0] and eps in (0, c_0 delta^4].",
+      "conclusion": "Var_{mu_i^{eps,delta}}(f) <= C (delta^2 / eps) D_{eps,V}(f; A_tilde_i^delta) / Z_i^{eps,delta} for all f in H^1(A_tilde_i^delta), giving local Neumann spectral gap at least c eps / delta^2.",
+      "cautions": "Absent from Lean. Proved analytically in the manuscript via fast-variable Bakry--Emery conditioning, core/horn/off-horn decomposition, 1D Muckenhoupt Hardy inequalities, and overlap gluing.",
+      "statement_digest": "cbbf42d033841787fe87e4a302f1b5b1f3a914ae288de67f3aecf1ed52e9b43c"
+    },
+    {
+      "manuscript_label": "thm:markov",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The sped-up order-ten diffusion X_{eps^{-3/2} t}^eps started from mu_{eps,V}, the valley indicator pi_delta, the resolvent f_{eps,delta} = (lambda - eps^{-3/2} L_{eps,V})^{-1} g_delta, and the six-state reversible Markov chain with generator Q.",
+      "hypotheses": "lambda > 0, g in R^6, and eps -> 0+ followed by delta -> 0+.",
+      "conclusion": "The resolvent f_{eps,delta} converges in L^2(mu_{eps,V}) to a_{pi_delta} where a = (lambda - Q)^{-1} g, and every finite-dimensional distribution of pi_delta(X_{eps^{-3/2} t}^eps) converges to that of the stationary six-state Markov chain with generator Q.",
+      "cautions": "Absent from Lean. Proved analytically in the manuscript from thm:mass, thm:cap, thm:poincare, Stone--Weierstrass, and the spectral theorem; Skorokhod path-space tightness and coupled delta = delta_eps -> 0 remain open.",
+      "statement_digest": "92edc69d00a1210f6d8b03132fa81a6f4783065ab8f53435de137e3db9c1d6ef"
+    },
+    {
+      "manuscript_label": "thm:six-census",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The bihomogeneous (1,1) critical-point scheme in P^5_z x P^5_w for the order-six signed conference matrix C_6, its 30 boundary double points, its 192 reduced interior points, its 132 physical Morse equilibria on T^6/S^1, and the descending saddle graph.",
+      "hypotheses": "Fixed order-six signed conference matrix C_6 with C_6^2 = 5 I_6.",
+      "conclusion": "The scheme is a zero-dimensional complete intersection of Bezout degree 252 = 60 + 32 + 40 + 120; exactly 132 points are physical and all are Morse (20 global minima at E = -6, 30 index-one saddles at E = -sqrt(13 + 16 sqrt(2)), 32 binary equilibria, 20 maxima, 30 index-four saddles); and the descending saddle connections form the dodecahedral graph G(10,2).",
+      "cautions": "Absent from Lean. Proved in Appendix A using Bezout degree saturation, an invariant 2-torus sum-of-squares argument, and the exact symbolic bundle six-mode-dodecahedron (with independent stdlib rational/combinatorial replay).",
+      "statement_digest": "8de3a0b9749e66d8437afa6c1ce9f643cce1138c075fa4d42aa39e8d3d5e86ff"
+    }
+  ],
+  "machinery": []
+}
