@@ -1,0 +1,35 @@
+export SOURCE_DATE_EPOCH = 1767225600
+export FORCE_SOURCE_DATE = 1
+
+TEXSHELL ?= nix develop .\#manuscript --command
+PDFLATEX ?= $(TEXSHELL) pdflatex -interaction=nonstopmode -halt-on-error
+UV ?= uv
+SOURCE := main.tex
+
+.PHONY: all check verify verify-sources verify-diagnostics manuscript visual clean
+
+all: verify manuscript
+
+check: verify verify-sources manuscript
+
+verify:
+	python3 verification/verify.py --check
+
+verify-sources:
+	$(UV) run --frozen python verification/evidence/ten_mode_metastability.py --check
+	python3 verification/evidence/ten_mode_metastability_replay.py
+	$(UV) run --frozen python verification/evidence/six_mode_dodecahedron.py --check
+	python3 verification/evidence/six_mode_dodecahedron_replay.py
+
+verify-diagnostics:
+	$(UV) run --frozen python verification/evidence/numerical_diagnostics.py
+
+manuscript:
+	$(PDFLATEX) $(SOURCE)
+	$(PDFLATEX) $(SOURCE)
+
+visual:
+	cd visual_proof && $(PDFLATEX) noise_visual_proof.tex && $(PDFLATEX) noise_visual_proof.tex
+
+clean:
+	rm -f main.aux main.log main.out main.toc visual_proof/noise_visual_proof.aux visual_proof/noise_visual_proof.log visual_proof/noise_visual_proof.out

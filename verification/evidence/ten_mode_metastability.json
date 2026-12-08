@@ -1,0 +1,506 @@
+{
+  "arc_geometry": {
+    "arc_length_exact": "2*sqrt(15)*pi/5",
+    "conductance_decimal_12": "5.55762046515",
+    "conductance_exact": "sqrt(30)*pi**4/96",
+    "resistance_exact": "16*sqrt(30)/(5*pi**4)",
+    "sin_cubed_integral_0_to_pi_over_2": "2/3"
+  },
+  "binary_eigenstates": {
+    "columns": [
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "count": 6,
+    "eigenvalue": 3,
+    "gram_matrix": "12*I_6 - 2*J_6",
+    "outer_product": "6*I_10 + 2*C",
+    "signed_row_label_count": 20
+  },
+  "bundle": "ten_mode_metastability",
+  "conference_matrix": {
+    "entries": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "order": 10,
+    "square_scalar": 9
+  },
+  "conventions": {
+    "diffusion_generator": "eps * Delta - grad(U + eps * V) . grad",
+    "energy_shift": "U = E + 15, E = -1/2 z^* C z",
+    "measure": "quotient Riemannian volume on T^9 = T^10 / S^1"
+  },
+  "k5_quartic": {
+    "M_entries": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "M_gram": "3*I_5 + J_5",
+    "null_ray": [
+      4,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "quartic_formula": "(13*(sum u_i^2)^2 - 20*sum u_i^4)/8",
+    "quartic_matches_projected_square": true,
+    "transverse_hessian_scalar_on_null_ray": 100
+  },
+  "pair_cuts": [
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        0,
+        1
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        0,
+        2
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        0,
+        3
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        0,
+        4
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        0,
+        5
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        1,
+        2
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        1,
+        3
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        1,
+        4
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        1,
+        5
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        2,
+        3
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        2,
+        4
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        2,
+        5
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        3,
+        4
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        3,
+        5
+      ],
+      "quotient_speed_squared": "48/5"
+    },
+    {
+      "agree_size": 4,
+      "disagree_size": 6,
+      "eigenvalues_RRT_over_9": {
+        "0": 1,
+        "8/9": 3
+      },
+      "pair": [
+        4,
+        5
+      ],
+      "quotient_speed_squared": "48/5"
+    }
+  ],
+  "schema_version": 1,
+  "trust_boundary": "Exact SymPy symbolic verification of matrix, cut-spectrum, quartic, Hessian, and scalar integral identities. Analytic Laplace, capacity, and first-passage limits are proved in the manuscript."
+}

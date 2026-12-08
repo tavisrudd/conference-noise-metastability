@@ -1,0 +1,47 @@
+# Noise Chooses Six States: Barrierless Metastability in a Conference Network
+
+Tavis Rudd · December 2026
+
+[Manuscript (PDF)](main.pdf) · [TeX source](main.tex) · [Visual companion (PDF)](visual_proof/noise_visual_proof.pdf) · [Verification guide](verification/README.md)
+
+**We prove that arbitrarily weak isotropic noise concentrates the invariant measure of ten identical phase oscillators with signed conference couplings on six binary configurations, even though the ground-state locus is a connected graph of fifteen circles (thirty geodesic arcs) joining those six states.**
+
+The partition function is asymptotic to an explicit constant times $\varepsilon^{7/2}$, governed by a uniform quartic normal form at the singular junctions. We prove a two-sided Dirichlet-energy limit on the doubled complete graph $K_6$, obtaining the exact full-arc conductance $g = \sqrt{30}\,\pi^4 / 96$ in unnormalized units and a polynomial mean first-passage time of order $\varepsilon^{-3/2}$ for the capacitary boundary starting law. Every result persists under an arbitrary smooth energy perturbation of size $\varepsilon$, with explicit vertex weights and edge resistances. A general local theorem identifies when a network of quartically singular ground-state curves exhibits this entropic selection ($d > 2$ soft modes). By contrast, the six-oscillator conference network has isolated Morse minima forming a dodecahedral saddle graph and an exponential Arrhenius timescale. Both transverse relaxation along a ground-state arc and its stochastic resistance are determined by optical cut eigenvalues. The full trace-process Markov-chain limit for ten oscillators remains open.
+
+## Method
+
+For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the frustrated phase energy $E(\theta) = -\frac{1}{2}z^* C z$ ($z_j = e^{i\theta_j}$) satisfies the spectral-defect identity $E + n\ell/2 = \ell\|P_- z\|^2$ with $\ell = \sqrt{n-1}$. On the phase quotient $\mathbb{T}^n/S^1$, we study the reversible diffusion $L_{\varepsilon,V} = \varepsilon\Delta - \nabla(U + \varepsilon V)\cdot\nabla$.
+
+1. **Ground-state graph and optical–dynamical bridge (§§2–3).** At $n = 10$, the ground-state locus $\{E = -15\}$ is the doubled complete graph $K_6$: fifteen quadrature circles (thirty geodesic arcs) meeting at six binary $+3$ eigenstates. Along any binary-to-binary quadrature circle, classical two-projection algebra identifies the transverse Hessian eigenvalues as $\lambda_j^\pm(\tau) = \ell(1 \pm \sqrt{1 - h_j\sin^2(2\tau)})$, where $h_j$ are the nonzero cut transmission eigenvalues of the off-diagonal block $R$. At $n = 10$, $k = 3$ and $h_j = 8/9$, so the transverse Gaussian volume $w(\tau) \propto \sin^{-3}(2\tau)$ diverges non-integrably at the six junctions.
+2. **Quartic junction normal form and entropic selection (§4).** Eliminating the five fast modes at each binary vertex via $K_5$ incidence coordinates yields the exact nonnegative homogeneous quartic $\mathcal{Q}(u) = (13(\sum u_a^2)^2 - 20\sum u_a^4)/8$, vanishing precisely on the five incident ground-state lines. A uniform quartic comparison (Lemma 4.1) controls the singular tails and yields $Z_{\varepsilon,V} \sim K\varepsilon^{7/2}\sum_{i=1}^6 e^{-V(s_i)}$, weak convergence of $\mu_{\varepsilon,V}$ to the six binary vertices, and $U/\varepsilon \Rightarrow \mathrm{Gamma}(7/2, 1)$.
+3. **Two-sided capacity limit and polynomial first-passage law (§§5–7).** For fixed small vertex balls $A_i^\delta$, tubular Gaussian integration (upper bound) and transverse rescaling with weak $H^1$ lower semicontinuity across all thirty disjoint tubes (lower bound) prove $\varepsilon^{-5}\mathcal{C}_{\varepsilon,V}^\delta(a) \to \sum_{e=ij} g_{e,\delta,V}(a_i - a_j)^2$, with sequential $\delta \downarrow 0$ unbiased full-arc conductance $g = \sqrt{30}\,\pi^4/96$ and optical-cut resistance formula (11). Green's identity gives $\lim_{\varepsilon\downarrow 0} \varepsilon^{3/2}\mathbb{E}_{\nu_{A,B}}\tau_B = K e^{-V(s_i)}/\sum_{e\ni i} g_{e,\delta,V}$ for the capacitary boundary start $\nu_{A,B}$, and min–max gives $\limsup_{\varepsilon\downarrow 0} \lambda_j/\varepsilon^{3/2} \le 12g/K$. Theorem 7.1 abstracts the mechanism to compact flat $N$-tori with whole-line-germ quartic junctions and $d > 2$ soft modes (timescale $\varepsilon^{-(d+2)/4}$; $d = 2$ marginal).
+4. **Order-six Arrhenius counterpart (§8 and Appendix A).** At $n = 6$, projective compactification in $\mathbb{P}^5_z \times \mathbb{P}^5_w$ proves Bézout degree saturation $252 = 60 + 32 + 40 + 120$: exactly $132$ physical Morse critical points, $20$ minima, $30$ index-one saddles forming the dodecahedral graph $G(10,2)$, and exponential spectral gap $\lambda_1 \sim (3 - \sqrt{5})\kappa e^{-\Delta/\varepsilon}$ via Michel's Theorem 7.1.
+
+## Verification
+
+| Claim | Status | How to check |
+|---|---|---|
+| Order-10 matrix $C^2 = 9I$, six binary eigenstates, 15 pair-cut spectra ($h_j = 8/9$), $K_5$ quartic $\mathcal{Q}$, transverse Hessian $100I$, arc length, resistance $R$, conductance $g = \sqrt{30}\,\pi^4/96$ | exact symbolic certificate + independent stdlib rational replay | `make verify-sources` |
+| Order-6 $C_6^2 = 5I$, $|G| = |H| = 60$, 32 binary equilibria, 20 minima & 30 saddles with exact Hessian factorizations, 30 rank-9 boundary double points (degree 252), $G(10,2)$ isomorphism, dodecahedral Laplacian charpoly, barrier $\Delta$ & prefactor $\kappa$ | exact symbolic certificate + independent stdlib rational replay (Faddeev–LeVerrier) | `make verify-sources` |
+| SHA-256 manifest, hygiene check, and both stdlib-only replays | standard-library gate (no external dependencies) | `python3 verification/verify.py --check` |
+| Ground-state graph (§2), optical–dynamical bridge (§3), uniform quartic comparison & Gibbs limit (§4), two-sided capacity limit (§5), capacitary hitting time & spectral upper bound (§6), general quartic-junction theorem (§7), projective degree-252 properness (Appendix A) | proved in the manuscript | reading |
+| Illustrative QMC estimate of $K \approx 122.87$–$122.89$ and 1000-start local search at $n = 10$ | non-load-bearing numerical diagnostics only | `make verify-diagnostics` |
+| Byte-reproducible manuscript & visual companion PDFs | pinned Nix TeX toolchain (`SOURCE_DATE_EPOCH=1767225600`) | `make manuscript visual` |
+| Paper-local Lean 4 companion (`lean/`, pinned `v4.36.0`) | base definitions (`OrderTenMatrix.lean`) | `lean/README.md` |
+
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
+
+## Citation
+
+Tavis Rudd, *Noise Chooses Six States: Barrierless Metastability in a Conference Network*, December 2026. The repository is `tavisrudd/conference-noise-metastability` on GitHub.
+
+## License
+
+Creative Commons Attribution 4.0 International. [License text](LICENSE)

@@ -1,0 +1,46 @@
+{
+  "files": {
+    "verification/EVIDENCE.md": {
+      "bytes": 2638,
+      "sha256": "f4e783d20daba7221e0e93f0228a712789f07cb5fd36513cfa4ff2ac6c6bac78"
+    },
+    "verification/README.md": {
+      "bytes": 914,
+      "sha256": "a5dae08b935a2e3088d443702812d8569c265e307d34690f574c5cd7a8519f75"
+    },
+    "verification/evidence/numerical_diagnostics.py": {
+      "bytes": 4432,
+      "sha256": "e5d7a8112bcfb5bfae360ebe935196acd43b3328599f08b63df76d8880492aee"
+    },
+    "verification/evidence/six_mode_dodecahedron.json": {
+      "bytes": 4618,
+      "sha256": "756a6e0f1e9b7f7976bde1894cad2344bc3c6af00d09ffc7c23dca42f36c1faa"
+    },
+    "verification/evidence/six_mode_dodecahedron.py": {
+      "bytes": 14243,
+      "sha256": "243c4688ab16e9eccb09e424a6ca8873c879a7e158db9f6703ff15801b1d037b"
+    },
+    "verification/evidence/six_mode_dodecahedron_replay.py": {
+      "bytes": 5860,
+      "sha256": "46c279e1c633d4f586faa6b7182eeb53671dcd0b6708215f71bc6a2e12b0a86d"
+    },
+    "verification/evidence/ten_mode_metastability.json": {
+      "bytes": 7501,
+      "sha256": "ebdf815001ebe86bd3cae94d64135e0d6d0d28edf67191226d071d958271dcc2"
+    },
+    "verification/evidence/ten_mode_metastability.py": {
+      "bytes": 9767,
+      "sha256": "25f0eb665499828f94d460d46486e9a5f9ea5224d4d249689030b469adfc6095"
+    },
+    "verification/evidence/ten_mode_metastability_replay.py": {
+      "bytes": 7596,
+      "sha256": "f886e1b1d9fee001f3019b5ab631ae935bb17a5b98adb3a23477b79516e61096"
+    },
+    "verification/verify.py": {
+      "bytes": 4133,
+      "sha256": "eb1146ad69b332ea712a3fdf3ba52e5b2383fe943e26f399ac207617de1a0f02"
+    }
+  },
+  "paper": "conference-noise-metastability",
+  "schema_version": 1
+}

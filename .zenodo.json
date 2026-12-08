@@ -1,0 +1,31 @@
+{
+  "title": "Noise Chooses Six States: Barrierless Metastability in a Conference Network",
+  "description": "We prove that arbitrarily weak isotropic noise concentrates the invariant measure of ten identical phase oscillators with signed conference couplings on six binary configurations, even though the ground-state locus is a connected graph of fifteen circles (thirty geodesic arcs) joining those six states. The partition function is asymptotic to an explicit constant times epsilon^(7/2), governed by a uniform quartic normal form at the singular junctions. We prove a two-sided Dirichlet-energy limit on the doubled complete graph K_6, obtaining the exact full-arc conductance g = sqrt(30)*pi^4/96 in unnormalized units and a polynomial mean first-passage time of order epsilon^(-3/2) for the capacitary boundary starting law. Every result persists under an arbitrary smooth energy perturbation of size epsilon, with explicit vertex weights and edge resistances. A general local theorem identifies when a network of quartically singular ground-state curves exhibits this entropic selection (d > 2 soft modes). By contrast, the six-oscillator conference network has isolated Morse minima forming a dodecahedral saddle graph and an exponential Arrhenius timescale. Both transverse relaxation along a ground-state arc and its stochastic resistance are determined by optical cut eigenvalues.",
+  "creators": [
+    {
+      "name": "Rudd, Tavis",
+      "orcid": "0009-0003-6405-3275",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "conference matrices",
+    "Kuramoto model",
+    "frustrated oscillators",
+    "order by disorder",
+    "barrierless metastability",
+    "entropic barriers",
+    "Dirichlet forms",
+    "potential theory",
+    "singular Laplace asymptotics",
+    "Eyring-Kramers law",
+    "Witten Laplacian",
+    "dodecahedral graph",
+    "optical cut spectra"
+  ],
+  "notes": "Correspondence: tavis@damnsimple.com"
+}

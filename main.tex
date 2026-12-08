@@ -1,0 +1,375 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.88in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array,graphicx,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{193C52}\definecolor{teal}{HTML}{156B70}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Noise Chooses Six States: Barrierless Metastability in a Conference Network}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{navy} NOISE CHOOSES SIX STATES}\fancyhead[R]{\small\sffamily\color{navy} \thepage}\fancyfoot{}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{conjecture}[theorem]{Conjecture}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}\newcommand{\one}{\mathbf1}\newcommand{\diag}{\operatorname{diag}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\supp}{\operatorname{supp}}\newcommand{\M}{\mathcal M}\newcommand{\Q}{\mathcal Q}\newcommand{\D}{\mathcal D}\newcommand{\E}{\mathcal E}\newcommand{\dd}{\,\mathrm d}\newcommand{\dvol}{\,\mathrm{d}\mathrm{vol}}
+\begin{document}
+\thispagestyle{empty}
+{\color{navy}\fontsize{24}{29}\selectfont\bfseries Noise Chooses Six States:\\Barrierless Metastability in a Conference Network\par}
+\vspace{.12in}
+{\normalsize Tavis Rudd \hfill December 2026}\par\vspace{.14in}\hrule\vspace{.12in}
+\begin{center}\includegraphics[width=.94\linewidth]{figures/landscapes.pdf}\end{center}
+\textbf{Abstract.} We prove that arbitrarily weak isotropic noise concentrates the invariant measure of ten identical phase oscillators with signed conference couplings on six binary configurations, even though the ground-state locus is a connected graph of fifteen circles (thirty geodesic arcs) joining those six states. The partition function is asymptotic to an explicit constant times $\varepsilon^{7/2}$, governed by a uniform quartic normal form at the singular junctions. We prove a two-sided Dirichlet-energy limit on the doubled complete graph $K_6$, obtaining the exact full-arc conductance $g=\sqrt{30}\pi^4/96$ in unnormalized units and a polynomial mean first-passage time of order $\varepsilon^{-3/2}$ for the capacitary boundary starting law. Every result persists under an arbitrary smooth energy perturbation of size $\varepsilon$, with explicit vertex weights and edge resistances. A general local theorem identifies when a network of quartically singular ground-state curves exhibits this entropic selection ($d>2$ soft modes). By contrast, the six-oscillator conference network has isolated Morse minima forming a dodecahedral saddle graph and an exponential Arrhenius timescale. Both transverse relaxation along a ground-state arc and its stochastic resistance are determined by optical cut eigenvalues. The full trace-process Markov-chain limit for ten oscillators remains open.
+\newpage
+\section{Two landscapes, one question}\label{sec:intro}
+Consider a real symmetric conference matrix $C$ of order $n$, with zero diagonal, off-diagonal entries $\pm1$, and $C^2=\ell^2I$, $\ell=\sqrt{n-1}$. Its phase energy and gradient flow are
+\begin{equation}\label{eq:model}
+ E(\theta)=-\tfrac12 z^*Cz,\quad z_j=e^{i\theta_j},\qquad
+ \dot\theta_j=\sum_k C_{jk}\sin(\theta_k-\theta_j).
+\end{equation}
+We quotient the common rotation, using the flat metric inherited from the horizontal subspace $\one^\perp\subset\R^n$. Throughout, $\dvol$ denotes Riemannian volume on this quotient $\mathbb T^n/S^1$, not normalized Haar measure, and couplings are not divided by $n$. Write $P_\pm=(I\pm C/\ell)/2$. The exact spectral-defect identity is
+\begin{equation}\label{eq:defect}
+ E+\frac{n\ell}{2}=\ell\|P_-z\|^2.
+\end{equation}
+For ten oscillators we have $E_{\min}=-15$; set $U=E+15$. On the quotient consider the reversible diffusion with generator
+\begin{equation}\label{eq:generator}
+ L_{\varepsilon,V}=\varepsilon\Delta-\nabla(U+\varepsilon V)\cdot\nabla,
+\end{equation}
+where $V$ is a fixed smooth real function on $\mathbb T^n/S^1$. Its unique reversible probability measure $\mu_{\varepsilon,V}$ has density proportional to $e^{-U/\varepsilon-V}\dvol$. A fixed $V$ accommodates weak coupling biases as well as general smooth perturbations. We work with the unnormalized Dirichlet form
+\begin{equation}\label{eq:dirichlet}
+ \D_{\varepsilon,V}(f)=\varepsilon\int |\nabla f|^2 e^{-U/\varepsilon-V}\dvol.
+\end{equation}
+
+The signed model is frustrated and does not fall under unsigned expander synchronization~\cite{strogatz}. Using thermal fluctuations to select special states within a degenerate ground-state manifold is classical order by disorder~\cite{villain,henley,moessner}; in particular, Moessner and Chalker analyze finite four-spin clusters and the breakdown of harmonic approximations at singular states~\cite{moessner}. Here we construct an explicit solvable conference network with a sharp singular Laplace mass law, a two-sided Dirichlet-form capacity reduction, an exact polynomial first-passage prefactor, and a direct link to the optical exchange spectra of~\cite{rudd}. Sections~\ref{sec:geometry}--\ref{sec:general} are self-contained for order ten and the general quartic-junction principle; Section~\ref{sec:six} contrasts this with the order-six Arrhenius landscape, whose exact critical-point census is proved in Appendix~\ref{app:six}.
+
+\section{How ten oscillators make a graph}\label{sec:geometry}
+Index the ten vertices by an apex $0$ and the cells of a $3\times3$ square. The apex couples positively to every cell. Distinct cells sharing a row or a column couple positively, and all other pairs negatively. The $9\times9$ cell matrix is $2A_{\rm rook}-J+I$. It has eigenvalue $0$ on constants, $3$ on the four mean-zero row and column modes, and $-3$ on the four modes with all row and column sums zero. Adding the apex gives eigenvalues $\pm3$ each with multiplicity five; in particular $C^2=9I$. Its positive eigenspace is
+\begin{equation}\label{eq:additive}
+ \{(z_0,f): f_{ij}=a_i+b_j,\quad z_0=3\mu,\quad \mu=\tfrac19\sum f_{ij}\}.
+\end{equation}
+Let $r_i$ be the sign vector equal to $-1$ on row $i$ and $+1$ elsewhere (including the apex); define $c_j$ similarly for columns. Orient the six vectors as $s=(r_1,r_2,r_3,-c_1,-c_2,-c_3)$ and let $B$ have these six columns. All lie in the positive eigenspace. Direct overlap counts give
+\begin{equation}\label{eq:simplex}
+ B^\top B=12I_6-2J_6,\qquad P_+=BB^\top/12.
+\end{equation}
+Thus the six vectors form a centered regular simplex. The rows of $B$ are the ten balanced $3+3$ sign partitions of six labels, with one orientation of each. Any permutation of the six labels acts on the ten coordinates by a signed permutation preserving $C$; in particular the six binary states and all fifteen unordered pairs are equivalent.
+
+\begin{theorem}[Ground-state graph]\label{thm:graph}
+Modulo common phase, the ground-state locus of \eqref{eq:model} at $n=10$ is the union of fifteen circles
+\[
+ \M=\bigcup_{i<j}\{[s_i\cos\tau+i s_j\sin\tau]:\tau\in\R/\pi\Z\}.
+\]
+These circles meet only at the six binary vertices, with two geodesic arcs between every pair. Thus $\M$ is the doubled complete graph $K_6$, with $30$ arcs and first Betti number $25$. The energy is $-15$ throughout.
+\end{theorem}
+\begin{proof}
+Each sign vector saturates \eqref{eq:defect}. For any two, a quadrature combination remains in the positive eigenspace and has unit-modulus coordinates, proving inclusion and saturation. Conversely every ground state is a unit-modulus vector of \eqref{eq:additive}. If its array depends on only one direction, normalize $z_0=1$. The three unit values $u,v,w$ sum to $1$; their reciprocals also sum to $1$, so
+\[
+ (u+v+w)(1/u+1/v+1/w)-1=(u+v)(v+w)(w+u)/(uvw)=0.
+\]
+One pair is opposite and the third value is $1$, placing the state in the span of two row (or column) signs. The coefficients in this span satisfy $|\alpha\pm\beta|=1$, so they are in quadrature up to common phase.
+
+If both lists in $f_{ij}=a_i+b_j$ vary, a mixed second difference of $|a_i+b_j|^2=1$ gives
+\[
+ \operatorname{Re}\bigl((a_i-a_{i'})\overline{(b_j-b_{j'})}\bigr)=0.
+\]
+The two nonzero real difference spans are perpendicular lines in $\C$. Each list has at most two values, since a line meets a circle in at most two points. The four resulting rectangle corners are centered at zero: up to rotation they are $A\epsilon_i+iD\eta_j$ with $A,D>0$, $A^2+D^2=1$, and each sign list nonconstant. Each sum of three signs is $\pm1$, so the apex constraint $z_0=3\mu$ yields a quadrature combination of one row and one column sign with their orientations adjusted. Equation \eqref{eq:simplex} implies any five columns are independent, so distinct pair spans intersect only at a shared vertex. Each circle contributes two arcs between its binary endpoints, and $30-6+1=25$.
+\end{proof}
+
+\section{Transmission eigenvalues are relaxation eigenvalues}\label{sec:bridge}
+\begin{theorem}[General optical--dynamical identity]\label{thm:bridge}
+Let $s,t$ be two nonproportional binary $+\ell$ eigenvectors of a real symmetric conference matrix of order $n$. Switch by $s$ and partition the coordinates into agreement and disagreement sets $S,T$. In block form write $\widehat C=\left(\begin{smallmatrix}A&R\\R^\top&B\end{smallmatrix}\right)$. Let $h_1,\ldots,h_k$ be the positive eigenvalues of $RR^\top/\ell^2$. The full Hessian of $E$ at $z=s\cos\tau+i t\sin\tau$ has eigenvalues
+\begin{equation}\label{eq:rates}
+ \lambda_j^\pm=\ell\bigl(1\pm\sqrt{1-h_j\sin^2(2\tau)}\bigr),\qquad 1\le j\le k,
+\end{equation}
+and $0,2\ell$ each with multiplicity $n/2-k$. Remove one zero for common rotation. If $k=n/2-2$, the quotient has exactly one zero mode at each nonbinary point, and the transverse Gaussian volume per unit arc length is
+\begin{equation}\label{eq:wgeneral}
+ w(\tau)=\frac{(2\pi)^{(n-2)/2}}{2\ell^{k+1}\sqrt{\prod_{j=1}^k h_j}\,|\sin 2\tau|^k}.
+\end{equation}
+\end{theorem}
+\begin{proof}
+The switched Hessian is $\ell I-W$ with $W=\left(\begin{smallmatrix}A&cR\\cR^\top&B\end{smallmatrix}\right)$ and $c=\cos 2\tau$. The conference identity $\widehat C^2=\ell^2 I$ yields $A^2+RR^\top=\ell^2 I$, $B^2+R^\top R=\ell^2 I$, and $AR=-RB$. In particular $A$ and $RR^\top=\ell^2 I-A^2$ commute and are simultaneously diagonalizable. If $Au=a u$ and $RR^\top u=\sigma^2u$ with $\sigma>0$, then $v=R^\top u/\sigma$ satisfies $Bv=-a v$, and the coupled $2\times2$ block on $\operatorname{span}\{u,v\}$ has eigenvalues $\pm\sqrt{a^2+c^2\sigma^2}=\pm\ell\sqrt{1-h_j\sin^2(2\tau)}$. On the orthogonal complement $\ker R^\top\oplus\ker R$, $W$ acts as $A\oplus B$ with $A^2=\ell^2 I$ and $B^2=\ell^2 I$, so its remaining eigenvalues are $\pm\ell$; because $\tr W=0$, the signs occur with equal multiplicity $n/2-k$. This gives \eqref{eq:rates}. When $k=n/2-2$, the normal Hessian $H_\perp(\tau)$ has two constant eigenvalues $2\ell$ and $k$ pairs whose products are $\ell^2 h_j\sin^2(2\tau)$. Integrating the normal Gaussian proves \eqref{eq:wgeneral}. The block reduction is classical two-projection algebra~\cite{halmos}.
+\end{proof}
+
+At order ten every pair has a $4+6$ cut by \eqref{eq:simplex}. For two row signs $r_1,r_2$, switching by $r_1$ leaves the $4\times4$ agreement block (apex and the third row) equal to $J_4-I_4$, with eigenvalues $3,-1,-1,-1$; by $S_6$ symmetry this holds for every pair. Thus $k=3$ with $h_1=h_2=h_3=8/9$. The eight positive Hessian eigenvalues on each open arc are two sixes and three pairs
+\[
+ 3\bigl(1\pm\sqrt{1-\tfrac89\sin^2(2\tau)}\bigr).
+\]
+The speed along the arc in the quotient metric is $v=2\sqrt{|S||T|/n}=\sqrt{48/5}$, since the lifted phase derivatives are $\pm1$ and the mean is subtracted. The arc length is $L=v\pi/2=2\sqrt{15}\pi/5$. Its determinant and Gaussian volume are
+\begin{equation}\label{eq:weight}
+ \sqrt{\det H_\perp(\tau)}=96\sqrt2\,\sin^3(2\tau),\qquad
+ w(\tau)=\frac{(2\pi)^4}{96\sqrt2\,\sin^3(2\tau)}\qquad(0<\tau<\pi/2).
+\end{equation}
+Every open arc is a normally attracting one-dimensional manifold, but at a binary endpoint three additional eigenvalues vanish quadratically, so $w(\tau)$ diverges as the inverse cube of arc distance. The formal harmonic measure on the graph is non-integrable; the nonlinear quartic restoring force at the junctions governs the mass.
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/tube.pdf}\caption{Complementary roles of the cut spectrum on a regular arc. Transverse volume scales as $\sin^{-3}(2\tau)$, whereas resistance per unit length scales as $\sin^3(2\tau)$. These are regular-arc limiting expressions, not finite-temperature densities at the junctions.}\end{figure}
+
+\section{The quartic junction and its exact mass}\label{sec:junction}
+Switch at a binary vertex $s_i$ so that it becomes $\one$. Index the ten coordinates by the pairs $ab$ of the other five hidden labels by orienting each partition to contain the distinguished label. Let $M$ be the $10\times5$ unsigned incidence matrix of $K_5$. Then the positive eigenspace is $\operatorname{im}M$, since the other five switched binary vectors are $2M_{\cdot a}-\one$. We have $M^\top M=3I_5+J_5$ and $P_-=I_{10}-M(3I_5+J_5)^{-1}M^\top$. Horizontal phase coordinates split orthogonally into $x=Mu$ ($\sum_a u_a=0$) and $y\in\operatorname{im}P_-$, of dimensions $4$ and $5$ respectively. The fast Hessian on $y$ is $6I$.
+
+Locally minimizing over $y$, the implicit function theorem yields a unique analytic graph $y=y(x)$ with $\partial_y U(x+y(x))=0$. Because $U$ is even under $\theta\mapsto-\theta$ and $x$ lies in $\ker D^2 U(s_i)$, we have $y(x)=O(|x|^3)$. Set $U_{\rm eff}(x)=U(x+y(x))$. Expanding \eqref{eq:defect} to degree four and using $\|Mu\|^2=3\|u\|^2$ gives
+\begin{equation}\label{eq:quartic}
+ U_{\rm eff}(Mu)=\Q(u)+O(\|u\|^6),\qquad
+ \boxed{\Q(u)=\frac{13(\sum u_a^2)^2-20\sum u_a^4}{8}.}
+\end{equation}
+Specifically, the degree-four term is $\tfrac34\|P_-x^{\circ2}\|^2$. Writing $b_{ab}=u_a u_b$, we have $x^{\circ2}=M(u^{\circ2})+2b$, $\|b\|^2=(p_2^2-p_4)/2$, and $M^\top b=-u^{\circ2}$, where $p_k=\sum u_a^k$; thus
+\[
+ 3\|P_-b\|^2=3\bigl[(p_2^2-p_4)/2-p_4/3+p_2^2/24\bigr]=\Q(u).
+\]
+This shows $\Q\ge0$. Equality holds iff $u_a u_b$ is additive in $a,b$. Mixed differences on four distinct indices force $(u_a-u_d)(u_b-u_c)=0$, so at most one coordinate differs from the rest, and $\sum u_a=0$ forces $u$ to lie on one of the five lines generated by permutations of $(4,-1,-1,-1,-1)$. In the $x$ coordinates these are the five ground-state lines through $s_i$, since the arc phases are linear in $\tau$ in the local horizontal lift.
+
+Because $\Q$ vanishes on lines, a pointwise Taylor expansion does not by itself justify a singular Laplace integral.
+
+\begin{lemma}[Uniform quartic comparison]\label{lem:comparison}
+Put $q(x)=\Q(u)$ for $x=Mu$ and let $\mathcal L$ be the union of the five zero lines. There exist positive constants $c,C$ such that
+\[
+ c\|x\|^2\operatorname{dist}(x,\mathcal L)^2\le q(x)\le C\|x\|^2\operatorname{dist}(x,\mathcal L)^2.
+\]
+Moreover $U_{\rm eff}(x)=q(x)(1+O(|x|^2))$ uniformly in a neighborhood of $0$ (with both sides zero on $\mathcal L$). On a sufficiently small neighborhood of the vertex,
+\begin{equation}\label{eq:compare}
+ U(x+y(x)+Y)\ge c'\bigl(q(x)+|Y|^2\bigr),\qquad Y\in\operatorname{im}P_-.
+\end{equation}
+\end{lemma}
+\begin{proof}
+At $(4,-1,-1,-1,-1)$, the Hessian of $\Q$ restricted to the normal directions $u_1=0$, $\sum_{a>1}u_a=0$ is $100I$. Homogeneity, $S_5$ symmetry, and compactness on the unit sphere yield the two-sided comparison (at any zero of the nonnegative quartic, its gradient vanishes). Write $R(x)=U_{\rm eff}(x)-q(x)$. Analyticity and evenness give $D^2R(x)=O(|x|^4)$. Along the five ground-state lines near $0$, the fast graph vanishes by uniqueness of the local minimizer, so $R$ and $\nabla R$ vanish on $\mathcal L$. For any $x$, a nearest point $x_0\in\mathcal L$ satisfies $|x_0+t(x-x_0)|\le|x|$ for $t\in[0,1]$, so Taylor expansion from $x_0$ at distance $d=\operatorname{dist}(x,\mathcal L)$ gives $|R(x)|\le C|x|^4 d^2\le C'|x|^2 q(x)$. Finally, uniform positivity of $D^2_{yy}U$ near the vertex bounds $U(x+y(x)+Y)-U_{\rm eff}(x)$ below by a positive multiple of $|Y|^2$, proving \eqref{eq:compare}.
+\end{proof}
+
+Define the finite vertex-mass constant
+\begin{equation}\label{eq:K}
+ K=\left(\frac\pi3\right)^{5/2}\int_{\ker D^2 U(s_i)} e^{-q(x)}\dd x
+ =9\left(\frac\pi3\right)^{5/2}\int_{\sum u_a=0}e^{-\Q(u)}\dd u,
+\end{equation}
+where $\ker D^2 U(s_i)\subset\one^\perp$ is four-dimensional, integrals use Euclidean measure in their indicated subspaces, and $9=(\sqrt3)^4$ is the four-dimensional Jacobian of $u\mapsto Mu$. In four-dimensional polar coordinates,
+\begin{equation}\label{eq:Kpolar}
+ K=\frac94\left(\frac\pi3\right)^{5/2}\int_{S^3\subset\one^\perp\subset\R^5}\frac{\dd\omega}{\Q(\omega)}.
+\end{equation}
+Near each of the ten null directions on $S^3$, $\Q(\omega)$ is comparable to squared angular distance $\theta^2$, which cancels the $\theta^2\dd\theta$ factor in the three-dimensional spherical volume element, so $K<\infty$.
+
+\begin{theorem}[Noise-induced selection]\label{thm:mass}
+For every fixed smooth $V$ on $\mathbb T^{10}/S^1$,
+\begin{align}
+ Z_{\varepsilon,V}&:=\int e^{-U/\varepsilon-V}\dvol\sim K\varepsilon^{7/2}\sum_{i=1}^6 e^{-V(s_i)},\label{eq:Z}\\
+ \mu_{\varepsilon,V}&\rightharpoonup \frac{\sum_{i=1}^6 e^{-V(s_i)}\delta_{s_i}}{\sum_{i=1}^6 e^{-V(s_i)}}.\label{eq:weaklimit}
+\end{align}
+Conditionally on any fixed sufficiently small neighborhood of $s_i$, the rescaled coordinates $(\varepsilon^{-1/4}x,\varepsilon^{-1/2}(y-y(x)))$ converge in law to the product density proportional to $e^{-q(X)-3|Z|^2}\dd X\dd Z$. Under $\mu_{\varepsilon,V}$, the scaled energy defect $U/\varepsilon$ converges in law to $\operatorname{Gamma}(7/2,1)$.
+\end{theorem}
+\begin{proof}
+The shear $(x,y)\mapsto(x,Y)$ with $Y=y-y(x)$ has Jacobian $1$. Set $x=\varepsilon^{1/4}X$ and $Y=\varepsilon^{1/2}Z$. By \eqref{eq:quartic} and continuity of the fast Hessian, $U/\varepsilon\to q(X)+3|Z|^2$ pointwise. Lemma~\ref{lem:comparison} provides an integrable dominating exponential $e^{-c'(q(X)+|Z|^2)}$ on the rescaled vertex neighborhood, extended by zero outside. Dominated convergence gives vertex mass $K\varepsilon^{5/2+4/4}e^{-V(s_i)}(1+o(1))$, and testing against bounded continuous functions yields the local scaled law. On compact subsets of the open ground arcs outside the vertex neighborhoods, the normal Hessian is uniformly positive definite, so standard tubular Laplace asymptotics contribute $O(\varepsilon^4)$. Away from $\M$, Theorem~\ref{thm:graph} bounds $U$ below by a positive constant, giving exponentially small mass. This proves \eqref{eq:Z} and \eqref{eq:weaklimit}. For the energy defect, for every $t\ge0$ the Laplace transform satisfies $\mathbb E_{\mu_{\varepsilon,V}}[e^{-tU/\varepsilon}]=Z_{\varepsilon/(1+t),V}/Z_{\varepsilon,V}\to(1+t)^{-7/2}$, identifying $\operatorname{Gamma}(7/2,1)$.
+\end{proof}
+
+At $V=0$ the six binary states carry equal limiting mass $1/6$. Any fixed closed subarc interior, thickened by a small normal tube avoiding other arcs and vertices, carries normalized mass of order $\varepsilon^{1/2}$, with longitudinal conditional density tending to the normalized restriction of \eqref{eq:weight}.
+
+\section{An exact electrical network at low noise}\label{sec:capacity}
+For each binary vertex $s_i$, let $A_i^\delta$ be the closed ambient metric ball of sufficiently small fixed radius $\delta>0$; the six balls are disjoint. For prescribed values $a=(a_1,\ldots,a_6)\in\R^6$, define
+\begin{equation}\label{eq:variational}
+ \mathcal C_{\varepsilon,V}^{\delta}(a)=\inf\{\D_{\varepsilon,V}(f): f\in H^1,\ f=a_i\ \text{a.e. on }A_i^\delta\}.
+\end{equation}
+For an open arc $e$ with endpoints $i,j$, parameterize by arclength $s\in[0,L]$ and write $w_e(s)$ for \eqref{eq:weight} with $\tau=s/v$. Define the truncated and full conductances
+\begin{equation}\label{eq:conductances}
+ g_{e,\delta,V}=\left(\int_\delta^{L-\delta}\frac{e^{V(e(s))}}{w_e(s)}\dd s\right)^{-1},\qquad
+ g_{e,V}=\left(\int_0^L\frac{e^{V(e(s))}}{w_e(s)}\dd s\right)^{-1}.
+\end{equation}
+Both are finite and positive because $1/w_e(s)$ vanishes cubically at the endpoints.
+
+\begin{theorem}[Two-sided capacity asymptotic]\label{thm:cap}
+For every fixed sufficiently small $\delta>0$ and every $a\in\R^6$,
+\begin{equation}\label{eq:cap}
+ \lim_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^{\delta}(a)=\sum_{e=ij} g_{e,\delta,V}(a_i-a_j)^2.
+\end{equation}
+Consequently, the sequential limit as $\delta\downarrow0$ replaces $g_{e,\delta,V}$ by $g_{e,V}$. At $V=0$ every full arc has the same conductance
+\begin{equation}\label{eq:g}
+ \boxed{g=\frac{\sqrt{30}\pi^4}{96}.}
+\end{equation}
+\end{theorem}
+\begin{proof}
+On any compact regular arc segment, use a flat tubular chart with arclength $s$ and eight orthonormal transverse coordinates $y$. Because each ground arc is a straight line in the local horizontal lift, these coordinates are isometric wherever the tube is embedded. Choose mutually disjoint tubes on the $30$ arcs truncated away from the junctions. Uniformly on each tube,
+\[
+ U(s,y)=\tfrac12 y^\top H_\perp(s)y+O(|y|^3),\qquad H_\perp(s)>0,
+\]
+and the normal weight integrated on the $\sqrt\varepsilon$ scale converges to $w_e(s)e^{-V(e(s))}$.
+
+\emph{Upper bound.} Fix $0<\eta\ll\delta$. On each arc choose a smooth longitudinal profile joining $a_i$ to $a_j$ over $[\delta+\eta,L-\delta-\eta]$, constant near its ends, and extend it constantly in the transverse directions across a smaller tube. Extend globally to a smooth admissible function that is constant on neighborhoods of the balls and adjoining arc collars, patching only outside a neighborhood of $\M$ where $U$ is bounded below by a positive constant. Tubular Gaussian integration shows that $\varepsilon^{-5}\D_{\varepsilon,V}$ converges to the sum of the one-dimensional energies
+\[
+ \int_{\delta+\eta}^{L-\delta-\eta} w_e(s)e^{-V(e(s))}|f'_e(s)|^2\dd s.
+\]
+By Cauchy--Schwarz, the infimum over profiles is $(a_i-a_j)^2\bigl(\int_{\delta+\eta}^{L-\delta-\eta}e^{V(e(s))}/w_e(s)\dd s\bigr)^{-1}$, approximated by smooth profiles constant in endpoint collars. Letting $\eta\downarrow0$ gives the upper bound.
+
+\emph{Lower bound.} Pass to a subsequence realizing $\liminf_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^\delta(a)$ and take near-minimizers $f_\varepsilon$; by the upper bound their scaled energies are uniformly bounded. Clipping $f_\varepsilon$ to $[\min a_i,\max a_i]$ cannot increase $\D_{\varepsilon,V}$. Fix $0<\eta<\delta$ and disjoint tubes over $[\delta-\eta,L-\delta+\eta]$ whose endpoint collars lie strictly inside the balls $A_i^\delta,A_j^\delta$ (where arc distance agrees with ambient distance). Rescale $y=\sqrt\varepsilon\,Y$ and set $F_\varepsilon(s,Y)=f_\varepsilon(s,\sqrt\varepsilon Y)$. On each cylinder $|Y|<R$, the scaled energy controls
+\[
+ \int\!\int\bigl(|\partial_s F_\varepsilon|^2+\varepsilon^{-1}|\nabla_Y F_\varepsilon|^2\bigr)
+ e^{-U(s,\sqrt\varepsilon Y)/\varepsilon-V(s,\sqrt\varepsilon Y)}\dd Y\dd s.
+\]
+On this bounded cylinder the weight converges uniformly to a positive Gaussian weight, so $F_\varepsilon$ is bounded in $H^1$ and $\nabla_Y F_\varepsilon\to0$ in $L^2$. Taking a diagonal subsequence simultaneously across all $R\in\mathbb N$ and all $30$ disjoint tubes, $F_\varepsilon$ converges weakly in $H^1$ on each cylinder to a function $F_e(s)$ independent of $Y$, attaining the traces $a_i,a_j$ at the endpoints (since the collars lie inside $A_i^\delta,A_j^\delta$ for small $\varepsilon$). Weak lower semicontinuity, followed by $R\to\infty$ via monotone convergence, gives the lower bound
+\[
+ \int_{\delta-\eta}^{L-\delta+\eta}w_e(s)e^{-V(e(s))}|F_e'(s)|^2\dd s
+\]
+on each arc. Minimizing by Cauchy--Schwarz, summing over the $30$ disjoint tubes, and letting $\eta\downarrow0$ proves \eqref{eq:cap}.
+
+At $V=0$, substituting \eqref{eq:weight} gives the full-arc resistance
+\[
+ g^{-1}=\frac{96\sqrt2\,v}{(2\pi)^4}\int_0^{\pi/2}\sin^3(2\tau)\dd\tau
+ =\frac{16\sqrt{30}}{5\pi^4},
+\]
+since the integral equals $2/3$. Inverting yields \eqref{eq:g}.
+\end{proof}
+
+Whenever a conference ground-state circle has a single quotient tangent zero mode ($k=n/2-2$) and lies in a graph satisfying the local hypotheses above, \eqref{eq:wgeneral} gives its full-arc resistance at $V=0$:
+\begin{equation}\label{eq:opticalresistance}
+ R_e=\frac{2\ell^{k+1}\sqrt{\prod_{j=1}^k h_j}}{(2\pi)^{(n-2)/2}}\,2\sqrt{\frac{|S||T|}{n}}\int_0^{\pi/2}\sin^k(2\tau)\dd\tau.
+\end{equation}
+Thus the product of nonzero optical cut eigenvalues and the cut sizes directly determine a stochastic transport resistance.
+
+\section{A polynomial transition time}\label{sec:times}
+Fix a vertex $i$ and set $A=A_i^\delta$, $B=\bigcup_{j\ne i}A_j^\delta$. Let $h$ be the equilibrium potential equal to $1$ on $A$, $0$ on $B$, and $L_{\varepsilon,V}$-harmonic off $A\cup B$. Define the unnormalized equilibrium measure $e_{A,B}$ on $\partial A$ by
+\[
+ \D_{\varepsilon,V}(h,f)=\int f\dd e_{A,B}\qquad\text{for }f\in H^1,\ f|_B=0,
+\]
+where $\D_{\varepsilon,V}(h,f)$ is the polarized form. By the maximum principle $e_{A,B}\ge0$, and its total mass is $\operatorname{cap}(A,B)=\D_{\varepsilon,V}(h)$. Set $\nu_{A,B}=e_{A,B}/\operatorname{cap}(A,B)$. This is the capacitary boundary starting law, not a point mass at $s_i$ or the stationary distribution conditioned on $A$.
+
+\begin{theorem}[Barrierless first-passage law]\label{thm:time}
+For the diffusion \eqref{eq:generator}, with $\tau_B$ the hitting time of $B$,
+\begin{equation}\label{eq:time}
+ \lim_{\varepsilon\downarrow0}\varepsilon^{3/2}\mathbb E_{\nu_{A,B}}\tau_B
+ =\frac{K e^{-V(s_i)}}{\sum_{e\ni i}g_{e,\delta,V}}.
+\end{equation}
+In the sequential limit $\delta\downarrow0$, the truncated conductances $g_{e,\delta,V}$ are replaced by $g_{e,V}$. At $V=0$ this limit equals $K/(10g)$.
+\end{theorem}
+\begin{proof}
+The mean hitting time $u(x)=\mathbb E_x\tau_B$ solves $-L_{\varepsilon,V}u=1$ on $B^c$ with $u=0$ on $B$. Green's identity gives
+\[
+ \int u\dd e_{A,B}=\D_{\varepsilon,V}(h,u)=\int h e^{-U/\varepsilon-V}\dvol.
+\]
+Since $0\le h\le1$, $h=1$ on $A$, $h=0$ on $B$, and Theorem~\ref{thm:mass} shows that mass outside the six balls is $o(\varepsilon^{7/2})$, the right-hand side is asymptotic to $K\varepsilon^{7/2}e^{-V(s_i)}$. The capacity is $\mathcal C_{\varepsilon,V}^\delta(a)$ for $a_i=1$ and $a_j=0$ ($j\ne i$), which by Theorem~\ref{thm:cap} is asymptotic to $\varepsilon^5\sum_{e\ni i}g_{e,\delta,V}$. Dividing yields \eqref{eq:time}; at $V=0$, each vertex has $10$ incident arcs of conductance $g$.
+\end{proof}
+
+This capacitary identity~\cite{bovier} proves a sharp polynomial mean hitting time for the diffusion itself without assuming fast local mixing inside $A$; it does not establish pointwise convergence for arbitrary starts or exponential holding times.
+
+For the low spectrum of $-L_{\varepsilon,0}$, let $0=\lambda_0<\lambda_1\le\lambda_2\le\cdots$. On the six-dimensional space of harmonic extensions of prescribed values $a\in\R^6$ on $A_1^\delta,\ldots,A_6^\delta$, the scaled squared $L^2(e^{-U/\varepsilon}\dvol)$ norm divided by $\varepsilon^{7/2}$ tends to $K\sum_{i=1}^6 a_i^2$, while the scaled Dirichlet form tends to \eqref{eq:cap}. Both convergences are uniform on the unit sphere in $\R^6$ by polarization. The min--max principle, followed by $\delta\downarrow0$, yields
+\begin{equation}\label{eq:gapupper}
+ \limsup_{\varepsilon\downarrow0}\frac{\lambda_j}{\varepsilon^{3/2}}\le \frac{12g}{K},\qquad j=1,\ldots,5,
+\end{equation}
+where $12$ is the nonzero Laplacian eigenvalue of the doubled $K_6$. This bound is one-sided: higher-energy local minima could produce slower modes, and compactness for arbitrary low-energy functions remains open.
+
+For numerical orientation only (not a certified enclosure), scrambled Sobol quasi-Monte Carlo quadrature of \eqref{eq:Kpolar} with singularity subtraction on ten spherical caps gives $K\approx 122.87$--$122.89$, $g\approx 5.55762$, $K/(10g)\approx 2.21$, and $12g/K\approx 0.543$; all theorems above use the exact integral \eqref{eq:K}.
+
+\section{A general principle: when entropy beats a flat path}\label{sec:general}
+The order-ten mechanism separates into a general local criterion and the conference identities verifying its hypotheses.
+
+\begin{theorem}[Quartic junction graph principle]\label{thm:general}
+Let $U\ge0$ be a smooth potential on a compact flat $N$-torus whose zero set $\M=\{U=0\}$ is a finite graph of embedded geodesic arcs, with positive normal Hessian $H_\perp(s)$ along each open arc. Assume every vertex $i$ is incident to at least one edge, and edges join distinct vertices (parallel edges are allowed). Suppose that at each vertex $i$, the Hessian $D^2 U(i)$ has kernel of common dimension $d>2$ and a positive fast block $H_{f,i}$ of dimension $f=N-d$. Minimize the fast variables locally in orthogonal vertex coordinates to obtain $U_{{\rm eff},i}(x)$. Assume:
+\begin{itemize}
+ \item[(a)] the incident geodesic arcs occupy whole line germs at each vertex $i$, forming a finite union $\mathcal L_i$ of lines through the origin in $\ker D^2 U(i)$;
+ \item[(b)] $U_{{\rm eff},i}(x)=q_i(x)+O(|x|^5)$ (which for smooth $U$ implies $D^2(U_{{\rm eff},i}-q_i)(x)=O(|x|^3)$), where $q_i$ is a nonnegative homogeneous quartic whose zero set is precisely $\mathcal L_i$ and whose spherical Hessian is positive normal to every zero direction.
+\end{itemize}
+Fix a smooth perturbation $V$ on the torus and consider the diffusion $L_{\varepsilon,V}=\varepsilon\Delta-\nabla(U+\varepsilon V)\cdot\nabla$ with Dirichlet form $\D_{\varepsilon,V}$ and disjoint small ambient vertex balls $A_i^\delta$ within the local geodesic-distance regime. Then:
+\begin{enumerate}
+ \item The mass of each vertex neighborhood is asymptotic to $\varepsilon^{f/2+d/4}m_i e^{-V(i)}$, where $m_i=(2\pi)^{f/2}(\det H_{f,i})^{-1/2}\int_{\R^d}e^{-q_i(x)}\dd x<\infty$. The zero-noise Gibbs measure $\mu_{\varepsilon,V}$ concentrates on the vertices with weights proportional to $m_i e^{-V(i)}$.
+ \item For fixed sufficiently small $\delta>0$, $\varepsilon^{-(N+1)/2}\mathcal C_{\varepsilon,V}^\delta(a)$ converges to $\sum_{e=ij}g_{e,\delta,V}(a_i-a_j)^2$, with $w_e(s)=(2\pi)^{(N-1)/2}/\sqrt{\det H_\perp(s)}$ in \eqref{eq:conductances}. The sequential full-arc limit $\delta\downarrow0$ exists. For the capacitary starting law $\nu_{A,B}$ of Theorem~\ref{thm:time}, $\varepsilon^{(d+2)/4}\mathbb E_{\nu_{A,B}}\tau_B$ converges to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,\delta,V}$, and then to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,V}$ as $\delta\downarrow0$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+By hypothesis~(a), $U_{{\rm eff},i}$ and $\nabla U_{{\rm eff},i}$ vanish on the whole lines $\mathcal L_i$ near the origin, so the proof of Lemma~\ref{lem:comparison} applies with relative error $O(|x|)$: $|U_{{\rm eff},i}(x)-q_i(x)|\le C|x|^3\operatorname{dist}(x,\mathcal L_i)^2\le C'|x|q_i(x)$. In dimension $d$, the polar radial integral of $e^{-q_i(x)}$ is proportional to $q_i(\omega)^{-d/4}$. Near a zero direction on $S^{d-1}$, the angular integrability condition is
+\[
+ \int_0^c r^{d-2-d/2}\dd r<\infty\quad\Longleftrightarrow\quad d>2.
+\]
+Dominated convergence gives the vertex mass $\varepsilon^{f/2+d/4}m_i e^{-V(i)}(1+o(1))$, whereas compact open-arc tubes contribute $O(\varepsilon^{(N-1)/2})$, which is strictly smaller because $(N-1)/2-(f/2+d/4)=(d-2)/4>0$. The proof of Theorem~\ref{thm:cap} with $N-1$ transverse coordinates gives the Dirichlet exponent $(N+1)/2$. Since $H_\perp$ is bounded along each open arc, $1/w_e$ is bounded and hence integrable up to the endpoints, while interior positivity ensures positive resistance. Subtracting the mass exponent from the Dirichlet exponent gives $(N+1)/2-(f/2+d/4)=(d+2)/4$, and Green's identity yields the hitting-time limit.
+\end{proof}
+
+The case $d=2$ is marginal: the quartic integral diverges logarithmically and Theorem~\ref{thm:general} does not apply.
+
+\section{Six oscillators: an energetic counterpart}\label{sec:six}
+At order six, the signed conference matrix $C_6$ with positive pentagon couplings among vertices $1,\ldots,5$ (and positive couplings to apex $0$) has $C_6^2=5I_6$. By Appendix~\ref{app:six} (Theorem~\ref{thm:six-census}), modulo common rotation the energy \eqref{eq:model} has exactly $132$ physical critical points, all Morse: $20$ global minima at energy $-6$, $30$ index-one saddles at energy $-\sqrt{13+16\sqrt2}$, and no other local minima. The descending trajectories from the $30$ saddles form the dodecahedral graph $G(10,2)$ on the $20$ minima. The first energy barrier is
+\[
+ \Delta=6-\sqrt{13+16\sqrt2}=0.0311293364\ldots.
+\]
+Because the minima are nondegenerate with $\det H_m=9$, the partition function with the minimum energy subtracted is asymptotic to $20(2\pi\varepsilon)^{5/2}/3$.
+
+Every minimum has the same depth and Hessian determinant, every index-one saddle is equivalent by symmetry and connects two distinct minima, and there are no other local minima. Conjugating $\varepsilon(-L_{\varepsilon,0})$ by $e^{-E/(2\varepsilon)}$ gives the Witten Laplacian $\Delta_{\phi,h}^{(0)}$ with $\phi=E/2$ and $h=\varepsilon$. By Michel's Theorem~7.1 on compact manifolds~\cite{michel}, the $20$ small eigenvalues of $-L_{\varepsilon,0}$ are asymptotic to those of the dodecahedral graph Laplacian multiplied by the common edge rate $\kappa e^{-\Delta/\varepsilon}$, where
+\[
+ \kappa=\frac{|\lambda_-(H_s)|}{2\pi}\sqrt{\frac{\det H_m}{|\det H_s|}}.
+\]
+Writing $a=\tfrac12(\sqrt{2\sqrt2-1}+\sqrt2-1)$ and $b=\tfrac12(\sqrt{2\sqrt2-1}-\sqrt2+1)$ for the saddle coordinates in Appendix~\ref{app:six}, the exact saddle Hessian factorization gives $|\lambda_-(H_s)|=2-2a$ and
+\[
+ |\det H_s|=(2-2a)(2+2b)(12ab)(2a^2-2b^2+2a+2b),
+\]
+whence $\kappa\approx0.0308782$. The dodecahedral Laplacian has characteristic polynomial $\lambda(\lambda-5)^4(\lambda-3)^4(\lambda-2)^5(\lambda^2-6\lambda+4)^3$, whose smallest nonzero root is $3-\sqrt5$. Thus the six-oscillator spectral gap obeys
+\begin{equation}\label{eq:sixgap}
+ \lambda_1\sim (3-\sqrt5)\kappa e^{-\Delta/\varepsilon}.
+\end{equation}
+Whereas order six exhibits classical exponential Arrhenius metastability across an energy barrier, order ten produces a polynomial entropic bottleneck across zero-energy arcs.
+
+\section{Open problems}\label{sec:open}
+The central open question for ten oscillators is the full Markov-chain limit. Rescaling time by $\varepsilon^{-3/2}$ and tracking the last visited junction ball as $\varepsilon\downarrow0$ (followed by $\delta\downarrow0$, or on a coupled scale) naturally suggests the reversible six-state Markov generator
+\begin{equation}\label{eq:chain}
+ (Q a)_i=\frac1{m_i}\sum_{e=ij}g_{e,V}(a_j-a_i),\qquad m_i=K e^{-V(s_i)}.
+\end{equation}
+At $V=0$, $Q$ has pairwise transition rates $2g/K$, matching both the mean hitting time in Theorem~\ref{thm:time} and the spectral upper bound \eqref{eq:gapupper}.
+
+\begin{conjecture}[Trace-process convergence]\label{conj:trace}
+Under the time rescaling $\varepsilon^{-3/2}$, the trace of the order-ten diffusion \eqref{eq:generator} on $\bigcup_{i=1}^6 A_i^\delta$ converges in law (as $\varepsilon\downarrow0$, then $\delta\downarrow0$) to the continuous-time Markov chain with generator \eqref{eq:chain}.
+\end{conjecture}
+
+Theorem~\ref{thm:cap} establishes convergence of the Dirichlet form on functions constant on the vertex balls, which does not imply compactness for arbitrary low-energy functions, tightness of the trace process, or exponential holding times. Two concrete open steps remain:
+\begin{enumerate}
+ \item \emph{Local Poincar\'e inequality:} prove a uniform local Poincar\'e estimate in the quartic junction neighborhoods at a timescale faster than $\varepsilon^{-3/2}$.
+ \item \emph{Exclusion of nonground traps:} prove (or refute) the absence of higher-energy local minima of $E$ at $n=10$, which is required to match the upper bound \eqref{eq:gapupper} with a spectral lower bound. (In an exploratory numerical check, $1000$ independent L-BFGS-B runs from random starts all reached energy $-15$ within $10^{-10}$, which is suggestive but not a proof.)
+\end{enumerate}
+
+\appendix
+\section{Exact critical-point census for six oscillators}\label{app:six}
+Fix the order-six signed conference matrix
+\[
+ C_6=\begin{pmatrix}
+ 0&1&1&1&1&1\\
+ 1&0&1&-1&-1&1\\
+ 1&1&0&1&-1&-1\\
+ 1&-1&1&0&1&-1\\
+ 1&-1&-1&1&0&1\\
+ 1&1&-1&-1&1&0
+ \end{pmatrix},\qquad C_6^2=5I_6.
+\]
+Complexifying the stationarity equations of \eqref{eq:model} by setting $w_j=1/z_j$ and compactifying in $X=\mathbb P^5_z\times\mathbb P^5_w$ gives ten bihomogeneous $(1,1)$ equations:
+\begin{align}
+ z_iw_i-z_0w_0&=0,\qquad i=1,\ldots,5,\label{eq:six-prod}\\
+ z_i(C_6w)_i-w_i(C_6z)_i&=0,\qquad i=1,\ldots,5.\label{eq:six-field}
+\end{align}
+The omitted $i=0$ field equation follows from symmetry of $C_6$. The open stratum $z_iw_i\ne0$ is the complexified quotient torus, while the boundary satisfies $z_iw_i=0$ for all $i$.
+
+\begin{theorem}[Order-six degree saturation and dodecahedral network]\label{thm:six-census}
+The scheme defined by \eqref{eq:six-prod}--\eqref{eq:six-field} in $\mathbb P^5_z\times\mathbb P^5_w$ is zero-dimensional of degree $252$. Its boundary consists of $30$ isolated length-two points, and its interior consists of $192$ reduced points: $32$ binary points, $40$ three-phase points, and $120$ quartic points. Exactly $132$ satisfy $|z_j|=1$ in the chart $z_0=w_0=1$, all Morse modulo rotation: $20$ global minima at $E=-6$, $30$ index-one saddles at $E=-\sqrt{13+16\sqrt2}$, $32$ binary equilibria ($6$ at $-5$, $10$ at $-3$, $10$ at $+3$, $6$ at $+5$), $20$ maxima at $E=+6$, and $30$ index-four saddles at $E=+\sqrt{13+16\sqrt2}$. The descending saddle connections between the $20$ minima form the dodecahedral graph $G(10,2)$.
+\end{theorem}
+\begin{proof}
+Let $S=\supp z$ and $T=\supp w$ at a boundary point; then $S,T$ are nonempty and disjoint, and \eqref{eq:six-field} forces $C_6[T,S]z_S=0$ and $C_6[S,T]w_T=0$. Since off-diagonal entries are $\pm1$, neither support is a singleton. Orthogonality of any two distinct rows of $C_6$ means their four remaining entries have two $+1$ and two $-1$ ratios, ruling out $(2,3)$ or $(2,4)$ splits. For a $(3,3)$ split with off-block $R$, $RR^\top=5I_3-A^2$; the $3\times3$ triangle block $A$ has spectrum $\{2,-1,-1\}$ or $\{-2,1,1\}$, so $RR^\top$ has eigenvalues $1,4,4$ and $R$ is invertible. Hence every boundary point has $(|S|,|T|)=(2,2)$ with $\det C_6[T,S]=0$. Each of the $\binom62=15$ pairs $S$ admits two such $T$, each with unique projective kernel vectors, giving exactly $30$ boundary points.
+
+For each of the $30$ boundary points, direct exact rational evaluation of the $10\times10$ Jacobian $J$ of \eqref{eq:six-prod}--\eqref{eq:six-field} in an affine chart shows $\operatorname{rank} J=9$ with a nonzero pure-quadratic obstruction $\ell^\top F(p+tv)=ct^2$ ($c\ne0$) along the left and right null vectors; by the analytic implicit function theorem each boundary point is isolated of local scheme length $2$, contributing $60$ to the degree. Because the boundary is zero-dimensional, any positive-dimensional irreducible component of the projective scheme would lie entirely in the affine open torus, which is impossible. Thus \eqref{eq:six-prod}--\eqref{eq:six-field} is a proper complete intersection of ten $(1,1)$ divisors on $X$, of total B\'ezout degree $[H_z^5H_w^5](H_z+H_w)^{10}=\binom{10}{5}=252$.
+
+Under the signed automorphism group $G$ ($|G|=60$) and anti-automorphism coset $H$ ($|H|=60$) preserving $\pm C_6$, we exhibit $192$ distinct reduced interior points:
+\begin{itemize}
+ \item $32$ binary points ($z_j\in\{\pm1\}$, $z_0=1$), all physical and Morse;
+ \item $40$ three-phase points ($20$ physical minima at $E=-6$ with $z=(1,\frac{1-i\sqrt3}{2},\frac{1-i\sqrt3}{2},1,\frac{1+i\sqrt3}{2},\frac{1+i\sqrt3}{2})$ under $G$, and $20$ physical maxima at $E=+6$ via $H$);
+ \item $120$ quartic points generated by $z=(1,i,-1,-i,x-ib,x+ib)$ where $x$ ranges over the four roots of the irreducible quartic $f(x)=x^4+2x^3+x^2-2x-1$ and $b=x^3+x^2-1$, with energy resultant $t^4-26t^2-343$; two roots are real (giving $30$ physical index-one saddles at $E=-\sqrt{13+16\sqrt2}$ and $30$ physical index-four saddles at $E=+\sqrt{13+16\sqrt2}$ via $H$) and two are complex conjugate (nonphysical).
+\end{itemize}
+Since $60+32+40+120=252$, no other critical points or multiplicities exist. The exact Hessian characteristic polynomials at every orbit confirm nondegeneracy and Morse indices (in particular, the unique negative eigenvalue $2a-2$ at the index-one saddles and the determinant $|\det H_s|$ in Section~\ref{sec:six}). In the invariant two-dimensional phase subspace through the representative saddle $(0,\pi/2,\pi,-\pi/2,\alpha,-\alpha)$, the descending trajectory connects the two minima $(0,2,4,-4,-2,0)\cdot\frac{\pi}{6}$ and $(0,4,6,-2,0,2)\cdot\frac{\pi}{6}$ (up to common shift), and acting by $G$ produces $20$ vertices and $30$ edges isomorphic to $G(10,2)$.
+\end{proof}
+
+\section*{Computational verification}
+The finite algebraic and combinatorial claims used in Sections~\ref{sec:geometry}--\ref{sec:six} and Appendix~\ref{app:six} are verified by two deterministic symbolic bundles in the paper's \texttt{verification/} directory: \texttt{evidence/ten\_mode\_metastability.py} (certifying $C^2=9I_{10}$, the six binary eigenstates, all $15$ pair-cut spectra, the $K_5$ incidence quartic $\Q$, the transverse Hessian $100I$ on the null ray, and the exact conductance $g=\sqrt{30}\pi^4/96$) and \texttt{evidence/six\_mode\_dodecahedron.py} (certifying $C_6^2=5I_6$, $|G|=|H|=60$, the $32$ binary equilibria, the exact $20$-minimum and $30$-saddle orbits and Hessian factorizations, the $30$ rank-$9$ boundary double points, the $G(10,2)$ graph isomorphism and Laplacian polynomial, and the Eyring--Kramers constants). Each bundle carries an independently written standard-library rational replay (\texttt{*\_replay.py}) and a SHA-256 manifest checked by \texttt{python3 verification/verify.py --check}. The illustrative QMC estimate of $K$ and $1000$-start L-BFGS-B search live separately in \texttt{evidence/numerical\_diagnostics.py} and are not load-bearing for any theorem.
+
+\section*{AI assistance disclosure}
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
+
+\begingroup
+\raggedright
+\small
+\begin{thebibliography}{99}
+\bibitem{rudd} T. Rudd, \emph{Balanced Cuts of Conference Matrices: Squared-Spectrum Rigidity and Hermitian Holonomy}, December 2026, \href{https://doi.org/10.5281/zenodo.21766747}{doi:10.5281/zenodo.21766747}.
+\bibitem{strogatz} P. Abdalla, A. S. Bandeira, M. Kassabov, V. Souza, S. H. Strogatz, A. Townsend, Expander graphs are globally synchronizing, \emph{Adv. Math.} (2026), \url{https://arxiv.org/abs/2210.12788}.
+\bibitem{villain} J. Villain, R. Bidaux, J.-P. Carton, R. Conte, Order as an effect of disorder, \emph{J. Physique} 41 (1980), 1263--1272, \href{https://doi.org/10.1051/jphys:0198000410110126300}{doi:10.1051/jphys:0198000410110126300}.
+\bibitem{henley} C. L. Henley, Ordering due to disorder in a frustrated vector antiferromagnet, \emph{Phys. Rev. Lett.} 62 (1989), 2056--2059, \href{https://doi.org/10.1103/PhysRevLett.62.2056}{doi:10.1103/PhysRevLett.62.2056}.
+\bibitem{moessner} R. Moessner, J. T. Chalker, Low-temperature properties of classical, geometrically frustrated antiferromagnets, \emph{Phys. Rev. B} 58 (1998), 12049, \url{https://arxiv.org/abs/cond-mat/9807384}.
+\bibitem{bovier} A. Bovier, M. Eckhoff, V. Gayrard, M. Klein, Metastability in reversible diffusion processes I: Sharp asymptotics for capacities and exit times, \emph{J. Eur. Math. Soc.} 6 (2004), 399--424, \href{https://doi.org/10.4171/JEMS/14}{doi:10.4171/JEMS/14}.
+\bibitem{michel} L. Michel, About small eigenvalues of the Witten Laplacian, \emph{Pure Appl. Anal.} 1 (2019), 149--206, \url{https://arxiv.org/abs/1702.01837}.
+\bibitem{halmos} P. R. Halmos, Two subspaces, \emph{Trans. Amer. Math. Soc.} 144 (1969), 381--389.
+\end{thebibliography}
+\endgroup
+\end{document}

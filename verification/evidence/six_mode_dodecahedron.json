@@ -1,0 +1,285 @@
+{
+  "binary_equilibria": {
+    "-3": {
+      "count": 10,
+      "hessian_charpoly": "lambda*(lambda - 2)*(lambda**2 - 2*lambda - 12)**2"
+    },
+    "-5": {
+      "count": 6,
+      "hessian_charpoly": "lambda*(lambda - 6)*(lambda**2 - 2*lambda - 4)**2"
+    },
+    "3": {
+      "count": 10,
+      "hessian_charpoly": "lambda*(lambda + 2)*(lambda**2 + 2*lambda - 12)**2"
+    },
+    "5": {
+      "count": 6,
+      "hessian_charpoly": "lambda*(lambda + 6)*(lambda**2 + 2*lambda - 4)**2"
+    }
+  },
+  "boundary_exhaustion": {
+    "boundary_double_points": 30,
+    "degree_breakdown": {
+      "binary": 32,
+      "boundary_double": 60,
+      "minima_complex": 40,
+      "saddles_complex": 120
+    },
+    "jacobian_rank": 9,
+    "quadratic_obstruction_all_nonzero": true,
+    "total_degree": 252
+  },
+  "bundle": "six_mode_dodecahedron",
+  "conference_matrix": {
+    "entries": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        1,
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "order": 6,
+    "square_scalar": 5
+  },
+  "dodecahedral_graph": {
+    "edges": 30,
+    "isomorphic_to": "G(10, 2)",
+    "laplacian_charpoly": "lambda*(lambda - 5)**4*(lambda - 3)**4*(lambda - 2)**5*(lambda**2 - 6*lambda + 4)**3",
+    "smallest_nonzero_eigenvalue": "3 - sqrt(5)",
+    "vertex_labels_mod12": [
+      [
+        0,
+        10,
+        0,
+        2,
+        2,
+        10
+      ],
+      [
+        0,
+        10,
+        10,
+        2,
+        2,
+        0
+      ],
+      [
+        0,
+        10,
+        10,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        10,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        10,
+        10,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        10,
+        10,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        10,
+        10,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        10,
+        10
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        10,
+        10
+      ],
+      [
+        0,
+        10,
+        2,
+        2,
+        0,
+        10
+      ],
+      [
+        0,
+        10,
+        0,
+        2,
+        4,
+        8
+      ],
+      [
+        0,
+        10,
+        8,
+        4,
+        2,
+        0
+      ],
+      [
+        0,
+        8,
+        10,
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        10,
+        8,
+        4,
+        2
+      ],
+      [
+        0,
+        4,
+        8,
+        10,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        10,
+        8,
+        4
+      ],
+      [
+        0,
+        2,
+        4,
+        8,
+        10,
+        0
+      ],
+      [
+        0,
+        4,
+        2,
+        0,
+        10,
+        8
+      ],
+      [
+        0,
+        0,
+        2,
+        4,
+        8,
+        10
+      ],
+      [
+        0,
+        8,
+        4,
+        2,
+        0,
+        10
+      ]
+    ],
+    "vertices": 20
+  },
+  "eyring_kramers": {
+    "barrier_decimal_12": "0.0311293364683",
+    "barrier_exact": "6 - sqrt(13 + 16*sqrt(2))",
+    "edge_prefactor_decimal_12": "0.0308782150402",
+    "saddle_det_magnitude_decimal_12": "13.0466196817"
+  },
+  "orbits": [
+    {
+      "energy_expr": "-6",
+      "hessian_charpoly": "t*(t - 4)*(t**2 - 4*t + 3/2)**2",
+      "minimal_poly": "x**2 - 3",
+      "name": "minima",
+      "orbit_size": 20
+    },
+    {
+      "energy_expr": "-4*x**3 - 6*x**2 - 4*x + 5",
+      "hessian_charpoly": "t*(t - 2*x + 2)*(t - 2*x**3 - 2*x**2)*(t**2 - t*(4*x**3 + 4*x**2 + 4*x - 4) + 12*x*(x**3 + x**2 - 1))*(t - 2*x**3 - 4*x**2 - 2*x + 2*(x**3 + x**2 - 1)**2 + 2)",
+      "minimal_poly": "x**4 + 2*x**3 + x**2 - 2*x - 1",
+      "name": "saddles",
+      "orbit_size": 30
+    }
+  ],
+  "saddle_energy_resultant": "t**4 - 26*t**2 - 343",
+  "schema_version": 1,
+  "symmetry_groups": {
+    "signed_anti_automorphisms_H": 60,
+    "signed_automorphisms_G": 60
+  },
+  "trust_boundary": "Exact SymPy symbolic verification of C_6^2=5I, symmetry groups, degree-252 critical-point census, G(10,2) descending graph, Laplacian spectrum, and Eyring-Kramers constants. Does not certify Michel's semiclassical Witten-Laplacian theorem."
+}

@@ -1,0 +1,337 @@
+{
+  "content_sha256": "45123a8626705040e5550dec024d8ccf7cdfd3237eca1685f8efdae5682162ca",
+  "excluded_path_count": 1,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 2082,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "18ec4778c0dc01d95af3598bab641b96b217e2d6abc493d416d9e50dfc6e79c4",
+      "source_blob": "44317e0d2a9739a57c7546120a3bae0cfa6a90fe"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 1139,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5fe0acf6a87653bf31bcad12ad3a43aacc72f02046bf70fc34adc42d8d942065",
+      "source_blob": "0edd4fd280e394d87fd871ceb474c5434f5f2c1c"
+    },
+    {
+      "bytes": 516,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "f94e4764f74df04471a199a18a05939dca104c5badd340c3a818a8140bf7d6df",
+      "source_blob": null
+    },
+    {
+      "bytes": 7201,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "dda56f52bd0026f6366a799bae69ea68c5df8cf243d3a52e056035739d004ab8",
+      "source_blob": "026c43d7248301781d573da21077dbe2338e174a"
+    },
+    {
+      "bytes": 978,
+      "mode": "100644",
+      "path": "figures/draw.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "91137e58b23f79b11e0e713c8fb08539cfcf0879c424286c898835b6fcc7c317",
+      "source_blob": "b2a392a36ffefff0655e41c52bf79d1d43be7380"
+    },
+    {
+      "bytes": 18616,
+      "mode": "100644",
+      "path": "figures/landscapes.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "ae1e27fe5c1f975d7564b2cbbffb303cfa45bd2f1e94817d7a6c75d0993a6f80",
+      "source_blob": "12f673934c021eb4e0e450e6cedf7ab7926644f8"
+    },
+    {
+      "bytes": 25834,
+      "mode": "100644",
+      "path": "figures/tube.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "820181fd0038a3e3507effa47aec21f31e254dbd547d2c8e7e8fc03c8a86e3bc",
+      "source_blob": "46e0f7bc7ca81734b4fc72660b9e448c02e6a7d3"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "9ae203c10f2e27ff1a11363a02ac43747d9766f8f17c975b5d825ed480d120cc",
+      "source_blob": "c06115a1e8e270fb2772ce0ef216d75ab95e492f"
+    },
+    {
+      "bytes": 2629,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "8c6e68012ee70585c3df5d4fdf7bd4dd3565c89ff019158545026ff230cd6cff",
+      "source_blob": "d714db96732ee20b4e8d7687b70c871458326634"
+    },
+    {
+      "bytes": 7,
+      "mode": "100644",
+      "path": "lean/.gitignore",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fde850d24186b6e99c8c0debd641fb3ab85198b109eb66f71a1fea02bd6ea1b3",
+      "source_blob": "01f8cdb637da2370fa79960e25efa59dd8cffd6d"
+    },
+    {
+      "bytes": 1631,
+      "mode": "100644",
+      "path": "lean/ConferenceNoiseMetastability/OrderTenMatrix.lean",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "ee94673c4f857b1c00e132f735ed66860265e6884901a045b916617310455ae8",
+      "source_blob": "9dce417e366fca49f8a1e93561301d9b22faba20"
+    },
+    {
+      "bytes": 1081,
+      "mode": "100644",
+      "path": "lean/README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d617b4c7c9389dfb07ae4334c2e86c3cb7b9632437c2975c03951484bb516b79",
+      "source_blob": "415154bc54dfdd728a43fadda9b80b249a5aa8d5"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "lean/flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "d09429301f88f348b7cbe8de2356bf024efa15063585c21c558afb515c3e77f5",
+      "source_blob": "a94690dcf77745bace173d0826ea8cbdf1cd9d34"
+    },
+    {
+      "bytes": 788,
+      "mode": "100644",
+      "path": "lean/flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "6b8e81e28aea0a7ec08ffe8155c0311667d90fca38aca0a075dd9ed44650debf",
+      "source_blob": "9e3d84818d487fdda8df42904d1378ea268a59db"
+    },
+    {
+      "bytes": 337,
+      "mode": "100644",
+      "path": "lean/lakefile.toml",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "2ace81bc49eb534e02a88f556cdb7c69424afe855c6b00d49b99c0e910c15689",
+      "source_blob": "10548d2669e5863223589f3426e7ec762ea78a6b"
+    },
+    {
+      "bytes": 25,
+      "mode": "100644",
+      "path": "lean/lean-toolchain",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "source_blob": "00f848359b1cdaf7c12cd6b7acc5b4364752e154"
+    },
+    {
+      "bytes": 410987,
+      "mode": "100644",
+      "path": "main.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "1ddf85c7b88a242bde171a29650ea6c888b4cb29858074a97b405c54a30125d7",
+      "source_blob": "abd64cdbc5f890f4ba83e9fdd659285f80b5a78c"
+    },
+    {
+      "bytes": 44729,
+      "mode": "100644",
+      "path": "main.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "cf67f4eee89d763615dfa2e2d25c02cb5591a01879d85322d763a14f399bc1cb",
+      "source_blob": "f2d97ac2f38121e62112d34697d0f8b663448924"
+    },
+    {
+      "bytes": 212,
+      "mode": "100644",
+      "path": "pyproject.toml",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "641fbe94a507c3c92d127f780f2780784f6d854a1d30d8fc24f2fa80bd6e32ae",
+      "source_blob": "43d90072a1f0bb7812d5585e96a8b8d6aa645e06"
+    },
+    {
+      "bytes": 85493,
+      "mode": "100644",
+      "path": "uv.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "0b2d60de39a4bf9e032148c3be6866b3ec97de2a470af729f4696ae1f620ff8d",
+      "source_blob": "37ed823ed5669d6687f1347621c9c8f69f5713b3"
+    },
+    {
+      "bytes": 2638,
+      "mode": "100644",
+      "path": "verification/EVIDENCE.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f4e783d20daba7221e0e93f0228a712789f07cb5fd36513cfa4ff2ac6c6bac78",
+      "source_blob": "6ad64cdd7efbb2fa9f021447919a388cfeea39a6"
+    },
+    {
+      "bytes": 914,
+      "mode": "100644",
+      "path": "verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "a5dae08b935a2e3088d443702812d8569c265e307d34690f574c5cd7a8519f75",
+      "source_blob": "a2a7956d83a9d69f42485ee14c4cc25941cc5693"
+    },
+    {
+      "bytes": 4432,
+      "mode": "100644",
+      "path": "verification/evidence/numerical_diagnostics.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "e5d7a8112bcfb5bfae360ebe935196acd43b3328599f08b63df76d8880492aee",
+      "source_blob": "29b82c9a621b9eea4256e50407512aa317093bf5"
+    },
+    {
+      "bytes": 4618,
+      "mode": "100644",
+      "path": "verification/evidence/six_mode_dodecahedron.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "756a6e0f1e9b7f7976bde1894cad2344bc3c6af00d09ffc7c23dca42f36c1faa",
+      "source_blob": "b6d8ee864036a865f1661f2b81c4f0cb28f91038"
+    },
+    {
+      "bytes": 14243,
+      "mode": "100644",
+      "path": "verification/evidence/six_mode_dodecahedron.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "243c4688ab16e9eccb09e424a6ca8873c879a7e158db9f6703ff15801b1d037b",
+      "source_blob": "510d06c60f53367dd5c42ad7ac5fa725b3b5bdf2"
+    },
+    {
+      "bytes": 5860,
+      "mode": "100644",
+      "path": "verification/evidence/six_mode_dodecahedron_replay.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "46c279e1c633d4f586faa6b7182eeb53671dcd0b6708215f71bc6a2e12b0a86d",
+      "source_blob": "0ad9a57a8a18a4ad46248c03d24d7038514dd37e"
+    },
+    {
+      "bytes": 7501,
+      "mode": "100644",
+      "path": "verification/evidence/ten_mode_metastability.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ebdf815001ebe86bd3cae94d64135e0d6d0d28edf67191226d071d958271dcc2",
+      "source_blob": "e802031127e74beb041d73d570372ed7d7366c2e"
+    },
+    {
+      "bytes": 9767,
+      "mode": "100644",
+      "path": "verification/evidence/ten_mode_metastability.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "25f0eb665499828f94d460d46486e9a5f9ea5224d4d249689030b469adfc6095",
+      "source_blob": "6f1214c2839e800fb04bb6fe1982c323a20d35f0"
+    },
+    {
+      "bytes": 7596,
+      "mode": "100644",
+      "path": "verification/evidence/ten_mode_metastability_replay.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "f886e1b1d9fee001f3019b5ab631ae935bb17a5b98adb3a23477b79516e61096",
+      "source_blob": "ce2f8abab5aade59dd1f38686d78714fb91b1179"
+    },
+    {
+      "bytes": 1709,
+      "mode": "100644",
+      "path": "verification/evidence_manifest.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "415d43e5bd006cec3420f45ab3c907ae21237f96b3f9fd09d8fd81e0853ab8fe",
+      "source_blob": "7fba9f2c44fbb225884bedcd646d96181cce3142"
+    },
+    {
+      "bytes": 4133,
+      "mode": "100644",
+      "path": "verification/verify.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "eb1146ad69b332ea712a3fdf3ba52e5b2383fe943e26f399ac207617de1a0f02",
+      "source_blob": "1415ffc7abea74488312314a5636aaa131acefa2"
+    },
+    {
+      "bytes": 621,
+      "mode": "100644",
+      "path": "visual_proof/README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "dfcd834c71b3c00e80ce173cf3ece227c11c5d1d48aec1d611319ea450a7f9a7",
+      "source_blob": "443360252e4f793fc6bbe79638c3c690985e8dc8"
+    },
+    {
+      "bytes": 312579,
+      "mode": "100644",
+      "path": "visual_proof/noise_visual_proof.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "1466b360ac56ba38be9f9cf9879d08eeed1c37dbc46f47dc7a5d916d0f054be1",
+      "source_blob": "72e3b58beec20d155a504621df5e1e9acb903c58"
+    },
+    {
+      "bytes": 15040,
+      "mode": "100644",
+      "path": "visual_proof/noise_visual_proof.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "6ac3bc113a72cfe3f346320716b65680b2dc764e0f8dd02771a08edee8a1e836",
+      "source_blob": "6fc48e3ce100a5bee21108b95e3b89d6673abc9d"
+    }
+  ],
+  "github": "tavisrudd/conference-noise-metastability",
+  "main_sources": [
+    "main.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "conference-noise-metastability",
+  "schema_version": 1
+}
