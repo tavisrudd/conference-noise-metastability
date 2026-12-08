@@ -30,6 +30,10 @@ For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the fr
 | Byte-reproducible manuscript & visual companion PDFs | pinned Nix TeX toolchain (`SOURCE_DATE_EPOCH=1767225600`) | `make manuscript visual` |
 | Paper-local Lean 4 companion (`lean/`, pinned `v4.36.0`) | base definitions (`OrderTenMatrix.lean`) | `lean/README.md` |
 
+## Acknowledgments
+
+This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). The mathematical question answered here was not among the questions posed at the outset.
+
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
