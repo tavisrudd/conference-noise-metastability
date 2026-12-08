@@ -1,5 +1,7 @@
 # Noise Chooses Six States: Barrierless Metastability in a Conference Network
 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24986561-blue.svg)](https://doi.org/10.5281/zenodo.24986561) · Originally published 2026-12-08 ([10.5281/zenodo.24986562](https://doi.org/10.5281/zenodo.24986562))
+
 Tavis Rudd · December 2026
 
 [Manuscript (PDF)](main.pdf) · [TeX source](main.tex) · [Visual companion (PDF)](visual_proof/noise_visual_proof.pdf) · [Verification guide](verification/README.md)
@@ -32,7 +34,7 @@ For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the fr
 
 ## Acknowledgments
 
-This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). The mathematical question answered here was not among the questions posed at the outset.
+This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). Rather than treating a paper as a fixed, timestamped artifact, we treat it as an open-ended exploration: looking back at our earlier work on [balanced cuts of conference matrices](https://doi.org/10.5281/zenodo.21766747), we asked how that structure might evolve into a dynamical result Steven would appreciate. The mathematical question answered here was not among the questions posed at the outset.
 
 ## AI assistance
 
@@ -45,7 +47,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *Noise Chooses Six States: Barrierless Metastability in a Conference Network*, December 2026. The repository is `tavisrudd/conference-noise-metastability` on GitHub.
+Tavis Rudd, *Noise Chooses Six States: Barrierless Metastability in a Conference Network*, December 2026, DOI [10.5281/zenodo.24986561](https://doi.org/10.5281/zenodo.24986561). The repository is `tavisrudd/conference-noise-metastability` on GitHub.
 
 ## License
 
