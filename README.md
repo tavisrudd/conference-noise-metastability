@@ -4,7 +4,7 @@
 
 Tavis Rudd · December 2026
 
-[Manuscript (PDF)](main.pdf) · [TeX source](main.tex) · [Visual companion (PDF)](visual_proof/noise_visual_proof.pdf) · [Verification guide](verification/README.md)
+[Manuscript (PDF)](main.pdf) · [Illustrated edition (PDF)](main_illustrated.pdf) · [Visual companion (PDF)](visual_proof/noise_visual_proof.pdf) · [TeX source](main.tex) · [Verification guide](verification/README.md)
 
 **We prove that arbitrarily weak isotropic noise concentrates the invariant measure of ten identical phase oscillators with signed conference couplings on six binary configurations, even though the ground-state locus is a connected graph of fifteen circles (thirty geodesic arcs) joining those six states.**
 

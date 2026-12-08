@@ -1,0 +1,21 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.88in,headheight=15pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs,array,graphicx,xcolor,hyperref,fancyhdr}
+\definecolor{navy}{HTML}{193C52}\definecolor{teal}{HTML}{156B70}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Noise Chooses Six States: Barrierless Metastability in a Conference Network}}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\sffamily\color{navy} NOISE CHOOSES SIX STATES}\fancyhead[R]{\small\sffamily\color{navy} \thepage}\fancyfoot{}
+\setlength{\parskip}{4pt}\setlength{\parindent}{0pt}\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]\newtheorem{lemma}[theorem]{Lemma}\newtheorem{corollary}[theorem]{Corollary}\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}\newtheorem{conjecture}[theorem]{Conjecture}
+\newcommand{\R}{\mathbb R}\newcommand{\C}{\mathbb C}\newcommand{\Z}{\mathbb Z}\newcommand{\one}{\mathbf1}\newcommand{\diag}{\operatorname{diag}}\newcommand{\tr}{\operatorname{tr}}\newcommand{\supp}{\operatorname{supp}}\newcommand{\M}{\mathcal M}\newcommand{\Q}{\mathcal Q}\newcommand{\D}{\mathcal D}\newcommand{\E}{\mathcal E}\newcommand{\dd}{\,\mathrm d}\newcommand{\dvol}{\,\mathrm{d}\mathrm{vol}}
+\begin{document}
+\thispagestyle{empty}
+{\color{navy}\fontsize{24}{29}\selectfont\bfseries Noise Chooses Six States:\\Barrierless Metastability in a Conference Network\par}
+\vspace{.12in}
+{\normalsize Tavis Rudd \hfill December 2026}\par\vspace{.14in}\hrule\vspace{.12in}
+\begin{center}\includegraphics[width=.94\linewidth]{figures/landscapes.pdf}\end{center}
+\textbf{Abstract.} We prove that arbitrarily weak isotropic noise concentrates the invariant measure of ten identical phase oscillators with signed conference couplings on six binary configurations, even though the ground-state locus is a connected graph of fifteen circles (thirty geodesic arcs) joining those six states. The partition function is asymptotic to an explicit integral constant $K$ times $\varepsilon^{7/2}$, governed by a uniform quartic normal form at the singular junctions. We prove a two-sided Dirichlet-energy limit on the doubled complete graph $K_6$, obtaining the exact full-arc conductance $g=\sqrt{30}\pi^4/96$ in unnormalized units and a polynomial mean first-passage time of order $\varepsilon^{-3/2}$ for the capacitary boundary starting law. We further prove a uniform local Poincar\'e inequality of spectral gap $\ge c\,\varepsilon/\delta^2 \gg \varepsilon^{3/2}$ inside each quartic junction neighborhood, which implies $L^2(\mu_{\varepsilon,V})$ resolvent convergence and convergence of all finite-dimensional distributions of the time-rescaled stationary process to the six-state Markov chain with generator $(Qa)_i = (K e^{-V(s_i)})^{-1}\sum_{e=ij} g_{e,V}(a_j-a_i)$. The order-ten mass, capacity, first-passage, and Markov-chain results persist under an arbitrary smooth energy perturbation $V$ of size $\varepsilon$, with explicit vertex weights and edge resistances (the one-sided spectral upper bound and the order-six comparison are stated at $V=0$). A general local theorem identifies when a network of quartically singular ground-state curves exhibits this entropic selection ($d>2$ soft modes). By contrast, the six-oscillator conference network has isolated Morse minima forming a dodecahedral saddle graph and an exponential Arrhenius timescale. Both transverse relaxation along a ground-state arc and its stochastic resistance are determined by optical cut eigenvalues.
+\newpage
+\input{body.tex}
+\end{document}

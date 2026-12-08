@@ -6,9 +6,9 @@ PDFLATEX ?= $(TEXSHELL) pdflatex -interaction=nonstopmode -halt-on-error
 UV ?= uv
 SOURCE := main.tex
 
-.PHONY: all check verify verify-sources verify-diagnostics manuscript visual clean
+.PHONY: all check verify verify-sources verify-diagnostics manuscript illustrated visual clean
 
-all: verify manuscript
+all: verify manuscript illustrated visual
 
 check: verify verify-sources manuscript
 
@@ -28,8 +28,12 @@ manuscript:
 	$(PDFLATEX) $(SOURCE)
 	$(PDFLATEX) $(SOURCE)
 
+illustrated:
+	$(PDFLATEX) main_illustrated.tex
+	$(PDFLATEX) main_illustrated.tex
+
 visual:
 	cd visual_proof && $(PDFLATEX) noise_visual_proof.tex && $(PDFLATEX) noise_visual_proof.tex
 
 clean:
-	rm -f main.aux main.log main.out main.toc visual_proof/noise_visual_proof.aux visual_proof/noise_visual_proof.log visual_proof/noise_visual_proof.out
+	rm -f main.aux main.log main.out main.toc main_illustrated.aux main_illustrated.log main_illustrated.out main_illustrated.toc visual_proof/noise_visual_proof.aux visual_proof/noise_visual_proof.log visual_proof/noise_visual_proof.out
