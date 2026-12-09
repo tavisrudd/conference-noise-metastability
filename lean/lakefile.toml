@@ -20,6 +20,7 @@ roots = [
   "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
   "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain",
   "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
 ]
 

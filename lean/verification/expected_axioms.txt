@@ -76,3 +76,9 @@ TavisRudd.Papers.ConferenceNoiseMetastability.rowPair_onCircle: propext, Classic
 TavisRudd.Papers.ConferenceNoiseMetastability.columnPair_onCircle: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.rowGroundState_onCircle: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.columnGroundState_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.positiveEigenvector_additive: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.mixedDifference_orthogonal: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.collinear_unit_twoValues: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.rectangle_centered: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle: propext, Classical.choice, Quot.sound

@@ -84,3 +84,9 @@ Prints the Lean axiom dependencies of every public terminal exported by
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.columnPair_onCircle
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.rowGroundState_onCircle
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.columnGroundState_onCircle
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.positiveEigenvector_additive
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.mixedDifference_orthogonal
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.collinear_unit_twoValues
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.rectangle_centered
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle
