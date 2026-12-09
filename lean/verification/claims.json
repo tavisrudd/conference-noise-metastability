@@ -173,7 +173,7 @@
       "hypotheses": "Hypotheses of thm:general (in particular d > 2), with delta in (0, delta_0] and eps in (0, c_0 delta^4].",
       "conclusion": "Var_{mu_i^{eps,delta}}(f) <= C (delta^2 / eps) D_{eps,V}(f; A_tilde_i^delta) / Z_i^{eps,delta} for all f in H^1(A_tilde_i^delta), giving local Neumann spectral gap at least c eps / delta^2.",
       "cautions": "Absent from Lean. Proved analytically in the manuscript via fast-variable Bakry--Emery conditioning, core/horn/off-horn decomposition, 1D Muckenhoupt Hardy inequalities, and overlap gluing.",
-      "statement_digest": "cbbf42d033841787fe87e4a302f1b5b1f3a914ae288de67f3aecf1ed52e9b43c"
+      "statement_digest": "4461e2eabf1420be4d443819666cde56d3df471ea6a66fb2b6e146d15f9c79b4"
     },
     {
       "manuscript_label": "thm:markov",
@@ -232,7 +232,7 @@
       "hypotheses": "Ric + Hess W >= rho g on Omega with rho > 0; Neumann boundary.",
       "conclusion": "Var_mu(phi) <= (1/rho) int |grad phi|^2 dmu for the normalized weighted measure on Omega.",
       "cautions": "Classical (Bakry-Emery curvature criterion with convex boundary); proof recalled in the appendix via the weighted Bochner/Reilly identity. Absent from Lean.",
-      "statement_digest": "488bd0f018376332f39e9d050c1395b9d5c02b608769d93e2b2b0c817f8cb71c"
+      "statement_digest": "e8a95b96faaaa3a3fc3570a90e1d3a7d51af9235cf5567764d8707b80b39e089"
     },
     {
       "manuscript_label": "lem:cap-geometry",
@@ -260,9 +260,9 @@
       "declarations": [],
       "objects": "Fibre measures mu_x on the fast ball |Y| <= delta_f and fibre partition function zeta_eps(x).",
       "hypotheses": "0 < eps <= eps_1, |x| <= delta_0.",
-      "conclusion": "Fibre Poincare inequality with constant 2 eps/c_1, gradient bound for fibre averages, two-sided bounds on zeta_eps, and the reduction eq:s8-reduction of the cylinder variance to the effective marginal plus a fibre term of size eps.",
+      "conclusion": "Fibre Poincare inequality with constant 2 eps/c_1, gradient bound for fibre averages, two-sided bounds on zeta_eps, and the reduction eq:junction-reduction of the cylinder variance to the effective marginal plus a fibre term of size eps.",
       "cautions": "The reduction needs eps <= C delta^2 to absorb the fibre term. Absent from Lean.",
-      "statement_digest": "95ff7cce56178132f88e58c13111a94b8d02e1d68666492aaeb56dbc70212c1f"
+      "statement_digest": "fbb3eb0b95217e7ae16ebfed61a6340fde4745486232f801cc88e17794c5f86c"
     },
     {
       "manuscript_label": "lem:core",
@@ -282,7 +282,7 @@
       "hypotheses": "R_0 >= 1, r_0 < delta <= delta_0, d > 2.",
       "conclusion": "rho_k comparable to eps^{(d-1)/2} r^{-(d-1)}, radial-derivative bound for cap averages, and horn Poincare inequality with constant kappa delta^2 via Muckenhoupt's weighted Hardy inequality.",
       "cautions": "d > 2 enters through the Hardy constant. Absent from Lean.",
-      "statement_digest": "9abec150343c5cb152c5285f1cd02a338ddf68885c362bdfbc41166daba053cb"
+      "statement_digest": "01315765468b47a119c490f3bde04b89743983db5d3d10956a01af3bfa379dc2"
     },
     {
       "manuscript_label": "lem:exterior",
@@ -290,9 +290,9 @@
       "declarations": [],
       "objects": "Off-horn exterior Omega_ext (rays outside the caps) and its part beyond 2 r_0.",
       "hypotheses": "R_0^4 >= 2(d+2)/c_3, 2 r_0 <= delta <= delta_0.",
-      "conclusion": "Variance on the outer exterior about any constant controlled by kappa eps^{1/2} times the radial energy plus the collar term (ray anchoring), eq:s8-ext.",
+      "conclusion": "Variance on the outer exterior about any constant controlled by kappa eps^{1/2} times the radial energy plus the collar term (ray anchoring), eq:junction-ext.",
       "cautions": "Absent from Lean.",
-      "statement_digest": "d25cfe07209748f06f20c411c9a8ac4fc0ac1a634a7f9e1d675bd67d6885d0a6"
+      "statement_digest": "b7852578ea7d4379dfa774d53820ece28d41f6c2032814bcb381cd20f6208e6d"
     },
     {
       "manuscript_label": "lem:slice",
@@ -302,7 +302,7 @@
       "hypotheses": "0 < eps <= c_0 delta^4, psi in H^1 of the sheared cylinder.",
       "conclusion": "rho_e comparable to eps^{(N-1)/2} r^{-(d-1)}; bar psi_e absolutely continuous with |bar psi_e'|^2 controlled by the slice energy, hence int |bar psi_e'|^2 rho_e <= kappa eps^{-1} D(psi); Holder-type and collar-mean comparisons.",
       "cautions": "General d > 2 (order ten is d = 4, f = 5, N = 9). Absent from Lean.",
-      "statement_digest": "a620ac92e11eca88b22589799cd3a975f8140492306590015b23a944dcc29c32"
+      "statement_digest": "62560b635c0f11a9de18882f72e89d1e237a3ba55d03a4d7cdaa984a6df28bb1"
     },
     {
       "manuscript_label": "lem:tube-limit",
@@ -312,7 +312,7 @@
       "hypotheses": "eps_n -> 0, uniform L^infty bound Lambda_infty and energy bound eps_n^{-5} D(psi_n) <= Lambda_D.",
       "conclusion": "Along a subsequence, F_n converges weakly in H^1 on every bounded transverse cylinder to a function F_e(s) of arc length alone.",
       "cautions": "General d > 2. Absent from Lean.",
-      "statement_digest": "601a058b654cd0876c5a7db3a2389b6880ca4a7c4083666fdc308002b4296fcd"
+      "statement_digest": "7b993f72e5abc704ad851b8dadc4333ae11698c9f3f88142a7686e594bc202d6"
     },
     {
       "manuscript_label": "lem:trace",
@@ -332,7 +332,7 @@
       "hypotheses": "b in R^6, 0 < eta < delta/4.",
       "conclusion": "Constant-flux profile realizing the conductance; Dirichlet-principle identity D(phi_eps - tilde phi_eta) = D(tilde phi_eta) - D(phi_eps) with vanishing scaled limit as eta -> 0, and the limit of the scaled Dirichlet pairing with f in terms of g_{e,delta,V} and tube limits.",
       "cautions": "General d > 2; uses thm:cap on the sheared cylinders. Absent from Lean.",
-      "statement_digest": "61c6ca92bd4aed9b459f8cfd65254e4aa5affa7ce38ef25981b12e285ea4f559"
+      "statement_digest": "cd9da51e56cf41b766f2d5eba3250a65d4862a6e0d1254c72a97b3078c0f7300"
     },
     {
       "manuscript_label": "thm:general-markov",
