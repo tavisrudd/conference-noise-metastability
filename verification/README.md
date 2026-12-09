@@ -22,18 +22,21 @@ order-26 count) and all three independent stdlib replays with:
 make verify-sources
 ```
 
-Run the optional non-load-bearing numerical diagnostics (QMC estimate of $K$ and
-1000-start local search) with:
+Run the optional numerical diagnostics, which no proof uses (quasi-Monte Carlo estimate of $K$
+and 1000-start local search), with:
 
 ```text
 make verify-diagnostics
 ```
 
+The illustrative switching simulation and its figure live in `evidence/simulation/`; see its
+`README.md`. No proof uses it.
+
 ## Formal-annotation and Lean claim-map audit
 
-Checked coverage snapshot: 23 claims; 17 absent; 5 fragmentary; 0 conditional; 1 complete; 98 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 24 claims; 18 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
 
-Dependency-graph coverage: `\uses`, `\imports`, and `\evidence` annotations have been authored for all 10 theorem-like environments and their proofs in `body.tex` (`thm:graph`, `thm:bridge`, `lem:comparison`, `thm:mass`, `thm:cap`, `thm:time`, `thm:general`, `thm:poincare`, `thm:markov`, `thm:six-census`). The Section 9 prose application of `Michel:witten-laplacian` (equation `eq:sixgap`) sits outside a theorem environment and is recorded in `verification/imported-sources.json`.
+Dependency-graph coverage: every theorem-like environment in `body.tex` carries `\coverage`. The `\uses`, `\imports` and `\evidence` annotations are filled for every statement and proof of the main text (including `thm:general-markov` and `cor:conditioned-start`), for the order-six census and for `lem:general-cyl`; the other lemmas of the Poincaré appendix carry `\coverage` only, and their mutual dependencies are stated in the appendix prose. The order-six prose application of `Michel:witten-laplacian` (equation `eq:sixgap`) sits outside a theorem environment and is recorded in `verification/imported-sources.json`.
 
 Check manuscript annotations, imported-source and evidence registries, the deterministic dependency graph (`verification/dependency-graph.dot`), and the Lean claim map with:
 

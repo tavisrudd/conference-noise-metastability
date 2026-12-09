@@ -98,7 +98,7 @@
       "hypotheses": "a, b : Fin 6 with a != b (all thirty ordered pairs); c ranges over an arbitrary commutative ring, tau over the reals.",
       "conclusion": "|S| = 4; W_0 W_1 + W_1 W_0 = 0; W_0^2 + W_1^2 = 9 I; W_1 = W_1^T; W_1^3 = 8 W_1 and G^2 = 8 G; tr G = 48 and the trace of G over S is 24; W(c)^2 = 9 I - (1 - c^2) G; and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G.",
       "cautions": "Fragment: order-ten instance of the algebraic core only. For every ordered pair a != b of the six binary +3 eigenvectors of the order-ten conference matrix, Lean proves (kernel decide) |S| = 4, W_0 W_1 + W_1 W_0 = 0, W_0^2 + W_1^2 = 9 I, W_1 symmetric, W_1^3 = 8 W_1, tr G = 48 and tr_S G = 24 for G = W_1^2 = diag(R R^T, R^T R), and (Mathlib) W(c)^2 = 9 I - (1 - c^2) G over every commutative ring and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G over the reals, with G^2 = 8 G. Not formalized: the general order-n theorem; the Hessian of E and its identification with 3 I - W(cos 2 tau) after switching; the deduction k = 3, h_j = 8/9 from G^2 = 8 G and the traces; the eigenvalue formula ell(1 +/- sqrt(1 - h_j sin^2(2 tau))) with multiplicities; and the transverse Gaussian volume w(tau). The general statement is proved in the manuscript via Halmos two-projection block reduction.",
-      "statement_digest": "07c093efd58d4e2440ea26580de7488a0a6cb5025068967932ce6c7a64e2ecae",
+      "statement_digest": "f182b5fc3ffe375c1ce2ac3a180f7e35506da09b8007e77fa06e92a3e52605e6",
       "terminal_digest": "7e94daeb761c3423ce982b87456d4dba53c79291510087a8b474ce293f033c6b"
     },
     {
@@ -173,7 +173,7 @@
       "hypotheses": "Hypotheses of thm:general (in particular d > 2), with delta in (0, delta_0] and eps in (0, c_0 delta^4].",
       "conclusion": "Var_{mu_i^{eps,delta}}(f) <= C (delta^2 / eps) D_{eps,V}(f; A_tilde_i^delta) / Z_i^{eps,delta} for all f in H^1(A_tilde_i^delta), giving local Neumann spectral gap at least c eps / delta^2.",
       "cautions": "Absent from Lean. Proved analytically in the manuscript via fast-variable Bakry--Emery conditioning, core/horn/off-horn decomposition, 1D Muckenhoupt Hardy inequalities, and overlap gluing.",
-      "statement_digest": "4461e2eabf1420be4d443819666cde56d3df471ea6a66fb2b6e146d15f9c79b4"
+      "statement_digest": "8a792346a4df440ee2f6bb2e3945129f150d5f669ea067516a5df14524da8488"
     },
     {
       "manuscript_label": "thm:markov",
@@ -190,7 +190,7 @@
       "hypotheses": "m_i nonzero (positive for invertibility), c symmetric (nonnegative for invertibility), lambda > 0.",
       "conclusion": "sum_i m_i b_i (Q a)_i = -(1/2) sum_ij c_ij (a_j - a_i)(b_j - b_i); Q self-adjoint in L^2(m); sum_i m_i (Q a)_i = 0 (pi proportional to m is invariant); lambda - Q is bijective on R^6; at V = 0, P_0 = I and d/dt P_t = Q P_t, and sum_i (1/6)(P_t e_i)_i = 1/6 + (5/6) e^{-12 g t/K}.",
       "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
-      "statement_digest": "0365aa7f05e80b1c9b2c8b366caabe2c528604717bb7e38b75a991dd0d88e1e3",
+      "statement_digest": "a4d31b645e326a1284d6b33c4b8b9b94c79abf275644062732db397b50bd3a42",
       "terminal_digest": "ab84f4520514a301588c635a3986432fa817c081024c88078b028de08c2d6078"
     },
     {
@@ -342,7 +342,17 @@
       "hypotheses": "Hypotheses of thm:general (common d > 2, f = N - d, (a), (b), positive normal Hessian on open arcs, edges between distinct vertices), V smooth, 0 < delta <= delta_0, lambda > 0.",
       "conclusion": "At timescale eps^{-(d+2)/4} and every fixed delta: L^2(mu_{eps,V}) resolvent convergence to (lambda - Q)^{-1} v lifted by iota_delta, semigroup convergence, and convergence of all finite-dimensional distributions of the stationary valley-index process to the stationary chain Q.",
       "cautions": "Absent from Lean. No path-space, holding-time, rate or eigenvalue statement. Specializes to thm:markov at d = 4, f = 5, N = 9.",
-      "statement_digest": "6d62a77d2afdb109e7f4a16e2ca3c4d82f4f714c4a39ae95c11ed98594ff8234"
+      "statement_digest": "c2bbd65ea11e3775c31d33bd5de9a34752837fbd295dc36c086ec4216beeeafa"
+    },
+    {
+      "manuscript_label": "cor:conditioned-start",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Quartic-junction graph of thm:general-markov, vertex i, sheared junction cylinder A_i^delta, the diffusion with generator L_{eps,V} started from mu_{eps,V} conditioned on A_i^delta, valley index iota_delta, chain generator Q.",
+      "hypotheses": "Hypotheses of thm:general-markov; fixed 0 < delta <= delta_0 and vertex i.",
+      "conclusion": "Finite-dimensional distributions of iota_delta(X_{eps^{-(d+2)/4} t}) under the conditioned start converge to those of the chain with generator Q started at i; the same holds for initial laws on A_i^delta whose densities relative to the conditioned law are uniformly integrable as eps -> 0.",
+      "cautions": "Absent from Lean. Follows from thm:general-markov (iii) at t_1 = 0 divided by mu(A_i^delta) -> pi_i > 0; the uniformly integrable extension uses the L^2(mu) convergence of the bounded functions W_1 of Step 8. The start is a law with controlled density relative to the conditioned stationary law, not a point; no path-space or holding-time statement.",
+      "statement_digest": "35660acbf60f2350b9b13a9d30723828462946e8b75760f5b0faf74ac0d3dad3"
     },
     {
       "manuscript_label": "lem:general-cyl",

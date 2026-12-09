@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Non-load-bearing numerical diagnostics for conference-noise-metastability.
+"""Numerical diagnostics, used by no proof, for conference-noise-metastability.
 
 Runs two illustrative numerical experiments (neither is a proof or theorem
 dependency):
@@ -68,7 +68,7 @@ def run_qmc_K(seeds: tuple[int, ...] = (11, 19, 29, 37), m_pow: int = 19, cap: f
         )
     return {
         "cap_radius": cap,
-        "load_bearing": False,
+        "used_by_proofs": False,
         "method": f"Scrambled Sobol QMC with singularity subtraction on 10 caps, 2^{m_pow} samples/seed",
         "replicates": replicates,
         "role": "illustrative diagnostic only; no certified error bound",
@@ -101,7 +101,7 @@ def run_order10_search(n_starts: int = 1000, seed: int = 0) -> dict:
     rounded = Counter(round(e, 6) for e in energies)
     return {
         "energy_counts_rounded_6": {str(k): int(v) for k, v in sorted(rounded.items())},
-        "load_bearing": False,
+        "used_by_proofs": False,
         "max_abs_deviation_from_minus_15": max(abs(e + 15.0) for e in energies),
         "max_grad_norm": max(grad_norms),
         "n_starts": n_starts,
@@ -114,7 +114,7 @@ def run_order10_search(n_starts: int = 1000, seed: int = 0) -> dict:
 def main() -> int:
     result = {
         "bundle": "numerical_diagnostics",
-        "load_bearing": False,
+        "used_by_proofs": False,
         "order10_local_search": run_order10_search(),
         "qmc_K_estimate": run_qmc_K(),
     }

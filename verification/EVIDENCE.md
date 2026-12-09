@@ -1,7 +1,8 @@
 # Evidence and trust map
 
-This supplement contains three deterministic exact evidence bundles and one
-non-load-bearing numerical diagnostic script. Each exact bundle has a generator
+This supplement contains three deterministic exact evidence bundles, one
+numerical diagnostic script and one illustrative simulation; no proof uses the
+last two. Each exact bundle has a generator
 (`--check` mode), a canonical sorted JSON certificate, and an independently
 written standard-library replay.
 
@@ -64,10 +65,21 @@ neighbours in $N$, every other point four), and rechecks every eigenvector,
 energy, and witness identity. It does not certify which states noise selects
 at order 26.
 
-## Numerical diagnostics (non-load-bearing)
+## Numerical diagnostics (not used by any proof)
 
 File: `evidence/numerical_diagnostics.py`.
 
 Runs scrambled Sobol QMC with singularity subtraction for $K$ (4 fixed seeds)
-and 1000-start L-BFGS-B optimization on $n=10$. Marked `load_bearing: false`;
+and 1000-start L-BFGS-B optimization on $n=10$. Marked `used_by_proofs: false`;
 no theorem in the manuscript depends on its output.
+
+## Switching simulation (illustrative only)
+
+Directory: `evidence/simulation/` (see its `README.md`).
+
+A Leimkuhler–Matthews integration of the ten-oscillator diffusion at six values of
+$\varepsilon$ from $10^{-2}$ to $3.125\times10^{-4}$, seeded and deterministic, with the
+script that draws `figures/switching.pdf` and writes `summary.json`. Marked
+`used_by_proofs: false`; it illustrates the $\varepsilon^{-3/2}$ scale and the Markov-chain
+limit of Theorem `thm:markov` and certifies nothing. Replay: `./run.sh all` from that
+directory; `sha256sum -c SHA256SUMS` checks the tracked files.

@@ -1,0 +1,63 @@
+{
+ "used_by_proofs": false,
+ "predicted_outside_constant_c": 2.3687,
+ "predicted_residence_K_over_10g": 2.211,
+ "predicted_crossing_Kln2_over_12g": 1.2765,
+ "predicted_agreement_u1": 0.6508355228030016,
+ "runs": [
+  {
+   "eps": 0.01,
+   "hops": 2830,
+   "mean_residence_u": 2.514862,
+   "mean_residence_u_se": 0.045112,
+   "outside_fraction": 0.224442,
+   "crossing_7_12": 1.4857,
+   "conditioned_agreement_u1": 0.69809
+  },
+  {
+   "eps": 0.005,
+   "hops": 2878,
+   "mean_residence_u": 2.483539,
+   "mean_residence_u_se": 0.045251,
+   "outside_fraction": 0.156364,
+   "crossing_7_12": 1.4707,
+   "conditioned_agreement_u1": 0.692609
+  },
+  {
+   "eps": 0.0025,
+   "hops": 2972,
+   "mean_residence_u": 2.399246,
+   "mean_residence_u_se": 0.042481,
+   "outside_fraction": 0.110894,
+   "crossing_7_12": 1.4058,
+   "conditioned_agreement_u1": 0.680202
+  },
+  {
+   "eps": 0.00125,
+   "hops": 2990,
+   "mean_residence_u": 2.387333,
+   "mean_residence_u_se": 0.042357,
+   "outside_fraction": 0.079075,
+   "crossing_7_12": 1.3832,
+   "conditioned_agreement_u1": 0.675169
+  },
+  {
+   "eps": 0.000625,
+   "hops": 3091,
+   "mean_residence_u": 2.306826,
+   "mean_residence_u_se": 0.040204,
+   "outside_fraction": 0.057036,
+   "crossing_7_12": 1.3314,
+   "conditioned_agreement_u1": 0.664812
+  },
+  {
+   "eps": 0.0003125,
+   "hops": 3097,
+   "mean_residence_u": 2.303183,
+   "mean_residence_u_se": 0.040901,
+   "outside_fraction": 0.040253,
+   "crossing_7_12": 1.3452,
+   "conditioned_agreement_u1": 0.664961
+  }
+ ]
+}

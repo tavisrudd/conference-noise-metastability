@@ -5,7 +5,7 @@ Checks:
   1. All three exact JSON certificates (`evidence/ten_mode_metastability.json`,
      `evidence/six_mode_dodecahedron.json`, `evidence/paley25_binary_states.json`)
      via their independent stdlib-only replay modules.
-  2. Byte counts and SHA-256 digests of every load-bearing verification file
+  2. Byte counts and SHA-256 digests of every pinned verification file
      against `verification/evidence_manifest.json`.
   3. Absence of internal workflow identifiers or host-specific paths in all
      publication-facing verification files.
@@ -38,6 +38,25 @@ PINNED_FILES = [
     "verification/evidence/paley25_binary_states.json",
     "verification/evidence/paley25_binary_states.py",
     "verification/evidence/paley25_binary_states_replay.py",
+    "verification/evidence/simulation/Cargo.lock",
+    "verification/evidence/simulation/Cargo.toml",
+    "verification/evidence/simulation/README.md",
+    "verification/evidence/simulation/SHA256SUMS",
+    "verification/evidence/simulation/data/eps-0.000625.json",
+    "verification/evidence/simulation/data/eps-0.0003125.json",
+    "verification/evidence/simulation/data/eps-0.00125.json",
+    "verification/evidence/simulation/data/eps-0.0025.json",
+    "verification/evidence/simulation/data/eps-0.005.json",
+    "verification/evidence/simulation/data/eps-0.01.json",
+    "verification/evidence/simulation/data/step-check/eps-0.0025-h0.0025.json",
+    "verification/evidence/simulation/data/step-check/eps-0.0025-h0.005.json",
+    "verification/evidence/simulation/data/step-check/eps-0.01-h0.0025.json",
+    "verification/evidence/simulation/data/step-check/eps-0.01-h0.005.json",
+    "verification/evidence/simulation/data/trace/eps-0.0025-replica0.tsv",
+    "verification/evidence/simulation/figure.py",
+    "verification/evidence/simulation/run.sh",
+    "verification/evidence/simulation/src/main.rs",
+    "verification/evidence/simulation/summary.json",
     "verification/evidence/six_mode_dodecahedron.json",
     "verification/evidence/six_mode_dodecahedron.py",
     "verification/evidence/six_mode_dodecahedron_replay.py",

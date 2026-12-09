@@ -563,7 +563,7 @@ def main() -> None:
         f"{coverage_counts['absent']} absent; "
         f"{coverage_counts['fragment']} fragmentary; "
         f"{coverage_counts['conditional_deduction']} conditional; "
-        f"{coverage_counts['complete']} complete; {len(terminals)} reviewer terminals, "
+        f"{coverage_counts['complete']} complete; {len(terminals)} interface terminals, "
         f"of which {len(machinery)} are machinery serving no current manuscript claim."
     )
     for readme in (LEAN_README, VERIFICATION_README):

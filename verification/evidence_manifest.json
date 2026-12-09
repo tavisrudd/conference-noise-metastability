@@ -1,16 +1,16 @@
 {
   "files": {
     "verification/EVIDENCE.md": {
-      "bytes": 3885,
-      "sha256": "b1cecb1cc24902c6f3e6e75444129b8d6042d9ef3de876a8217c006c8496a7d7"
+      "bytes": 4527,
+      "sha256": "56463d701755de4a9b00e8d88a891bf677811459432dc61aff88f4c6d84b7d68"
     },
     "verification/README.md": {
-      "bytes": 1926,
-      "sha256": "c97d6aef2d98db078a0f0144632264ee002836eb7d09ff1cc29415cdb04d5163"
+      "bytes": 2211,
+      "sha256": "3ee821043c4070ee205eacec4f36532c954626675b582d7a3ed4ed693ff97a8c"
     },
     "verification/evidence/numerical_diagnostics.py": {
-      "bytes": 4432,
-      "sha256": "e5d7a8112bcfb5bfae360ebe935196acd43b3328599f08b63df76d8880492aee"
+      "bytes": 4440,
+      "sha256": "6271cb9d8266e32a7218997246ea7170bd3599f8beaa3f1991615f56733817e6"
     },
     "verification/evidence/paley25_binary_states.json": {
       "bytes": 9008,
@@ -23,6 +23,82 @@
     "verification/evidence/paley25_binary_states_replay.py": {
       "bytes": 4143,
       "sha256": "07d32e83b70ec3b0a8107a5ceaabf579f3f80f8cb85ff72e1dbc0ead43964d2d"
+    },
+    "verification/evidence/simulation/Cargo.lock": {
+      "bytes": 9947,
+      "sha256": "99661cac1d3a22bd2802a0c77b56561e20d61a87a8bee34e60c4be4d477a2ffd"
+    },
+    "verification/evidence/simulation/Cargo.toml": {
+      "bytes": 276,
+      "sha256": "c0071f29ac71a729e93f678a13fc66d30d8f3eccb0548e83f1ab6a0c705a3a1d"
+    },
+    "verification/evidence/simulation/README.md": {
+      "bytes": 3024,
+      "sha256": "54879f620ddcc6bafb4cebeb0b5f630224762b38520c80fed06eb0f54fd0fcf4"
+    },
+    "verification/evidence/simulation/SHA256SUMS": {
+      "bytes": 1580,
+      "sha256": "d8a944e2098d4237543b894fc926837ffedab17e084baa65e24e012fec870aaf"
+    },
+    "verification/evidence/simulation/data/eps-0.0003125.json": {
+      "bytes": 1746,
+      "sha256": "7e8b00149f3bed583dc38b94c7d1c0ea8bc2bbb0d4bb2306dea7ef5107aa0eeb"
+    },
+    "verification/evidence/simulation/data/eps-0.000625.json": {
+      "bytes": 1745,
+      "sha256": "748e94db939ccbab9adc18c974bbf50402797010871f626adb9a84db5fc6323e"
+    },
+    "verification/evidence/simulation/data/eps-0.00125.json": {
+      "bytes": 1744,
+      "sha256": "baa70d4b7f06005ea33e159880e2f7c35402840c8dfe2f3ad272ec9840b6315c"
+    },
+    "verification/evidence/simulation/data/eps-0.0025.json": {
+      "bytes": 1743,
+      "sha256": "9ff65376d9a13aec47eaf1e96312e3995d544c43f8855d949739ee6b1f85dba7"
+    },
+    "verification/evidence/simulation/data/eps-0.005.json": {
+      "bytes": 1742,
+      "sha256": "90719bf2368ff325a1afed1c6807bf8fd2de696127a391750cdef7eaf100f5ca"
+    },
+    "verification/evidence/simulation/data/eps-0.01.json": {
+      "bytes": 1741,
+      "sha256": "7e94ddae45198649861a4c05d01353639adc53fcbcf8b3f5e7d697060934ef2b"
+    },
+    "verification/evidence/simulation/data/step-check/eps-0.0025-h0.0025.json": {
+      "bytes": 1743,
+      "sha256": "55e4c36c3249880ac90ccdcce047819684d15527b7c4e9f4e2b343eb26b7ff14"
+    },
+    "verification/evidence/simulation/data/step-check/eps-0.0025-h0.005.json": {
+      "bytes": 1742,
+      "sha256": "1ac19a2f911ea5208a48981113ba4ddb11fd9ecc06dec0371d52b5ee85c3b1de"
+    },
+    "verification/evidence/simulation/data/step-check/eps-0.01-h0.0025.json": {
+      "bytes": 1741,
+      "sha256": "e690ce77ab2b310932e4a035b4316a84fc5a9a91183c4a5483bf6608eb99c83a"
+    },
+    "verification/evidence/simulation/data/step-check/eps-0.01-h0.005.json": {
+      "bytes": 1740,
+      "sha256": "fa0da110dda18e8f5beb7378cc5da4318a7675500f79c89a047bdda36c944200"
+    },
+    "verification/evidence/simulation/data/trace/eps-0.0025-replica0.tsv": {
+      "bytes": 26500,
+      "sha256": "b74d85f9cebae31db92e077e7db8bb3253b3c5db43d228cb1d8de1b0c8d5de90"
+    },
+    "verification/evidence/simulation/figure.py": {
+      "bytes": 5905,
+      "sha256": "65de4233d4e0a0ef942c90a0cbc956d365a1ba036a7519e3b155b4a46c1d6a87"
+    },
+    "verification/evidence/simulation/run.sh": {
+      "bytes": 1046,
+      "sha256": "393a2d8136c21c2e7a5605690d4b5fcb72dc7c6fb99a8225c0f6a931de16a5aa"
+    },
+    "verification/evidence/simulation/src/main.rs": {
+      "bytes": 10541,
+      "sha256": "1098a941a873508684159862cead4cf3e9be4902cada53002217288e857ee496"
+    },
+    "verification/evidence/simulation/summary.json": {
+      "bytes": 1504,
+      "sha256": "beee69b70f550feb50534cc028d352c15ee675b46289ac3f6cd3e05b10aafab7"
     },
     "verification/evidence/six_mode_dodecahedron.json": {
       "bytes": 4618,
@@ -49,8 +125,8 @@
       "sha256": "f886e1b1d9fee001f3019b5ab631ae935bb17a5b98adb3a23477b79516e61096"
     },
     "verification/verify.py": {
-      "bytes": 4399,
-      "sha256": "43e8bda140a16ab7825aa0298e64a03cfc304274aa217bebb6cac26cd09772ac"
+      "bytes": 5556,
+      "sha256": "a77122ab2ec86cef7d157c37ed4610d7df97ded96f7ae8fe74bb8fbb2bbcdd83"
     }
   },
   "paper": "conference-noise-metastability",

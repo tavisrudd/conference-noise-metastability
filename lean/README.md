@@ -21,7 +21,7 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 23 claims; 17 absent; 5 fragmentary; 0 conditional; 1 complete; 98 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 24 claims; 18 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`complete`):** for the order-ten conference matrix `C`

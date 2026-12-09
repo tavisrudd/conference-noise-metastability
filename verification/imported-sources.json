@@ -15,7 +15,7 @@
     },
     "Bovier:capacitary-identity": {
       "citation": "bovier",
-      "pinpoint": "Section 2 and Theorem 1.2 (equilibrium-measure representation of mean hitting times via capacity)",
+      "pinpoint": "Section 2, Eq. (2.27) (equilibrium-measure representation of mean hitting times; stated there for a ball, derived by the same Green-identity argument for any regular set)",
       "used": "The exact Green-identity relation E_{nu_{A,B}}[tau_B] = (int h dmu) / cap(A,B) for the capacitary boundary starting law nu_{A,B} = e_{A,B} / cap(A,B).",
       "conventions": [
         {
@@ -32,7 +32,7 @@
     },
     "Michel:witten-laplacian": {
       "citation": "michel",
-      "pinpoint": "Theorem 7.1 (low-lying spectrum of the semiclassical Witten Laplacian on compact manifolds)",
+      "pinpoint": "Theorem 7.1 (singular values of the interaction matrix in the case p(alpha) = 1, type II minima), combined with Theorems 2.8 and 5.8 (eigenvalues of the Witten Laplacian as squares of these singular values, up to a factor 1 + O(e^{-c/h}))",
       "used": "Asymptotic identification of the 20 small eigenvalues of -L_{eps,0} for the order-six conference network with those of the dodecahedral graph Laplacian multiplied by the Eyring--Kramers edge rate kappa exp(-Delta E / eps).",
       "conventions": [
         {
