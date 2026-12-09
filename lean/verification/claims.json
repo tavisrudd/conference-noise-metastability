@@ -135,11 +135,11 @@
       "manuscript_label": "thm:cap",
       "coverage": "absent",
       "declarations": [],
-      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed boundary values a in R^6 on disjoint small balls A_i^delta around the six binary vertices, and the truncated and full arc conductances g_{e,delta,V} and g_{e,V}.",
-      "hypotheses": "delta > 0 is fixed sufficiently small, V is smooth, and a in R^6.",
+      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed boundary values a in R^6 on any family of plateau sets P_i^delta (conditions (P1)-(P2); balls A_i^delta and the sheared cylinders of Section 8 qualify) around the six binary vertices, and the truncated and full arc conductances g_{e,delta,V} and g_{e,V}.",
+      "hypotheses": "0 < delta <= delta_1 fixed, P^delta a family of plateau sets, V smooth, and a in R^6.",
       "conclusion": "lim_{eps -> 0+} eps^{-5} C_{eps,V}^delta(a) = sum_{e=ij} g_{e,delta,V}(a_i - a_j)^2, the sequential limit delta -> 0+ replaces g_{e,delta,V} by g_{e,V}, and at V = 0 every full arc has exact conductance g = sqrt(30) pi^4 / 96.",
       "cautions": "Absent from Lean. Proved analytically in the manuscript via upper test functions and weak H^1 compactness on disjoint tubular charts; the symbolic bundle ten-mode-metastability checks the closed-form evaluation of g.",
-      "statement_digest": "7c8ff1bc06cd982de6c96626584331a6ef8bc8279bb70928068b9a965d0ba31e"
+      "statement_digest": "9a542cd12259228ef1f79f147da0740926af501bf133c84876e0627a56ea6bf4"
     },
     {
       "manuscript_label": "thm:time",
@@ -161,9 +161,9 @@
       "declarations": [],
       "objects": "A smooth nonnegative potential U on a compact flat N-torus whose zero set M is a finite graph of embedded geodesic arcs meeting at quartically singular vertices of common kernel dimension d > 2 and fast dimension f = N - d.",
       "hypotheses": "Positive normal Hessian along every open arc, incident arcs occupying whole line germs L_i at each vertex, U_{eff,i}(x) = q_i(x) + O(|x|^5) with nonnegative homogeneous quartic q_i vanishing precisely on L_i whose spherical Hessian is positive definite on the tangent space of S^{d-1} at each zero direction, vertex balls of radius delta below the scale at which incident arcs are straight segments, and smooth perturbation V.",
-      "conclusion": "Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), capacity scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}.",
+      "conclusion": "Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), total mass Z_{eps,V} ~ eps^{f/2+d/4} sum_i m_i e^{-V(i)}, capacity (for every family of plateau sets) scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}.",
       "cautions": "Absent from Lean. Proved analytically in the manuscript by generalizing lem:comparison, thm:mass, thm:cap, and thm:time.",
-      "statement_digest": "a2247428fb1d565530502414c43cdf1728dc6a1f94ff6859ea0f6bbdbc779b78"
+      "statement_digest": "1e4f685e9c0a21f3e20ead66f4f1f90314a01a2a6f454711a4da450ae292ce63"
     },
     {
       "manuscript_label": "thm:poincare",
@@ -190,7 +190,7 @@
       "hypotheses": "m_i nonzero (positive for invertibility), c symmetric (nonnegative for invertibility), lambda > 0.",
       "conclusion": "sum_i m_i b_i (Q a)_i = -(1/2) sum_ij c_ij (a_j - a_i)(b_j - b_i); Q self-adjoint in L^2(m); sum_i m_i (Q a)_i = 0 (pi proportional to m is invariant); lambda - Q is bijective on R^6; at V = 0, P_0 = I and d/dt P_t = Q P_t, and sum_i (1/6)(P_t e_i)_i = 1/6 + (5/6) e^{-12 g t/K}.",
       "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
-      "statement_digest": "772d1b2dcb459cbbe7e9d9c55b5a632bb4487f545eba3691608cfee97fc1150d",
+      "statement_digest": "39a1700f5226ae29cba8a78cd3036087e9e3f684db0f6e840dbba9458392871f",
       "terminal_digest": "ab84f4520514a301588c635a3986432fa817c081024c88078b028de08c2d6078"
     },
     {
@@ -298,21 +298,21 @@
       "manuscript_label": "lem:slice",
       "coverage": "absent",
       "declarations": [],
-      "objects": "Slice averages bar psi_e on horn slices Sigma_{r,e} (fibre average then cap average) with radial weight rho_e, order-ten model.",
+      "objects": "Slice averages bar psi_e on horn slices Sigma_{r,e} (fibre average then cap average) with radial weight rho_e.",
       "hypotheses": "0 < eps <= c_0 delta^4, psi in H^1 of the sheared cylinder.",
-      "conclusion": "rho_e comparable to eps^4 r^{-3}; bar psi_e absolutely continuous with |bar psi_e'|^2 controlled by the slice energy, hence int |bar psi_e'|^2 rho_e <= kappa eps^{-1} D(psi); Holder-type and collar-mean comparisons.",
-      "cautions": "Order-ten (d = 4, f = 5, N = 9). Absent from Lean.",
-      "statement_digest": "92d639ece455a3cb6a8f1939b627fde92fe562c0cb3c27c4adc2df689a51d378"
+      "conclusion": "rho_e comparable to eps^{(N-1)/2} r^{-(d-1)}; bar psi_e absolutely continuous with |bar psi_e'|^2 controlled by the slice energy, hence int |bar psi_e'|^2 rho_e <= kappa eps^{-1} D(psi); Holder-type and collar-mean comparisons.",
+      "cautions": "General d > 2 (order ten is d = 4, f = 5, N = 9). Absent from Lean.",
+      "statement_digest": "a620ac92e11eca88b22589799cd3a975f8140492306590015b23a944dcc29c32"
     },
     {
       "manuscript_label": "lem:tube-limit",
       "coverage": "absent",
       "declarations": [],
-      "objects": "Rescaled tube functions F_n(s, Yhat) = psi_n(s, sqrt(eps_n) Yhat) on each of the thirty arcs.",
+      "objects": "Rescaled tube functions F_n(s, Yhat) = psi_n(s, sqrt(eps_n) Yhat) on each arc.",
       "hypotheses": "eps_n -> 0, uniform L^infty bound Lambda_infty and energy bound eps_n^{-5} D(psi_n) <= Lambda_D.",
       "conclusion": "Along a subsequence, F_n converges weakly in H^1 on every bounded transverse cylinder to a function F_e(s) of arc length alone.",
-      "cautions": "Order-ten. Absent from Lean.",
-      "statement_digest": "9d1e7f4dd7c3af7ed4e90ff231689c95357ba313d947960c33e53873bf39e551"
+      "cautions": "General d > 2. Absent from Lean.",
+      "statement_digest": "601a058b654cd0876c5a7db3a2389b6880ca4a7c4083666fdc308002b4296fcd"
     },
     {
       "manuscript_label": "lem:trace",
@@ -321,7 +321,7 @@
       "objects": "Slice averages at radius delta and tube limits F_e.",
       "hypotheses": "Setting and subsequence of lem:tube-limit.",
       "conclusion": "lim_n bar psi_{n,e}(delta) = F_e(delta) for every arc e (horn-to-tube trace matching), handling the curved slice and the chart change by volume averages.",
-      "cautions": "Order-ten. Absent from Lean.",
+      "cautions": "General d > 2. Absent from Lean.",
       "statement_digest": "4116f0b0573ae4a76b7c3c077a4ee8d6e2bc9bd71bcaa7f2f727779482e2acf2"
     },
     {
@@ -331,8 +331,28 @@
       "objects": "One-dimensional capacity-minimizing profile phi_{e,eta} on each arc, extended to the torus; minimizer phi_eps with boundary values b on the valleys.",
       "hypotheses": "b in R^6, 0 < eta < delta/4.",
       "conclusion": "Constant-flux profile realizing the conductance; Dirichlet-principle identity D(phi_eps - tilde phi_eta) = D(tilde phi_eta) - D(phi_eps) with vanishing scaled limit as eta -> 0, and the limit of the scaled Dirichlet pairing with f in terms of g_{e,delta,V} and tube limits.",
-      "cautions": "Order-ten; uses thm:cap on the sheared cylinders. Absent from Lean.",
-      "statement_digest": "0a6a10f30ed437580dc8a34d1f6599b2b0294733bc4efa868129f932f5213de6"
+      "cautions": "General d > 2; uses thm:cap on the sheared cylinders. Absent from Lean.",
+      "statement_digest": "61c6ca92bd4aed9b459f8cfd65254e4aa5affa7ce38ef25981b12e285ea4f559"
+    },
+    {
+      "manuscript_label": "thm:general-markov",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Finite quartic-junction graph M of thm:general on a compact flat N-torus with vertex set I, sheared junction cylinders, valley index iota_delta, chain generator Q with masses m_i e^{-V(i)} and full-arc conductances g_{e,V}.",
+      "hypotheses": "Hypotheses of thm:general (common d > 2, f = N - d, (a), (b), positive normal Hessian on open arcs, edges between distinct vertices), V smooth, 0 < delta <= delta_0, lambda > 0.",
+      "conclusion": "At timescale eps^{-(d+2)/4} and every fixed delta: L^2(mu_{eps,V}) resolvent convergence to (lambda - Q)^{-1} v lifted by iota_delta, semigroup convergence, and convergence of all finite-dimensional distributions of the stationary valley-index process to the stationary chain Q.",
+      "cautions": "Absent from Lean. No path-space, holding-time, rate or eigenvalue statement. Specializes to thm:markov at d = 4, f = 5, N = 9.",
+      "statement_digest": "6d62a77d2afdb109e7f4a16e2ca3c4d82f4f714c4a39ae95c11ed98594ff8234"
+    },
+    {
+      "manuscript_label": "lem:general-cyl",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Sheared junction cylinders around the vertices of the graph of thm:general.",
+      "hypotheses": "Hypotheses of thm:general; delta_f small enough that the cylinders are pairwise disjoint; 0 < delta <= delta_0.",
+      "conclusion": "(i) cylinders are plateau sets (P1)-(P2); (ii) cylinder and total masses scale as eps^{f/2+d/4} with limits m_i e^{-V(i)} and Z_0; (iii) capacity limit eps^{-(N+1)/2} C -> sum g_{e,delta,V}(b_i - b_j)^2; (iv) conductance bounds and g_{e,delta,V} - g_{e,V} = O(delta^d).",
+      "cautions": "Absent from Lean. Item (iii) transfers the plateau-set proof of thm:cap with N - 1 transverse coordinates by reference.",
+      "statement_digest": "2c427b7b83ae444d64610d7113d1eaaa2c8395af97f34ca21d0b7bc7fc1d5919"
     }
   ],
   "machinery": [

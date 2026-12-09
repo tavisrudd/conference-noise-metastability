@@ -31,7 +31,7 @@ make verify-diagnostics
 
 ## Formal-annotation and Lean claim-map audit
 
-Checked coverage snapshot: 21 claims; 15 absent; 5 fragmentary; 0 conditional; 1 complete; 98 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 23 claims; 17 absent; 5 fragmentary; 0 conditional; 1 complete; 98 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 Dependency-graph coverage: `\uses`, `\imports`, and `\evidence` annotations have been authored for all 10 theorem-like environments and their proofs in `body.tex` (`thm:graph`, `thm:bridge`, `lem:comparison`, `thm:mass`, `thm:cap`, `thm:time`, `thm:general`, `thm:poincare`, `thm:markov`, `thm:six-census`). The Section 9 prose application of `Michel:witten-laplacian` (equation `eq:sixgap`) sits outside a theorem environment and is recorded in `verification/imported-sources.json`.
 

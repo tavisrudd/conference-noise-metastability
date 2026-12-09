@@ -17,7 +17,7 @@ where $V$ is a fixed smooth real function on $\mathbb T^n/S^1$. Its unique rever
  \D_{\varepsilon,V}(f)=\varepsilon\int |\nabla f|^2 e^{-U/\varepsilon-V}\dvol.
 \end{equation}
 
-The signed model is frustrated and does not fall under the theorem that unsigned expander networks of identical oscillators synchronize globally~\cite{strogatz}. The same signed complete graphs arise in social balance theory: the Paley constructions on six and ten nodes give zero-energy jammed states of the triad energy of Marvel, Strogatz and Kleinberg~\cite{marvel}, whose construction places every edge in equally many balanced and unbalanced triangles, a condition equivalent for signed complete graphs to $C^2=(n-1)I$. Using thermal fluctuations to select special states within a degenerate ground-state manifold is classical order by disorder~\cite{villain,henley,moessner}; in particular, Moessner and Chalker analyze finite four-spin clusters and the breakdown of harmonic approximations at singular states~\cite{moessner}. Their harmonic mode counting~\cite[Eq.~(4.3)]{moessner} already predicts which junctions win: for one-dimensional ground-state arcs meeting at a point with $d$ soft directions it gives a power-law divergence for $d>2$ and a logarithmic one for $d=2$, the dichotomy of Theorem~\ref{thm:general}. Barrierless switching on a graph driven by equilibrium volume is also known. For sticky hard spheres, leading-order transition rates are reciprocal integrals of an equilibrium weight along one-dimensional strata, summed over parallel paths and normalized by the masses of the endpoints~\cite[Eqs.~(28)--(29)]{holmescerfon}. For reflected Brownian motion in narrow tubes around a graph, vertex regions whose volume dominates the tubes produce a continuous-time Markov chain on the vertices at the first critical timescale~\cite[Thm.~1.2]{hsu}. In both settings the geometry is prescribed, by a stickiness parameter or by the tube and vertex radii; here it emerges from one fixed smooth potential as the noise vanishes, and the junctions are quartic singularities rather than prescribed regions. Laplace's method describes the low-temperature limit of a Gibbs measure on a degenerate minimum set and computes it through intrinsic measures when that set is a union of smooth manifolds~\cite{hwang}; at the quartic junctions here the singular mass law of Theorem~\ref{thm:mass} replaces that formula. Reduced dynamics along manifolds of minima~\cite{katzenberger,fkve} and averaging of diffusions onto graphs~\cite{freidlinwentzell} describe continuous motion along a minimum set; on the timescale of Theorem~\ref{thm:markov} the arcs carry vanishing mass and only the occupation of the junctions survives. Metastability has been characterized through capacities~\cite{bovier,beltranlandim} and, for Markov chains, through the resolvent equation~\cite{lms}; Section~\ref{sec:poincare} follows the resolvent route for a diffusion with no energy barrier. Non-quadratic saddles change the Eyring--Kramers prefactor while the escape stays exponential~\cite{berglundgentz}. We construct an explicit solvable conference network with a sharp singular Laplace mass law, a two-sided Dirichlet-form capacity reduction, an explicit polynomial first-passage prefactor, a local Poincar\'e inequality with Markov-chain convergence, and a direct link to the optical exchange spectra of~\cite{rudd}. The dichotomy between orders six and ten has an elementary arithmetic cause: a binary $+\ell$ eigenvector $s\in\{\pm1\}^n$ satisfies $s^\top C s=n\ell\in\Z$, forcing $\ell=\sqrt{n-1}$ to be an integer ($n=10,26,50,\ldots$ for $n\equiv2\pmod4$). Order six ($\ell=\sqrt5$) cannot saturate \eqref{eq:defect} with binary states, and the exact critical-point classification in Section~\ref{sec:six} and Appendix~\ref{app:six} shows that its landscape is Morse with an Arrhenius barrier, whereas order ten ($\ell=3$) saturates \eqref{eq:defect} along a connected graph of zero-energy circles (Figure~\ref{fig:landscapes}). Sections~\ref{sec:geometry}--\ref{sec:poincare} treat order ten and the general quartic-junction principle; Section~\ref{sec:six} contrasts this with order six, whose exact critical-point census is proved in Appendix~\ref{app:six}.
+The signed model is frustrated and does not fall under the theorem that unsigned expander networks of identical oscillators synchronize globally~\cite{strogatz}. The same signed complete graphs arise in social balance theory: the Paley constructions on six and ten nodes give zero-energy jammed states of the triad energy of Marvel, Strogatz and Kleinberg~\cite{marvel}, whose construction places every edge in equally many balanced and unbalanced triangles, a condition equivalent for signed complete graphs to $C^2=(n-1)I$. The identity \eqref{eq:defect} is an instance of the eigenvalue lower bound for classical spin energies, used in this form by Schmidt and Luban, who trace it to Luttinger and Tisza and to Lyons and Kaplan~\cite{schmidtluban}: when the bound is attained, the ground states are the unit-modulus vectors of the extremal eigenspace. Schmidt developed this description in general, representing ground states by positive semidefinite Gram matrices of configurations on an eigenspace and separating global rotations from further degeneracies such as independent rotations of spin subsets~\cite{schmidt2017}; Theorem~\ref{thm:graph} determines that degeneracy for the order-ten conference matrix. Symmetric orthogonal couplings, of which $C/\ell$ is one, were studied for Ising spins by Marinari, Parisi and Ritort and by Parisi and Potters, who found glassy behaviour without quenched disorder and, for the sine model, an exact binary ground state built from a Legendre sequence~\cite{mpr2,parisipotters}. Using thermal fluctuations to select special states within a degenerate ground-state manifold is classical order by disorder~\cite{villain,henley,moessner}; in particular, Moessner and Chalker analyze finite four-spin clusters and the breakdown of harmonic approximations at singular states~\cite{moessner}. Their harmonic mode counting~\cite[Eq.~(4.3)]{moessner} already predicts which junctions win: for one-dimensional ground-state arcs meeting at a point with $d$ soft directions it gives a power-law divergence for $d>2$ and a logarithmic one for $d=2$, the dichotomy of Theorem~\ref{thm:general}. Barrierless switching on a graph driven by equilibrium volume is also known. For sticky hard spheres, leading-order transition rates are reciprocal integrals of an equilibrium weight along one-dimensional strata, summed over parallel paths and normalized by the masses of the endpoints~\cite[Eqs.~(28)--(29)]{holmescerfon}. For reflected Brownian motion in narrow tubes around a graph, vertex regions whose volume dominates the tubes produce a continuous-time Markov chain on the vertices at the first critical timescale~\cite[Thm.~1.2]{hsu}. In both settings the geometry is prescribed, by a stickiness parameter or by the tube and vertex radii; here it emerges from one fixed smooth potential as the noise vanishes, and the junctions are quartic singularities rather than prescribed regions. Laplace's method describes the low-temperature limit of a Gibbs measure on a degenerate minimum set and computes it through intrinsic measures when that set is a union of smooth manifolds~\cite{hwang}; at the quartic junctions here the singular mass law of Theorem~\ref{thm:mass} replaces that formula. Reduced dynamics along manifolds of minima~\cite{katzenberger,fkve} and averaging of diffusions onto graphs~\cite{freidlinwentzell} describe continuous motion along a minimum set; on the timescale of Theorem~\ref{thm:markov} the arcs carry vanishing mass and only the occupation of the junctions survives. Metastability has been characterized through capacities~\cite{bovier,beltranlandim} and, for Markov chains, through the resolvent equation~\cite{lms}; Section~\ref{sec:poincare} follows the resolvent route for a diffusion with no energy barrier. Non-quadratic saddles change the Eyring--Kramers prefactor while the escape stays exponential~\cite{berglundgentz}. We construct an explicit solvable conference network with a sharp singular Laplace mass law, a two-sided Dirichlet-form capacity reduction, an explicit polynomial first-passage prefactor, a local Poincar\'e inequality with Markov-chain convergence, and a direct link to the optical exchange spectra of~\cite{rudd}. The dichotomy between orders six and ten has an elementary arithmetic cause: a binary $+\ell$ eigenvector $s\in\{\pm1\}^n$ satisfies $s^\top C s=n\ell\in\Z$, forcing $\ell=\sqrt{n-1}$ to be an integer ($n=10,26,50,\ldots$ for $n\equiv2\pmod4$). Order six ($\ell=\sqrt5$) cannot saturate \eqref{eq:defect} with binary states, and the exact critical-point classification in Section~\ref{sec:six} and Appendix~\ref{app:six} shows that its landscape is Morse with an Arrhenius barrier, whereas order ten ($\ell=3$) saturates \eqref{eq:defect} along a connected graph of zero-energy circles (Figure~\ref{fig:landscapes}). Sections~\ref{sec:geometry}--\ref{sec:poincare} treat order ten and the general quartic-junction principle; Section~\ref{sec:six} contrasts this with order six, whose exact critical-point census is proved in Appendix~\ref{app:six}.
 
 \begin{figure}[htbp]
 \centering
@@ -156,10 +156,16 @@ The shear $(x,y)\mapsto(x,Y)$ with $Y=y-y(x)$ has Jacobian $1$. Set $x=\varepsil
 At $V=0$ the six binary states carry equal limiting mass $1/6$. Any fixed closed subarc interior, thickened by a small normal tube avoiding other arcs and vertices, carries normalized mass of order $\varepsilon^{1/2}$, with longitudinal conditional density tending to the normalized restriction of $e^{-V}$ times \eqref{eq:weight}.
 
 \section{An exact electrical network at low noise}\label{sec:capacity}
-For each binary vertex $s_i$, let $A_i^\delta$ be the closed ambient metric ball of sufficiently small fixed radius $\delta>0$; the six balls are disjoint. For prescribed values $a=(a_1,\ldots,a_6)\in\R^6$, define
+Fix $\delta_1>0$ so small that the arcs incident to each binary vertex $s_i$ are straight segments within distance $2\delta_1$ of $s_i$. For $0<\delta\le\delta_1$, call disjoint closed sets $P_1^\delta,\ldots,P_6^\delta$ \emph{plateau sets} if
+\begin{itemize}
+ \item[(P1)] $P_i^\delta\cap\M$ is the closed star of arc length $\delta$ at $s_i$, that is, the points of the incident arcs at arc distance at most $\delta$ from $s_i$;
+ \item[(P2)] for every $\eta\in(0,\delta)$ there is $\rho>0$ such that, in the tubular chart $(s,y)$ of each arc incident to $s_i$, the points with $s\le\delta-\eta$ and $|y|\le\rho$ lie in $P_i^\delta$, and the points with $\delta+\eta\le s\le L-\delta-\eta$ and $|y|\le\rho$ lie in no $P_j^\delta$.
+\end{itemize}
+The closed ambient balls $A_i^\delta$ of radius $\delta$ are plateau sets, and so are the sheared cylinders of Section~\ref{sec:poincare}. For plateau sets $P^\delta$ and prescribed values $a=(a_1,\ldots,a_6)\in\R^6$, define
 \begin{equation}\label{eq:variational}
- \mathcal C_{\varepsilon,V}^{\delta}(a)=\inf\{\D_{\varepsilon,V}(f): f\in H^1,\ f=a_i\ \text{a.e. on }A_i^\delta\}.
+ \mathcal C_{\varepsilon,V}^{\delta}(a)=\inf\{\D_{\varepsilon,V}(f): f\in H^1,\ f=a_i\ \text{a.e. on }P_i^\delta\}.
 \end{equation}
+Unless stated otherwise, $P_i^\delta=A_i^\delta$.
 For an open arc $e$ with endpoints $i,j$, parameterize by arclength $s\in[0,L]$ and write $w_e(s)$ for \eqref{eq:weight} with $\tau=s/v$. Define the truncated and full conductances
 \begin{equation}\label{eq:conductances}
  g_{e,\delta,V}=\left(\int_\delta^{L-\delta}\frac{e^{V(e(s))}}{w_e(s)}\dd s\right)^{-1},\qquad
@@ -170,7 +176,7 @@ Both are finite and positive because $1/w_e(s)$ vanishes cubically at the endpoi
 \begin{theorem}[Two-sided capacity asymptotic]\label{thm:cap}%
 \coverage{absent}%
 \uses{thm:bridge}%
-For every fixed sufficiently small $\delta>0$ and every $a\in\R^6$,
+For every family of plateau sets, every fixed $\delta\in(0,\delta_1]$ and every $a\in\R^6$,
 \begin{equation}\label{eq:cap}
  \lim_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^{\delta}(a)=\sum_{e=ij} g_{e,\delta,V}(a_i-a_j)^2.
 \end{equation}
@@ -186,18 +192,18 @@ On any compact regular arc segment, use a flat tubular chart with arclength $s$ 
 \]
 and the normal weight integrated on the $\sqrt\varepsilon$ scale converges to $w_e(s)e^{-V(e(s))}$.
 
-\emph{Upper bound.} Fix $0<\eta\ll\delta$. On each arc choose a smooth longitudinal profile joining $a_i$ to $a_j$ over $[\delta+\eta,L-\delta-\eta]$, constant near its ends, and extend it constantly in the transverse directions across a smaller tube. Extend globally to a smooth admissible function that is constant on neighborhoods of the balls and adjoining arc collars, patching only outside a neighborhood of $\M$ where $U$ is bounded below by a positive constant. Tubular Gaussian integration shows that $\varepsilon^{-5}\D_{\varepsilon,V}$ converges to the sum of the one-dimensional energies
+\emph{Upper bound.} Fix $0<\eta\ll\delta$. On each arc choose a smooth longitudinal profile joining $a_i$ to $a_j$ over $[\delta+\eta,L-\delta-\eta]$, constant near its ends, and extend it constantly in the transverse directions across a smaller tube. By (P1) and compactness, each $P_i^\delta$ has a closed neighborhood $N_i$ with $N_i\cap\M$ inside the star of arc length $\delta+\eta/2$. Extend globally to a smooth admissible function equal to $a_i$ on $N_i$ and on the adjoining arc collars, patching only outside a neighborhood of $\M$ where $U$ is bounded below by a positive constant. Tubular Gaussian integration shows that $\varepsilon^{-5}\D_{\varepsilon,V}$ converges to the sum of the one-dimensional energies
 \[
  \int_{\delta+\eta}^{L-\delta-\eta} w_e(s)e^{-V(e(s))}|f'_e(s)|^2\dd s.
 \]
 By Cauchy--Schwarz, the infimum over profiles is $(a_i-a_j)^2\bigl(\int_{\delta+\eta}^{L-\delta-\eta}e^{V(e(s))}/w_e(s)\dd s\bigr)^{-1}$, approximated by smooth profiles constant in endpoint collars. Letting $\eta\downarrow0$ gives the upper bound.
 
-\emph{Lower bound.} Pass to a subsequence realizing $\liminf_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^\delta(a)$ and take near-minimizers $f_\varepsilon$; by the upper bound their scaled energies are uniformly bounded. Clipping $f_\varepsilon$ to $[\min a_i,\max a_i]$ cannot increase $\D_{\varepsilon,V}$. Fix $0<\eta<\delta$ and disjoint tubes over $[\delta-\eta,L-\delta+\eta]$ whose endpoint collars lie strictly inside the balls $A_i^\delta,A_j^\delta$ (where arc distance agrees with ambient distance). Rescale $y=\sqrt\varepsilon\,Y$ and set $F_\varepsilon(s,Y)=f_\varepsilon(s,\sqrt\varepsilon Y)$. On each cylinder $|Y|<R$, the scaled energy controls
+\emph{Lower bound.} Pass to a subsequence realizing $\liminf_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^\delta(a)$ and take near-minimizers $f_\varepsilon$; by the upper bound their scaled energies are uniformly bounded. Clipping $f_\varepsilon$ to $[\min a_i,\max a_i]$ cannot increase $\D_{\varepsilon,V}$. Fix $0<\eta<\delta$ and disjoint tubes over $[\delta-\eta,L-\delta+\eta]$ whose endpoint collars $s\in[\delta-\eta,\delta-\eta/2]$ and $s\in[L-\delta+\eta/2,L-\delta+\eta]$ lie, on the $\sqrt\varepsilon$ scale, inside $P_i^\delta$ and $P_j^\delta$ by (P2). Rescale $y=\sqrt\varepsilon\,Y$ and set $F_\varepsilon(s,Y)=f_\varepsilon(s,\sqrt\varepsilon Y)$. On each cylinder $|Y|<R$, the scaled energy controls
 \[
  \int\!\int\bigl(|\partial_s F_\varepsilon|^2+\varepsilon^{-1}|\nabla_Y F_\varepsilon|^2\bigr)
  e^{-U(s,\sqrt\varepsilon Y)/\varepsilon-V(s,\sqrt\varepsilon Y)}\dd Y\dd s.
 \]
-On this bounded cylinder the weight converges uniformly to a positive Gaussian weight, so $F_\varepsilon$ is bounded in $H^1$ and $\nabla_Y F_\varepsilon\to0$ in $L^2$. Taking a diagonal subsequence simultaneously across all $R\in\mathbb N$ and all $30$ disjoint tubes, $F_\varepsilon$ converges weakly in $H^1$ on each cylinder to a function $F_e(s)$ independent of $Y$, attaining the traces $a_i,a_j$ at the endpoints (since the collars lie inside $A_i^\delta,A_j^\delta$ for small $\varepsilon$). Weak lower semicontinuity, followed by $R\to\infty$ via monotone convergence, gives the lower bound
+On this bounded cylinder the weight converges uniformly to a positive Gaussian weight, so $F_\varepsilon$ is bounded in $H^1$ and $\nabla_Y F_\varepsilon\to0$ in $L^2$. Taking a diagonal subsequence simultaneously across all $R\in\mathbb N$ and all $30$ disjoint tubes, $F_\varepsilon$ converges weakly in $H^1$ on each cylinder to a function $F_e(s)$ independent of $Y$, attaining the traces $a_i,a_j$ at the endpoints (since the collars lie inside $P_i^\delta,P_j^\delta$ for small $\varepsilon$). Weak lower semicontinuity, followed by $R\to\infty$ via monotone convergence, gives the lower bound
 \[
  \int_{\delta-\eta}^{L-\delta+\eta}w_e(s)e^{-V(e(s))}|F_e'(s)|^2\dd s
 \]
@@ -270,8 +276,12 @@ Let $U\ge0$ be a smooth potential on a compact flat $N$-torus whose zero set $\M
 \end{itemize}
 Fix a smooth perturbation $V$ on the torus and consider the diffusion $L_{\varepsilon,V}=\varepsilon\Delta-\nabla(U+\varepsilon V)\cdot\nabla$ with Dirichlet form $\D_{\varepsilon,V}$ and disjoint small ambient vertex balls $A_i^\delta$ of radius $\delta$ below the scale at which the arcs through each vertex are straight segments. Then:
 \begin{enumerate}
- \item The mass of each vertex neighborhood is asymptotic to $\varepsilon^{f/2+d/4}m_i e^{-V(i)}$, where $m_i=(2\pi)^{f/2}(\det H_{f,i})^{-1/2}\int_{\R^d}e^{-q_i(x)}\dd x<\infty$. The zero-noise Gibbs measure $\mu_{\varepsilon,V}$ concentrates on the vertices with weights proportional to $m_i e^{-V(i)}$, and under $\mu_{\varepsilon,V}$ the scaled energy defect $U/\varepsilon$ converges in law to $\operatorname{Gamma}(f/2+d/4,1)$.
- \item For fixed sufficiently small $\delta>0$, $\varepsilon^{-(N+1)/2}\mathcal C_{\varepsilon,V}^\delta(a)$ converges to $\sum_{e=ij}g_{e,\delta,V}(a_i-a_j)^2$, with $w_e(s)=(2\pi)^{(N-1)/2}/\sqrt{\det H_\perp(s)}$ in \eqref{eq:conductances}, and the sequential limit $\delta\downarrow0$ replaces $g_{e,\delta,V}$ by the finite positive full-arc conductance $g_{e,V}$. For the capacitary starting law $\nu_{A,B}$ of Theorem~\ref{thm:time}, $\varepsilon^{(d+2)/4}\mathbb E_{\nu_{A,B}}\tau_B$ converges to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,\delta,V}$, and then to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,V}$ as $\delta\downarrow0$.
+ \item The mass of each vertex neighborhood is asymptotic to $\varepsilon^{f/2+d/4}m_i e^{-V(i)}$, where
+ \[
+  m_i=(2\pi)^{f/2}(\det H_{f,i})^{-1/2}\int_{\R^d}e^{-q_i(x)}\dd x<\infty.
+ \]
+ The partition function satisfies $Z_{\varepsilon,V}\sim\varepsilon^{f/2+d/4}\sum_im_ie^{-V(i)}$, the zero-noise Gibbs measure $\mu_{\varepsilon,V}$ concentrates on the vertices with weights proportional to $m_i e^{-V(i)}$, and under $\mu_{\varepsilon,V}$ the scaled energy defect $U/\varepsilon$ converges in law to $\operatorname{Gamma}(f/2+d/4,1)$.
+ \item For every family of plateau sets (conditions (P1)--(P2) of Section~\ref{sec:capacity}) and fixed sufficiently small $\delta>0$, $\varepsilon^{-(N+1)/2}\mathcal C_{\varepsilon,V}^\delta(a)$ converges to $\sum_{e=ij}g_{e,\delta,V}(a_i-a_j)^2$, with $w_e(s)=(2\pi)^{(N-1)/2}/\sqrt{\det H_\perp(s)}$ in \eqref{eq:conductances}, and the sequential limit $\delta\downarrow0$ replaces $g_{e,\delta,V}$ by the finite positive full-arc conductance $g_{e,V}$. For the capacitary starting law $\nu_{A,B}$ of Theorem~\ref{thm:time}, $\varepsilon^{(d+2)/4}\mathbb E_{\nu_{A,B}}\tau_B$ converges to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,\delta,V}$, and then to $m_i e^{-V(i)}/\sum_{e\ni i}g_{e,V}$ as $\delta\downarrow0$.
 \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -283,7 +293,7 @@ Fix a vertex $i$, drop the index, and use orthogonal vertex coordinates $(x,y)\i
 \]
 In particular $U_{\rm eff}>0$ off $\mathcal L$ for $|x|<1/C'$, and since the fast Hessian is positive definite, $\M\cap A^\delta$ is exactly the star of segments $\mathcal L\cap\{|x|\le\delta\}$ (with $y=0$). Thus the incident arcs enter the vertex as straight segments, which is the geometric content of hypothesis~(a).
 
-\emph{Step 2: vertex mass.} At fixed $x$ the fast variables contribute $(2\pi\varepsilon)^{f/2}\det H_f(x)^{-1/2}e^{-V(x+y(x))}$ up to a factor $1+o(1)$ uniform for $|x|\le\delta/2$, where $H_f(x)$ is the fast Hessian at $x+y(x)$; there the fast range contains a ball of fixed radius. The shell $\delta/2\le|x|\le\delta$, where the ambient ball truncates the fast directions, carries mass $O(\varepsilon^{(N-1)/2})$ by the tube estimate of Step~3 and is negligible. Rescale $x=\varepsilon^{1/4}X$; since $H_f$ and $V$ are continuous, their values converge to those at the vertex for each fixed $X$. By Step~1, $U_{\rm eff}(\varepsilon^{1/4}X)/\varepsilon=q(X)\bigl(1+O(\varepsilon^{1/4}|X|)\bigr)$, which converges to $q(X)$ pointwise and is at least $q(X)/2$ on $|X|\le\delta\varepsilon^{-1/4}$ for $\delta\le1/(2C')$. In polar coordinates $\int_{\R^d}e^{-q/2}\dd X=c_d\int_{S^{d-1}}q(\omega)^{-d/4}\dd\omega$, and near a zero direction $q(\omega)\asymp\theta^2$ in the geodesic distance $\theta$, so the angular integral converges if and only if
+\emph{Step 2: vertex mass.} At fixed $x$ the fast variables contribute $(2\pi\varepsilon)^{f/2}\det H_f(x)^{-1/2}e^{-V(x+y(x))}$ up to a factor $1+o(1)$ uniform for $|x|\le\delta/2$, where $H_f(x)$ is the fast Hessian at $x+y(x)$; there the fast range contains a ball of fixed radius. The shell $\delta/2\le|x|\le\delta$, where the ambient ball truncates the fast directions, carries mass $O(\varepsilon^{(N-1)/2})$ and is negligible: there the fast factor is at most $\kappa\varepsilon^{f/2}$ because the fast Hessian is bounded below, and $U_{\rm eff}\ge q/2\ge\tfrac c2|x|^2\operatorname{dist}(x,\mathcal L)^2$ by Step~1, so the soft integral over the shell is a Gaussian tube integral around the lines $\mathcal L$ of order $\varepsilon^{(d-1)/2}$, as in Step~3. Rescale $x=\varepsilon^{1/4}X$; since $H_f$ and $V$ are continuous, their values converge to those at the vertex for each fixed $X$. By Step~1, $U_{\rm eff}(\varepsilon^{1/4}X)/\varepsilon=q(X)\bigl(1+O(\varepsilon^{1/4}|X|)\bigr)$, which converges to $q(X)$ pointwise and is at least $q(X)/2$ on $|X|\le\delta\varepsilon^{-1/4}$ for $\delta\le1/(2C')$. In polar coordinates $\int_{\R^d}e^{-q/2}\dd X=c_d\int_{S^{d-1}}q(\omega)^{-d/4}\dd\omega$, and near a zero direction $q(\omega)\asymp\theta^2$ in the geodesic distance $\theta$, so the angular integral converges if and only if
 \[
  \int_0^{c}\theta^{-d/2}\,\theta^{d-2}\dd\theta<\infty\quad\Longleftrightarrow\quad d>2 .
 \]
@@ -295,7 +305,7 @@ Dominated convergence gives $\mu$-mass $\varepsilon^{f/2+d/4}m_ie^{-V(i)}(1+o(1)
 
 \emph{Step 5: time.} Green's identity for the capacitary measure, as in Theorem~\ref{thm:time}, expresses the mean hitting time as vertex mass divided by capacity, and $(N+1)/2-(f/2+d/4)=(d+2)/4$ gives the timescale $\varepsilon^{-(d+2)/4}$.
 
-Hypothesis~(a) is used in Step~1 (whole lines in the zero set, hence the comparison and the straight entry of the arcs), hypothesis~(b) in Steps~1--2 (quartic scaling and finiteness of $m_i$), $d>2$ in Steps~2--3, positivity of $H_\perp$ in Steps~3--4, and the requirement that edges join distinct vertices in Step~5, so that every arc connects two plateaus.
+Hypothesis~(a) is used in Step~1 (whole lines in the zero set, hence the comparison and the straight entry of the arcs), hypothesis~(b) in Steps~1--2 (quartic scaling and finiteness of $m_i$), $d>2$ in Steps~2--3, positivity of $H_\perp$ in Steps~3--4, and the requirement that edges join distinct vertices in Step~5, where it makes the sum over arcs at $i$ in the hitting-time limit a sum over arcs that leave $P_i^\delta$ (a loop at $i$ would carry no flux).
 \uses{lem:comparison, thm:cap}%
 \end{proof}
 
@@ -308,7 +318,7 @@ In the local orthogonal vertex coordinates $(x,y)\in\R^d\times\R^f$ of Section~\
 \[
  \widetilde A_i^\delta=\bigl\{(x,y):|x|\le\delta,\ |y-y_i(x)|\le\delta_f\bigr\},
 \]
-where $\delta_f>0$ is fixed small enough that $D^2_{yy}U(x+y_i(x)+Y)\ge c_1 I_f$ uniformly on $\widetilde A_i^\delta$. Along every ground-state line in $\mathcal L_i$ we have $y_i(x)=0$ and $|x|=s$, so $\widetilde A_i^\delta\cap\M$ coincides with the geodesic star $\{s\le\delta\}$. In the upper-bound construction of Theorem~\ref{thm:cap}, the smooth test function is patched to be constant on $\widetilde A_i^\delta$; because $U\ge c\delta_f^2>0$ off $\M$ along the lateral boundary of $\widetilde A_i^\delta$, the patching error remains exponentially small, so Theorems~\ref{thm:mass}--\ref{thm:general} hold verbatim with $\widetilde A_i^\delta$ in place of $A_i^\delta$. In the lower bound of Theorem~\ref{thm:cap}, the transverse cylinders of radius $R\sqrt\varepsilon$ around an arc meet $\partial\widetilde A_i^\delta$ only where $s=\delta+O(\varepsilon R^2/\delta)$, so the longitudinal interval $[\delta,L-\delta]$ is unchanged in the limit. Write $\mu_i^{\varepsilon,\delta}$ for $\mu_{\varepsilon,V}$ conditioned on $\widetilde A_i^\delta$ and $Z_i^{\varepsilon,\delta}=\int_{\widetilde A_i^\delta}e^{-U/\varepsilon-V}\dvol$.
+where $\delta_f>0$ is fixed small enough that $D^2_{yy}U(x+y_i(x)+Y)\ge c_1 I_f$ uniformly on $\widetilde A_i^\delta$. Along every ground-state line in $\mathcal L_i$ we have $y_i(x)=0$ and $|x|=s$, so $\widetilde A_i^\delta\cap\M$ coincides with the geodesic star $\{s\le\delta\}$, which is (P1). Near an arc at arc length $s$ we have $|x|=s+O(|y|^2/s)$ and $|Y|=O(|y|)$, so tube points with $s\le\delta-\eta$ and small $|y|$ lie in $\widetilde A_i^\delta$ and those with $s\ge\delta+\eta$ do not, which is (P2). Taking $\delta_f$ small enough that the six cylinders are pairwise disjoint, they are therefore plateau sets, and Theorem~\ref{thm:cap} applies to them directly. Their masses have the asymptotics of Theorem~\ref{thm:mass}, because $\widetilde A_i^\delta$ and $A_i^\delta$ differ only in regions of mass $O(\varepsilon^{(N-1)/2})$ along the arcs and exponentially small mass off $\M$. Write $\mu_i^{\varepsilon,\delta}$ for $\mu_{\varepsilon,V}$ conditioned on $\widetilde A_i^\delta$ and $Z_i^{\varepsilon,\delta}=\int_{\widetilde A_i^\delta}e^{-U/\varepsilon-V}\dvol$.
 
 \begin{theorem}[Local Poincar\'e inequality at a quartic junction]\label{thm:poincare}%
 \coverage{absent}%
@@ -322,71 +332,163 @@ where $\D_{\varepsilon,V}(f;\widetilde A_i^\delta)=\varepsilon\int_{\widetilde A
 \end{theorem}
 \emph{Strategy of proof.} The proof is given in Appendix~\ref{app:poincare}. A Neumann Bakry--\'Emery bound in the fast fibre reduces the inequality to the $d$-dimensional effective marginal (Lemma~\ref{lem:fibre}); this step uses $\varepsilon\le\delta^2$. The soft ball is split into a core of radius $2r_0$ with $r_0=R_0\varepsilon^{1/4}$, polar horns around the null directions, and the off-horn exterior, which are glued through collars to the core mean. The core and the exterior contribute $O(\varepsilon^{1/2})$ (Lemmas~\ref{lem:core} and~\ref{lem:exterior}). The horns carry the constant $\delta^2$ through Muckenhoupt's weighted Hardy inequality with weight $r^{-(d-1)}$, and this is where $d>2$ enters (Lemma~\ref{lem:horn}).
 
-Write $\mathcal E_\delta=\bigcup_{i=1}^6\widetilde A_i^\delta$, $\widetilde m_i=K e^{-V(s_i)}$, $Z_0=\sum_{j=1}^6\widetilde m_j$, and $\pi_i=\widetilde m_i/Z_0$, and define the valley index $\iota_\delta(x)=i$ for $x\in\widetilde A_i^\delta$ ($\iota_\delta(x)=0$ on $\mathcal E_\delta^c$). Let $Q$ be the reversible six-state Markov generator
+Let $\mathcal I$ be the finite vertex set of the graph $\M$ of Theorem~\ref{thm:general}. For an arc $e$ joining $i$ to $j$ write $L_e$ for its length and parametrize it by arclength $s\in[0,L_e]$ from $i$. Plateau sets $P_i^\delta$, $i\in\mathcal I$, are defined by (P1)--(P2) of Section~\ref{sec:capacity} with $L$ replaced by $L_e$, and the conductances $g_{e,\delta,V}$ and $g_{e,V}$ by \eqref{eq:conductances} with $L=L_e$ and the weight $w_e(s)=(2\pi)^{(N-1)/2}/\sqrt{\det H_\perp(s)}$ of Theorem~\ref{thm:general}. Write
+\[
+ \mathcal E_\delta=\bigcup_{i\in\mathcal I}\widetilde A_i^\delta,\qquad
+ \widetilde m_i=m_ie^{-V(i)},\qquad Z_0=\sum_{j\in\mathcal I}\widetilde m_j,\qquad \pi_i=\frac{\widetilde m_i}{Z_0},
+\]
+with $m_i$ the vertex mass constant of Theorem~\ref{thm:general}, and define the valley index $\iota_\delta(x)=i$ for $x\in\widetilde A_i^\delta$ and $\iota_\delta(x)=0$ on $\mathcal E_\delta^c$. For $u\in\R^{\mathcal I}$ put $u_0:=0$, so that $u_{\iota_\delta}$ is the function equal to $u_i$ on $\widetilde A_i^\delta$ and to $0$ on $\mathcal E_\delta^c$. Let $Q$ be the Markov generator on $\R^{\mathcal I}$
 \begin{equation}\label{eq:chain}
  (Q a)_i=\frac1{\widetilde m_i}\sum_{e=ij}g_{e,V}(a_j-a_i),
 \end{equation}
-acting on $\R^6$ with invariant distribution $\pi$.
+where the sum runs over the arcs $e$ incident to $i$, parallel arcs counted separately, and $j$ is the other endpoint of $e$. With $D_{\widetilde m}=\operatorname{diag}(\widetilde m_i)$ and $\mathcal G_0$ the graph Laplacian with conductances $g_{e,V}$, we have $Q=-D_{\widetilde m}^{-1}\mathcal G_0$; so $Q$ is self-adjoint and non-positive on $\ell^2(\pi)$, and $\pi$ is invariant. For the order-ten network $\mathcal I$ has six elements and $\widetilde m_i=Ke^{-V(s_i)}$.
 
-\begin{theorem}[Resolvent and finite-dimensional Markov-chain convergence]\label{thm:markov}%
-\coverage{fragment}%
-\lean{chainGenerator_dirichlet, chainGenerator_selfAdjoint, chainGenerator_stationary, chainResolvent_bijective, symmetricSemigroup_kolmogorov, symmetricSemigroup_autocorrelation}%
-For the order-ten diffusion \eqref{eq:generator}, fix any $\lambda>0$, any $\delta\in(0,\delta_0]$ with $\delta_0$ as in Theorem~\ref{thm:poincare}, and $\mathsf v=(\mathsf v_1,\ldots,\mathsf v_6)\in\R^6$, extended to $\mathsf v_\delta(x)=\mathsf v_i$ on $\widetilde A_i^\delta$ and $0$ on $\mathcal E_\delta^c$. Let $f_{\varepsilon,\delta}=(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})^{-1}\mathsf v_\delta$ and $a=(\lambda-Q)^{-1}\mathsf v\in\R^6$. Then
-\begin{equation}\label{eq:resolvent}
- \lim_{\varepsilon\downarrow0}\bigl\|f_{\varepsilon,\delta}-a_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0,
-\end{equation}
-where $a_0:=0$. Consequently, for the stationary diffusion $X_t^\varepsilon$ sped up by $\varepsilon^{-3/2}$, every finite-dimensional distribution of $\iota_\delta(X_{\varepsilon^{-3/2}t}^\varepsilon)$ converges to the corresponding finite-dimensional distribution of the stationary Markov chain with generator $Q$, as $\varepsilon\downarrow0$. No path-space or holding-time convergence is claimed.
+\begin{theorem}[Markov-chain limit at quartic junctions]\label{thm:general-markov}%
+\coverage{absent}%
+\uses{thm:general, thm:poincare}%
+Assume the hypotheses of Theorem~\ref{thm:general}: a compact flat $N$-torus, a zero set $\M$ that is a finite graph of embedded geodesic arcs with positive normal Hessian along each open arc, every edge joining two distinct vertices, a kernel of common dimension $d>2$ and a positive fast block of dimension $f=N-d$ at every vertex, and hypotheses (a) and (b). Let $V$ be smooth, let $\widetilde A_i^\delta$ be the sheared junction cylinders, let $c_0$ be the constant of Theorem~\ref{thm:poincare}, and let $\delta_0$ be the constant of that theorem after the reduction made before Lemma~\ref{lem:general-cyl}. Fix $\lambda>0$, $\delta\in(0,\delta_0]$ and $\mathsf v\in\R^{\mathcal I}$, and put $\mathsf v_\delta=\mathsf v_{\iota_\delta}$,
+\[
+ L_\varepsilon=\varepsilon^{-(d+2)/4}L_{\varepsilon,V},\qquad
+ f_{\varepsilon,\delta}=(\lambda-L_\varepsilon)^{-1}\mathsf v_\delta,\qquad a=(\lambda-Q)^{-1}\mathsf v\in\R^{\mathcal I}.
+\]
+Then:
+\begin{enumerate}
+ \item[(i)] \emph{Resolvents.}
+ \begin{equation}\label{eq:general-resolvent}
+  \lim_{\varepsilon\downarrow0}\bigl\|f_{\varepsilon,\delta}-a_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0 .
+ \end{equation}
+ \item[(ii)] \emph{Semigroups.} For every $t\ge0$,
+ \begin{equation}\label{eq:general-semigroup}
+  \lim_{\varepsilon\downarrow0}\bigl\|e^{tL_\varepsilon}\mathsf v_\delta-(e^{tQ}\mathsf v)_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0 .
+ \end{equation}
+ \item[(iii)] \emph{Finite-dimensional distributions.} Let $X^\varepsilon$ be the stationary diffusion with generator $L_{\varepsilon,V}$ and law $\mu_{\varepsilon,V}$ at time $0$. As $\varepsilon\downarrow0$, every finite-dimensional distribution of $t\mapsto\iota_\delta\bigl(X^\varepsilon_{\varepsilon^{-(d+2)/4}t}\bigr)$ converges to the corresponding finite-dimensional distribution of the stationary Markov chain on $\mathcal I$ with generator $Q$ and initial law $\pi$.
+\end{enumerate}
+The graph need not be connected, and nothing is assumed about critical points of $U$ off $\M$. No path-space or holding-time convergence is claimed, and no rate in $\varepsilon$.
 \end{theorem}
+
+The proof has two inputs of different kinds. The local Poincar\'e inequality makes $f_{\varepsilon,\delta}$ nearly constant on each cylinder, with variance of order $\delta^2\varepsilon^{(d-2)/4}$; this is the step that needs $d>2$ a second time, after the finiteness of $m_i$. The capacity asymptotics for the cylinders identify the limit of the Dirichlet pairing of $f_{\varepsilon,\delta}$ with a harmonic profile as a sum over arcs of conductance times the difference of the end values of a one-dimensional limit $F_e$. The remaining difficulty is to identify the value of $F_e$ at the mouth $s=\delta$ of a junction with the cylinder mean. Along the horn the radial weight is comparable to $\varepsilon^{(N-1)/2}r^{-(d-1)}$, whose resistance over $[r_0,\delta]$ is of order $\varepsilon^{-(N-1)/2}\delta^d$; hence the slice averages move by at most a multiple of $\delta^{d/2}$ between the core and the mouth. This error does not vanish with $\varepsilon$. It is removed at the end by comparing two values of $\delta$.
+
 \begin{proof}
-By the maximum principle, $\|f_{\varepsilon,\delta}\|_\infty\le\|\mathsf v\|_\infty/\lambda$. Testing $(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})f_{\varepsilon,\delta}=\mathsf v_\delta$ against $f_{\varepsilon,\delta}$ in $L^2(\mu_{\varepsilon,V})$ gives $\varepsilon^{-5}\D_{\varepsilon,V}(f_{\varepsilon,\delta})\le C$ uniformly in $\varepsilon,\delta$ (using $Z_{\varepsilon,V}\sim Z_0\varepsilon^{7/2}$). By Theorem~\ref{thm:poincare},
-\begin{equation}\label{eq:val-var}
- \operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(f_{\varepsilon,\delta})
- \le C\frac{\delta^2}{\varepsilon}\cdot\frac{\varepsilon^5}{\varepsilon^{7/2}}=C'\delta^2\varepsilon^{1/2}\longrightarrow0
- \qquad(\varepsilon\downarrow0).
+The exponents are related by
+\begin{equation}\label{eq:general-exponents}
+ \frac{N-1}2=\frac f2+\frac{d-1}2,\qquad\frac{N+1}2-\Bigl(\frac f2+\frac d4\Bigr)=\frac{d+2}4,\qquad\frac{N-1}2-\Bigl(\frac f2+\frac d4\Bigr)=\frac{d-2}4 .
 \end{equation}
+Throughout, $\kappa\in[1,\infty)$ is a constant of the kind fixed in Appendix~\ref{app:poincare}, with the junction data of all vertices; it does not depend on $\varepsilon$, $\delta$, $\lambda$, $\mathsf v$ or $b$, and its value may change between occurrences. Write $P^\varepsilon_t=e^{tL_\varepsilon}$, $\underline m=\min_i\widetilde m_i$, $\bar g=\max_eg_{e,\delta_0,V}$, and let $n_{\M}$ be the number of arcs.
 
-Write $\Lambda_\infty=\|\mathsf v\|_\infty/\lambda$ and let $\Lambda_{\D}$ be the uniform bound on $\varepsilon^{-5}\D_{\varepsilon,V}(f_{\varepsilon,\delta})$ just obtained; it does not depend on $\delta$. In \eqref{eq:val-var} the constant is independent of $\delta$ by Theorem~\ref{thm:poincare} and \eqref{eq:s8-Z}. Let $a_i^{\varepsilon,\delta}=\int_{\widetilde A_i^\delta}f_{\varepsilon,\delta}\dd\mu_i^{\varepsilon,\delta}$, so $|a_i^{\varepsilon,\delta}|\le\Lambda_\infty$. Fix $\delta\in(0,\delta_0]$ and a sequence $\varepsilon_n\downarrow0$ with $\varepsilon_n\le c_0\delta^4$. Passing to a subsequence, $a^{\varepsilon_n,\delta}\to a^{(\delta)}\in\R^6$; passing to a further subsequence, Lemma~\ref{lem:tube-limit} applies to $\psi_n=f_{\varepsilon_n,\delta}$ and provides the limits $F_e$ on the thirty arcs. All limits below are along this subsequence.
+\emph{Step 1: a priori bounds.} By Lemma~\ref{lem:general-cyl}(ii) there is $\varepsilon_2>0$, depending on $U$ and $V$ only, such that $Z_{\varepsilon,V}\le2Z_0\,\varepsilon^{f/2+d/4}$ for $\varepsilon\le\varepsilon_2$. Since $f_{\varepsilon,\delta}=\int_0^\infty e^{-\lambda t}P^\varepsilon_t\mathsf v_\delta\dd t$ and $P^\varepsilon_t$ is a contraction of $L^\infty$, we have $\|f_{\varepsilon,\delta}\|_\infty\le\Lambda_\infty:=\|\mathsf v\|_\infty/\lambda$. Testing $(\lambda-L_\varepsilon)f_{\varepsilon,\delta}=\mathsf v_\delta$ against $f_{\varepsilon,\delta}$ in $L^2(\mu_{\varepsilon,V})$ gives
+\[
+ \lambda\|f_{\varepsilon,\delta}\|^2_{L^2(\mu_{\varepsilon,V})}+\frac{\varepsilon^{-(d+2)/4}}{Z_{\varepsilon,V}}\D_{\varepsilon,V}(f_{\varepsilon,\delta})=\langle\mathsf v_\delta,f_{\varepsilon,\delta}\rangle_{\mu_{\varepsilon,V}}\le\frac{\|\mathsf v\|_\infty^2}\lambda ,
+\]
+and therefore, by \eqref{eq:general-exponents},
+\begin{equation}\label{eq:general-energy}
+ \varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(f_{\varepsilon,\delta})\le\Lambda_{\D}:=\frac{2Z_0\|\mathsf v\|_\infty^2}{\lambda}\qquad(0<\varepsilon\le\varepsilon_2),
+\end{equation}
+a bound that does not depend on $\delta$. By Theorem~\ref{thm:poincare}, \eqref{eq:s8-Z} and \eqref{eq:general-exponents}, for every $i\in\mathcal I$, $\delta\in(0,\delta_0]$ and $\varepsilon\le\min(c_0\delta^4,\varepsilon_2)$,
+\begin{equation}\label{eq:general-val-var}
+ \operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(f_{\varepsilon,\delta})
+ \le\kappa\,\frac{\delta^2}{\varepsilon}\cdot\frac{\Lambda_{\D}\,\varepsilon^{(N+1)/2}}{\varepsilon^{f/2+d/4}}=\kappa\,\Lambda_{\D}\,\delta^2\varepsilon^{(d-2)/4},
+\end{equation}
+which tends to $0$ with $\varepsilon$ because $d>2$.
 
-For $b\in\R^6$ let $\phi_\varepsilon$ be the minimizer of Lemma~\ref{lem:profile}; it is the $L_{\varepsilon,V}$-harmonic extension of $b$ from $\E_\delta$ and takes values in $[\min b,\max b]$. Testing the resolvent equation against $\phi_\varepsilon$ gives
+\emph{Step 2: compactness.} Let $a_i^{\varepsilon,\delta}=\int f_{\varepsilon,\delta}\dd\mu_i^{\varepsilon,\delta}$, so $|a_i^{\varepsilon,\delta}|\le\Lambda_\infty$. Fix $\delta\in(0,\delta_0]$ and a sequence $\varepsilon_n\downarrow0$ with $\varepsilon_n\le\min(c_0\delta^4,\varepsilon_2)$. After passing to a subsequence, $a^{\varepsilon_n,\delta}\to a^{(\delta)}\in\R^{\mathcal I}$, and Lemma~\ref{lem:tube-limit} applies to $\psi_n=f_{\varepsilon_n,\delta}$ and provides the limits $F_e$ on all arcs. All limits in Steps~3 and~4 are along this subsequence.
+
+\emph{Step 3: pairing with a harmonic profile.} For $b\in\R^{\mathcal I}$ let $\phi_\varepsilon$ be the minimizer of Lemma~\ref{lem:profile}; it equals $b_i$ on $\widetilde A_i^\delta$ and takes values in $[\min b,\max b]$. Testing the resolvent equation against $\phi_\varepsilon$,
 \[
  \lambda\langle f_{\varepsilon,\delta},\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}
- +\frac{\varepsilon^{7/2}}{Z_{\varepsilon,V}}\,\varepsilon^{-5}\D_{\varepsilon,V}(f_{\varepsilon,\delta},\phi_\varepsilon)
- =\langle \mathsf v_\delta,\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}.
+ +\frac{\varepsilon^{f/2+d/4}}{Z_{\varepsilon,V}}\,\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(f_{\varepsilon,\delta},\phi_\varepsilon)
+ =\langle\mathsf v_\delta,\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}} .
 \]
-Since $\phi_\varepsilon=b_i$ on $\widetilde A_i^\delta$, we have $\langle f_{\varepsilon,\delta},\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}=\sum_ib_i\,\mu_{\varepsilon,V}(\widetilde A_i^\delta)\,a_i^{\varepsilon,\delta}+O\bigl(\Lambda_\infty\|b\|_\infty\mu_{\varepsilon,V}(\E_\delta^c)\bigr)$, which converges to $Z_0^{-1}\sum_i\widetilde m_ia_i^{(\delta)}b_i$ by Theorem~\ref{thm:mass}; likewise $\langle \mathsf v_\delta,\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}\to Z_0^{-1}\sum_i\widetilde m_i\mathsf v_ib_i$. By Lemma~\ref{lem:profile}(iv) and $Z_{\varepsilon,V}\sim Z_0\varepsilon^{7/2}$,
+Here $\langle f_{\varepsilon,\delta},\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}=\sum_ib_i\,\mu_{\varepsilon,V}(\widetilde A_i^\delta)\,a_i^{\varepsilon,\delta}+\int_{\E_\delta^c}f_{\varepsilon,\delta}\phi_\varepsilon\dd\mu_{\varepsilon,V}$, and the last integral is at most $\Lambda_\infty\|b\|_\infty\mu_{\varepsilon,V}(\E_\delta^c)$. By Lemma~\ref{lem:general-cyl}(ii) the first term converges to $Z_0^{-1}\sum_i\widetilde m_ia_i^{(\delta)}b_i$; likewise $\langle\mathsf v_\delta,\phi_\varepsilon\rangle_{\mu_{\varepsilon,V}}\to Z_0^{-1}\sum_i\widetilde m_i\mathsf v_ib_i$. By Lemma~\ref{lem:profile}(iv) and $Z_{\varepsilon,V}\sim Z_0\varepsilon^{f/2+d/4}$,
 \[
- \frac{\varepsilon^{-3/2}}{Z_{\varepsilon,V}}\D_{\varepsilon,V}(f_{\varepsilon,\delta},\phi_\varepsilon)
- \longrightarrow\frac1{Z_0}\sum_{e=ij}g_{e,\delta,V}(b_j-b_i)\bigl(F_e(L-\delta)-F_e(\delta)\bigr).
+ \frac{\varepsilon^{-(d+2)/4}}{Z_{\varepsilon,V}}\D_{\varepsilon,V}(f_{\varepsilon,\delta},\phi_\varepsilon)
+ \longrightarrow\frac1{Z_0}\sum_{e=ij}g_{e,\delta,V}(b_j-b_i)\bigl(F_e(L_e-\delta)-F_e(\delta)\bigr).
 \]
-It remains to identify the endpoint values. Let $e$ issue from $i$ and let $\bar f_e$ be the slice average \eqref{eq:s8-slice} of $f_{\varepsilon,\delta}$: the conditional expectation of $f_{\varepsilon,\delta}$ under $\mu_{\varepsilon,V}$ on the slice $\Sigma_{r,e}$, that is, the fibre average over $|Y|\le\delta_f$ against $\mu_x$ followed by the average over $\omega\in\mathcal C_e$ against the $\omega$-marginal $\lambda_r$. Then
+
+\emph{Step 4: the end values.} Let $e$ issue from $i$ and let $\bar f_e$ be the slice average \eqref{eq:s8-slice} of $f_{\varepsilon,\delta}$. Then
 \[
 \begin{aligned}
  |F_e(\delta)-a_i^{(\delta)}|\le{}&\lim_n|F_e(\delta)-\bar f_e(\delta)|+\limsup_n|\bar f_e(\delta)-\bar f_e(r_0)|\\
  &+\limsup_n|\bar f_e(r_0)-m_{e,0}|+\limsup_n|m_{e,0}-a_i^{\varepsilon_n,\delta}|,
 \end{aligned}
 \]
-where $m_{e,0}$ is the collar mean of Lemma~\ref{lem:slice}(iv). The first term is $0$ by Lemma~\ref{lem:trace}. The second is at most $(\kappa\Lambda_{\D})^{1/2}\delta^2$ by Lemma~\ref{lem:slice}(iii). The third is at most $(\kappa R_0^4\Lambda_{\D}\,\varepsilon_n)^{1/2}\to0$ by Lemma~\ref{lem:slice}(iii), since $m_{e,0}$ is a mean of values $\bar f_e(r)$ with $r\in[r_0,2r_0]$. The fourth tends to $0$ by Lemma~\ref{lem:slice}(iv) and \eqref{eq:val-var}. Thus $|F_e(\delta)-a_i^{(\delta)}|\le(\kappa\Lambda_{\D})^{1/2}\delta^2$ with $\kappa$ independent of $\delta$, and likewise $|F_e(L-\delta)-a_j^{(\delta)}|\le(\kappa\Lambda_{\D})^{1/2}\delta^2$. Every limit point $a^{(\delta)}$ therefore satisfies
-\[
- \lambda\sum_{i=1}^6 \widetilde m_i a_i^{(\delta)}b_i+\sum_{e=ij}g_{e,\delta,V}(a_i^{(\delta)}-a_j^{(\delta)})(b_i-b_j)
- =\sum_{i=1}^6 \widetilde m_i\mathsf v_ib_i+O(\delta^2\|b\|).
-\]
-Write $D_{\widetilde m}=\operatorname{diag}(\widetilde m_i)$ and $\mathcal G_\delta$ for the graph Laplacian with conductances $g_{e,\delta,V}$, so that $Q=-D_{\widetilde m}^{-1}\mathcal G_0$ with $\mathcal G_0$ built from $g_{e,V}$. Since $\lambda D_{\widetilde m}+\mathcal G_\delta\ge\lambda\min_i\widetilde m_i\,I$ uniformly in $\delta$, every limit point obeys $a^{(\delta)}=(\lambda D_{\widetilde m}+\mathcal G_\delta)^{-1}D_{\widetilde m}\mathsf v+O(\delta^2)$. The limit point was arbitrary, so $\limsup_{\varepsilon\downarrow0}|a^{\varepsilon,\delta}-(\lambda D_{\widetilde m}+\mathcal G_\delta)^{-1}D_{\widetilde m}\mathsf v|\le C\delta^2$ for the whole family. As $\delta\downarrow0$, $g_{e,\delta,V}\to g_{e,V}$ and $(\lambda D_{\widetilde m}+\mathcal G_\delta)^{-1}D_{\widetilde m}\mathsf v\to(\lambda D_{\widetilde m}+\mathcal G_0)^{-1}D_{\widetilde m}\mathsf v=(\lambda-Q)^{-1}\mathsf v=a$. Combined with \eqref{eq:val-var} and $\mu_{\varepsilon,V}(\mathcal E_\delta^c)\to0$, this proves \eqref{eq:resolvent}.
+where $m_{e,0}$ is the collar mean of Lemma~\ref{lem:slice}(iv). The first term is $0$ by Lemma~\ref{lem:trace}. The second is at most $(\kappa\Lambda_{\D})^{1/2}\delta^{d/2}$ by Lemma~\ref{lem:slice}(iii) and \eqref{eq:general-energy}. The third is at most $(\kappa\Lambda_{\D}\,\varepsilon_n^{d/4})^{1/2}\to0$ by Lemma~\ref{lem:slice}(iii), since $m_{e,0}$ is a mean of values $\bar f_e(r)$ with $r\in[r_0,2r_0]$. The fourth tends to $0$ by Lemma~\ref{lem:slice}(iv) and \eqref{eq:general-val-var}. The same holds at the far end. Hence
+\begin{equation}\label{eq:general-mouth}
+ |F_e(\delta)-a_i^{(\delta)}|\le(\kappa\Lambda_{\D})^{1/2}\delta^{d/2},\qquad|F_e(L_e-\delta)-a_j^{(\delta)}|\le(\kappa\Lambda_{\D})^{1/2}\delta^{d/2},
+\end{equation}
+with $\kappa$ independent of $\delta$.
 
-Write $L_\varepsilon=\varepsilon^{-3/2}L_{\varepsilon,V}$ and $\mathcal R_\varepsilon=(1-L_\varepsilon)^{-1}$, $\mathcal R_Q=(1-Q)^{-1}$. Because $\|\mathcal R_\varepsilon\|_{L^2(\mu_{\varepsilon,V})\to L^2(\mu_{\varepsilon,V})}\le1$, iterating \eqref{eq:resolvent} at $\lambda=1$ yields $\lim_{\delta\downarrow0}\limsup_{\varepsilon\downarrow0}\|P(\mathcal R_\varepsilon)\mathsf v_\delta-(P(\mathcal R_Q)\mathsf v)_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}=0$ for every polynomial $P$. For any fixed $t\ge0$, Stone--Weierstrass approximates $u\mapsto e^{-tu}$ uniformly on $[0,\infty)$ by polynomials in $(1+u)^{-1}$; by the spectral theorem for self-adjoint non-positive operators, this gives
+\emph{Step 5: the limit equation.} Let $\mathcal G_\delta$ be the graph Laplacian with conductances $g_{e,\delta,V}$, so that $\langle b,\mathcal G_\delta a\rangle=\sum_{e=ij}g_{e,\delta,V}(a_i-a_j)(b_i-b_j)$. Steps~3 and~4 and $g_{e,\delta,V}\le\bar g$ (Lemma~\ref{lem:general-cyl}(iv)) give, for every $b\in\R^{\mathcal I}$,
 \[
- \lim_{\delta\downarrow0}\limsup_{\varepsilon\downarrow0}\bigl\|e^{tL_\varepsilon}\mathsf v_\delta-(e^{tQ}\mathsf v)_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0.
+\begin{gathered}
+ \bigl\langle b,(\lambda D_{\widetilde m}+\mathcal G_\delta)a^{(\delta)}-D_{\widetilde m}\mathsf v\bigr\rangle=\varrho_\delta(b),\\
+ |\varrho_\delta(b)|\le2(\kappa\Lambda_{\D})^{1/2}\delta^{d/2}\,\bar g\sum_{e=ij}|b_i-b_j|\le4n_{\M}\,\bar g\,(\kappa\Lambda_{\D})^{1/2}\delta^{d/2}\,|b| .
+\end{gathered}
 \]
-Finally, for $0\le t_1<\cdots<t_m$ and $\upsilon^{(1)},\ldots,\upsilon^{(m)}\in\R^6$, induction on $m$ using the Markov property, $L^2(\mu_{\varepsilon,V})$-contractivity of $e^{tL_\varepsilon}$, the pointwise identity $u_\delta v_\delta=(uv)_\delta$ (since $u_0=v_0=0$), and $\mu_{\varepsilon,V}(\mathcal E_\delta^c)\to0$ gives
+Put $a^\delta=(\lambda D_{\widetilde m}+\mathcal G_\delta)^{-1}D_{\widetilde m}\mathsf v$. Since $\mathcal G_\delta\ge0$, we have $\lambda D_{\widetilde m}+\mathcal G_\delta\ge\lambda\underline m\,I$; taking $b=a^{(\delta)}-a^\delta$,
 \[
- \lim_{\delta\downarrow0}\limsup_{\varepsilon\downarrow0}\Bigl|\mathbb E_{\mu_{\varepsilon,V}}\!\Bigl[\prod_{r=1}^m \upsilon^{(r)}_{\iota_\delta}(X_{\varepsilon^{-3/2}t_r}^\varepsilon)\Bigr]
- -\mathbb E_\pi\!\Bigl[\prod_{r=1}^m \upsilon^{(r)}(Y_{t_r})\Bigr]\Bigr|=0,
+ |a^{(\delta)}-a^\delta|\le\frac{4n_{\M}\,\bar g\,(\kappa\Lambda_{\D})^{1/2}}{\lambda\,\underline m}\,\delta^{d/2}.
 \]
-where $Y_t$ is the stationary Markov chain with generator $Q$.
-\emph{Fixed $\delta$.} The displays above hold in the iterated sense $\lim_{\delta\downarrow0}\limsup_{\varepsilon\downarrow0}$. Let $0<\delta'<\delta\le\delta_0$. The cylinders are nested, $\widetilde A_i^{\delta'}\subset\widetilde A_i^\delta$, and $\mu_{\varepsilon,V}(\mathcal E_\delta\setminus\mathcal E_{\delta'})\to0$, because the vertex mass concentrates at scale $\varepsilon^{1/4}$ and the arcs carry vanishing mass (Theorem~\ref{thm:mass}). Hence $\|\mathsf v_\delta-\mathsf v_{\delta'}\|_{L^2(\mu_{\varepsilon,V})}\to0$ and $\|a_{\iota_\delta}-a_{\iota_{\delta'}}\|_{L^2(\mu_{\varepsilon,V})}\to0$, and since $\|(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})^{-1}\|\le\lambda^{-1}$, also $\|f_{\varepsilon,\delta}-f_{\varepsilon,\delta'}\|_{L^2(\mu_{\varepsilon,V})}\to0$. Therefore $\limsup_{\varepsilon\downarrow0}\|f_{\varepsilon,\delta}-a_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}$ does not depend on $\delta\in(0,\delta_0]$; since it tends to $0$ with $\delta$, it vanishes for every $\delta$, which is \eqref{eq:resolvent}. The semigroup display follows in the same way from $L^2$-contractivity of $e^{tL_\varepsilon}$. For the finite-dimensional distributions, replacing $\iota_\delta$ by $\iota_{\delta'}$ changes the expectation by at most $m\,\Upsilon^m\mu_{\varepsilon,V}(\mathcal E_\delta\setminus\mathcal E_{\delta'})$, where $\Upsilon=\max_r\|\upsilon^{(r)}\|_\infty$, by stationarity and a union bound over the $m$ times; so their limit also holds at every fixed $\delta\in(0,\delta_0]$.
-\uses{thm:mass, thm:cap, thm:poincare}%
+The subsequence was arbitrary, so $\limsup_{\varepsilon\downarrow0}|a^{\varepsilon,\delta}-a^\delta|$ obeys the same bound. By Lemma~\ref{lem:general-cyl}(iv), $\mathcal G_\delta\to\mathcal G_0$ as $\delta\downarrow0$, hence $a^\delta\to(\lambda D_{\widetilde m}+\mathcal G_0)^{-1}D_{\widetilde m}\mathsf v=(\lambda-Q)^{-1}\mathsf v=a$. Finally, decomposing over the cylinders,
+\[
+ \bigl\|f_{\varepsilon,\delta}-a_{\iota_\delta}\bigr\|^2_{L^2(\mu_{\varepsilon,V})}
+ =\sum_{i\in\mathcal I}\mu_{\varepsilon,V}(\widetilde A_i^\delta)\Bigl(\operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(f_{\varepsilon,\delta})+|a_i^{\varepsilon,\delta}-a_i|^2\Bigr)+\int_{\E_\delta^c}f_{\varepsilon,\delta}^2\dd\mu_{\varepsilon,V},
+\]
+and by \eqref{eq:general-val-var} and $\mu_{\varepsilon,V}(\E_\delta^c)\to0$ the quantity $\Theta(\delta):=\limsup_{\varepsilon\downarrow0}\|f_{\varepsilon,\delta}-a_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}$ satisfies
+\begin{equation}\label{eq:general-theta}
+ \Theta(\delta)\le\frac{4n_{\M}\,\bar g\,(\kappa\Lambda_{\D})^{1/2}}{\lambda\,\underline m}\,\delta^{d/2}+|a^\delta-a|_\infty\longrightarrow0\qquad(\delta\downarrow0).
+\end{equation}
+
+\emph{Step 6: fixed $\delta$.} Let $0<\delta'<\delta\le\delta_0$. The cylinders are nested, $\widetilde A_i^{\delta'}\subset\widetilde A_i^\delta$, and $\mu_{\varepsilon,V}(\E_\delta\setminus\E_{\delta'})\to0$ by Lemma~\ref{lem:general-cyl}(ii), since both $\mu_{\varepsilon,V}(\widetilde A_i^\delta)$ and $\mu_{\varepsilon,V}(\widetilde A_i^{\delta'})$ tend to $\pi_i$. For every $u\in\R^{\mathcal I}$ the functions $u_{\iota_\delta}$ and $u_{\iota_{\delta'}}$ differ only on $\E_\delta\setminus\E_{\delta'}$, so
+\begin{equation}\label{eq:general-nested}
+ \|u_{\iota_\delta}-u_{\iota_{\delta'}}\|^2_{L^2(\mu_{\varepsilon,V})}\le\|u\|_\infty^2\,\mu_{\varepsilon,V}(\E_\delta\setminus\E_{\delta'})\longrightarrow0 .
+\end{equation}
+Apply this to $u=\mathsf v$ and to $u=a$, and use $\|(\lambda-L_\varepsilon)^{-1}\|_{L^2(\mu_{\varepsilon,V})\to L^2(\mu_{\varepsilon,V})}\le\lambda^{-1}$ to get $\|f_{\varepsilon,\delta}-f_{\varepsilon,\delta'}\|_{L^2(\mu_{\varepsilon,V})}\to0$. Therefore $\Theta(\delta)=\Theta(\delta')$. By \eqref{eq:general-theta}, $\Theta(\delta')\to0$ as $\delta'\downarrow0$, so $\Theta(\delta)=0$ for every $\delta\in(0,\delta_0]$. This is (i).
+
+\emph{Step 7: semigroups.} Fix $\delta$ and write $\mathcal R_\varepsilon=(1-L_\varepsilon)^{-1}$, $\mathcal R_Q=(1-Q)^{-1}$. By (i) at $\lambda=1$, applied to an arbitrary vector in place of $\mathsf v$, $\|\mathcal R_\varepsilon u_{\iota_\delta}-(\mathcal R_Qu)_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}\to0$ for every $u\in\R^{\mathcal I}$. Since $\|\mathcal R_\varepsilon\|\le1$ on $L^2(\mu_{\varepsilon,V})$, induction on the degree gives $\|p(\mathcal R_\varepsilon)u_{\iota_\delta}-(p(\mathcal R_Q)u)_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}\to0$ for every polynomial $p$: write $\mathcal R_\varepsilon^{k+1}u_{\iota_\delta}=\mathcal R_\varepsilon\bigl[\mathcal R_\varepsilon^ku_{\iota_\delta}-(\mathcal R_Q^ku)_{\iota_\delta}\bigr]+\mathcal R_\varepsilon(\mathcal R_Q^ku)_{\iota_\delta}$. Fix $t>0$. The function $\sigma\mapsto e^{-t(1/\sigma-1)}$ on $(0,1]$ extends continuously to $[0,1]$ by the value $0$ at $\sigma=0$, so by the Weierstrass theorem, for every $\varsigma>0$ there is a polynomial $p$ with $\sup_{u\ge0}|e^{-tu}-p((1+u)^{-1})|\le\varsigma$. The operators $-L_\varepsilon$ on $L^2(\mu_{\varepsilon,V})$ and $-Q$ on $\ell^2(\pi)$ are self-adjoint and non-negative, so the spectral theorem gives $\|e^{tL_\varepsilon}-p(\mathcal R_\varepsilon)\|\le\varsigma$ and $\|e^{tQ}-p(\mathcal R_Q)\|_{\ell^2(\pi)\to\ell^2(\pi)}\le\varsigma$. Since $\|u_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}\le\|u\|_\infty$ and $\limsup_\varepsilon\|w_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}\le\|w\|_{\ell^2(\pi)}$ for $w\in\R^{\mathcal I}$,
+\[
+ \limsup_{\varepsilon\downarrow0}\bigl\|e^{tL_\varepsilon}u_{\iota_\delta}-(e^{tQ}u)_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}\le\varsigma\bigl(\|u\|_\infty+\|u\|_{\ell^2(\pi)}\bigr).
+\]
+Let $\varsigma\downarrow0$. The case $t=0$ is trivial. This is (ii), for every $u\in\R^{\mathcal I}$.
+
+\emph{Step 8: finite-dimensional distributions.} Let $0\le t_1<\cdots<t_k$ and $\upsilon^{(1)},\ldots,\upsilon^{(k)}\in\R^{\mathcal I}$. Define $W_k=\upsilon^{(k)}_{\iota_\delta}$ and $w_k=\upsilon^{(k)}$, and for $r<k$
+\[
+ W_r=\upsilon^{(r)}_{\iota_\delta}\cdot P^\varepsilon_{t_{r+1}-t_r}W_{r+1},\qquad
+ w_r=\upsilon^{(r)}\cdot e^{(t_{r+1}-t_r)Q}w_{r+1}\quad\text{(componentwise product)}.
+\]
+By stationarity and the Markov property, with $Y$ the stationary chain with generator $Q$,
+\[
+ \mathbb E_{\mu_{\varepsilon,V}}\Bigl[\prod_{r=1}^k\upsilon^{(r)}_{\iota_\delta}\bigl(X^\varepsilon_{\varepsilon^{-(d+2)/4}t_r}\bigr)\Bigr]=\int W_1\dd\mu_{\varepsilon,V},\qquad
+ \mathbb E_\pi\Bigl[\prod_{r=1}^k\upsilon^{(r)}(Y_{t_r})\Bigr]=\sum_{i\in\mathcal I}\pi_i(w_1)_i .
+\]
+We claim $\|W_r-(w_r)_{\iota_\delta}\|_{L^2(\mu_{\varepsilon,V})}\to0$ for every $r$. This holds for $r=k$ with equality. Because $u_0=0$ for every vector, $u_{\iota_\delta}u'_{\iota_\delta}=(u\cdot u')_{\iota_\delta}$ pointwise, so with $\tau=t_{r+1}-t_r$,
+\[
+ W_r-(w_r)_{\iota_\delta}=\upsilon^{(r)}_{\iota_\delta}\Bigl(P^\varepsilon_\tau\bigl[W_{r+1}-(w_{r+1})_{\iota_\delta}\bigr]+P^\varepsilon_\tau(w_{r+1})_{\iota_\delta}-(e^{\tau Q}w_{r+1})_{\iota_\delta}\Bigr).
+\]
+The first term tends to $0$ in $L^2(\mu_{\varepsilon,V})$ by the induction hypothesis and contractivity of $P^\varepsilon_\tau$, the second by (ii), and $\upsilon^{(r)}_{\iota_\delta}$ is bounded. This proves the claim. Finally $\int(w_1)_{\iota_\delta}\dd\mu_{\varepsilon,V}=\sum_i\mu_{\varepsilon,V}(\widetilde A_i^\delta)(w_1)_i\to\sum_i\pi_i(w_1)_i$, so the two expectations above have the same limit. Taking the $\upsilon^{(r)}$ to be indicator vectors of single vertices gives convergence of $\mathbb P\bigl(\iota_\delta(X^\varepsilon_{\varepsilon^{-(d+2)/4}t_r})=i_r,\ r=1,\ldots,k\bigr)$ for all $i_1,\ldots,i_k\in\mathcal I$; the events on which some index equals $0$ have total probability at most $k\,\mu_{\varepsilon,V}(\E_\delta^c)\to0$. This is (iii).
+\uses{thm:general, thm:poincare, lem:general-cyl, lem:slice, lem:tube-limit, lem:trace, lem:profile}%
 \end{proof}
 
-Notice that Theorem~\ref{thm:markov} requires no exclusion of higher-energy local minima: any trap at $U>0$ carries exponentially negligible $\mu_{\varepsilon,V}$-mass and does not obstruct $L^2(\mu_{\varepsilon,V})$ convergence. In particular, at $V=0$ the stationary valley autocorrelation satisfies $\lim_{\varepsilon\downarrow0}\mathbb P_{\mu_{\varepsilon,0}}(\iota_\delta(X_0^\varepsilon)=\iota_\delta(X_{\varepsilon^{-3/2}t}^\varepsilon))=\tfrac16+\tfrac56 e^{-12gt/K}$ for every $\delta\in(0,\delta_0]$, and the valley-indicator spectral measures converge to $\tfrac16\delta_0+\tfrac56\delta_{12g/K}$. We record as a remark, without a written proof, that the same argument applies to the general $d>2$ quartic-junction graphs of Theorem~\ref{thm:general} (common $d$ and $f$ at all vertices) with these substitutions: timescale $\varepsilon^{-(d+2)/4}$, valley variance bound $C\delta^2\varepsilon^{(d-2)/4}$ in place of \eqref{eq:val-var}, collar error $O(\varepsilon^{d/4})$, radial weight $\rho_e(r)\asymp\varepsilon^{(N-1)/2}r^{-(d-1)}$, and horn-collar bound $|F_e(\delta)-a_i^{(\delta)}|\le C\delta^{d/2}$.
+In particular, for every $\delta\in(0,\delta_0]$, the stationary valley autocorrelation satisfies
+\[
+ \lim_{\varepsilon\downarrow0}\mathbb P_{\mu_{\varepsilon,V}}\bigl(\iota_\delta(X^\varepsilon_0)=\iota_\delta(X^\varepsilon_{\varepsilon^{-(d+2)/4}t})\bigr)=\sum_{i\in\mathcal I}\pi_i\,(e^{tQ})_{ii}.
+\]
+ The proof gives more than the statement in one respect: by \eqref{eq:general-val-var}, \eqref{eq:general-mouth} and Step~5, for each fixed $\delta$ the cylinder means of the resolvent are within $O(\delta^{d/2})$ of the solution of the network problem with the truncated conductances $g_{e,\delta,V}$, with a constant that is explicit in $\lambda$, $\mathsf v$, $Z_0$, $\underline m$, $\bar g$, $n_{\M}$ and the junction constant $\kappa$. The exponent $d/2$ is the square root of the resistance $\int_0^\delta\dd s/w_e(s)\asymp\delta^d$ of the part of an arc inside a junction, the same quantity that controls $g_{e,\delta,V}-g_{e,V}$.
+
+\begin{theorem}[Resolvent and finite-dimensional Markov-chain convergence]\label{thm:markov}%
+\coverage{fragment}%
+\lean{chainGenerator_dirichlet, chainGenerator_selfAdjoint, chainGenerator_stationary, chainResolvent_bijective, symmetricSemigroup_kolmogorov, symmetricSemigroup_autocorrelation}%
+For the order-ten diffusion \eqref{eq:generator}, fix any $\lambda>0$, any $\delta\in(0,\delta_0]$ with $\delta_0$ as in Theorem~\ref{thm:general-markov}, and $\mathsf v=(\mathsf v_1,\ldots,\mathsf v_6)\in\R^6$, extended to $\mathsf v_\delta(x)=\mathsf v_i$ on $\widetilde A_i^\delta$ and $0$ on $\mathcal E_\delta^c$. Let $f_{\varepsilon,\delta}=(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})^{-1}\mathsf v_\delta$ and $a=(\lambda-Q)^{-1}\mathsf v\in\R^6$. Then
+\begin{equation}\label{eq:resolvent}
+ \lim_{\varepsilon\downarrow0}\bigl\|f_{\varepsilon,\delta}-a_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0,
+\end{equation}
+where $a_0:=0$. Consequently, for the stationary diffusion $X_t^\varepsilon$ sped up by $\varepsilon^{-3/2}$, every finite-dimensional distribution of $\iota_\delta(X_{\varepsilon^{-3/2}t}^\varepsilon)$ converges to the corresponding finite-dimensional distribution of the stationary Markov chain with generator $Q$, as $\varepsilon\downarrow0$. No path-space or holding-time convergence is claimed.
+\end{theorem}
+\begin{proof}
+This is Theorem~\ref{thm:general-markov} for the order-ten network. By Theorem~\ref{thm:graph} and Section~\ref{sec:junction} the hypotheses of Theorem~\ref{thm:general} hold on the flat torus $\mathbb T^{10}/S^1$ with $N=9$, $d=4$, $f=5$: the six binary states are the vertices, the thirty arcs are geodesic and join distinct vertices, the fast Hessian is $6I_5$, and by \eqref{eq:quartic} and Lemma~\ref{lem:comparison} the effective potential is $q+O(|x|^6)$ with $q$ vanishing exactly on the five ground-state lines and with spherical Hessian $100I$ in $u$-coordinates at each null direction. Then $m_i=(2\pi)^{5/2}6^{-5/2}\int e^{-q}=K$, the timescale is $\varepsilon^{-(d+2)/4}=\varepsilon^{-3/2}$, and \eqref{eq:general-resolvent} is \eqref{eq:resolvent}.
+\uses{thm:general-markov, thm:graph, lem:comparison}%
+\end{proof}
+
+Notice that Theorem~\ref{thm:markov} requires no exclusion of higher-energy local minima: any trap at $U>0$ carries exponentially negligible $\mu_{\varepsilon,V}$-mass and does not obstruct $L^2(\mu_{\varepsilon,V})$ convergence. In particular, at $V=0$ the stationary valley autocorrelation satisfies $\lim_{\varepsilon\downarrow0}\mathbb P_{\mu_{\varepsilon,0}}(\iota_\delta(X_0^\varepsilon)=\iota_\delta(X_{\varepsilon^{-3/2}t}^\varepsilon))=\tfrac16+\tfrac56 e^{-12gt/K}$ for every $\delta\in(0,\delta_0]$, and the valley-indicator spectral measures converge to $\tfrac16\delta_0+\tfrac56\delta_{12g/K}$.
 
 Theorem~\ref{thm:markov} is analogous to strong resolvent convergence on varying Hilbert spaces, here from $L^2(\mu_{\varepsilon,V})$ to $\ell^2(\pi)$ through the valley averages and the lifts $a\mapsto a_{\iota_\delta}$; in the framework of Kuwae and Shioya such convergence is equivalent to Mosco convergence of the forms and to strong convergence of the semigroups~\cite[Thm.~2.4]{kuwaeshioya}. In that language the capacity asymptotics supply the recovery sequences, and the local Poincar\'e inequality of Theorem~\ref{thm:poincare} with the horn-collar estimates supplies the lower bound; the proof above verifies both halves directly. Approximation of graph-like spaces by discrete graphs~\cite{postsimmer} would in addition give convergence of eigenvalues, but it requires a uniform local spectral gap on cells covering the whole torus, which is not available here without excluding higher-energy local minima (Section~\ref{sec:open}).
 
@@ -422,7 +524,7 @@ Theorem~\ref{thm:markov} proves $L^2(\mu_{\varepsilon,V})$ resolvent and finite-
 
 \appendix
 \section{Proofs for Section~\ref{sec:poincare}}\label{app:poincare}
-This appendix proves Theorem~\ref{thm:poincare} and the lemmas used in the proof of Theorem~\ref{thm:markov}. The lemmas before the proof of Theorem~\ref{thm:poincare} hold under the hypotheses of Theorem~\ref{thm:general}; those after it are stated for the order-ten model ($d=4$, $f=5$, $N=9$), as Theorem~\ref{thm:markov} is.
+This appendix proves Theorem~\ref{thm:poincare} and the lemmas used in the proof of Theorem~\ref{thm:markov}. All lemmas hold under the hypotheses of Theorem~\ref{thm:general}; the order-ten model is the case $d=4$, $f=5$, $N=9$.
 
 \paragraph{Standing conventions.}
 Fix a vertex and drop its index. The \emph{junction data} are the restriction of $U$ to the coordinate neighbourhood of the vertex, the numbers $d$, $f$, $\delta_f$, $c_1$ of this section, and $\sup|V|$, $\sup|DV|$, $\sup|D^2V|$. The letter $\kappa$ denotes a constant in $[1,\infty)$ that depends only on the junction data and on the constants $\delta_0,\alpha,c_2,c_3,R_0$ fixed in Lemmas~\ref{lem:cap-geometry} and~\ref{lem:exterior}; its value may change from one occurrence to the next, and it never depends on $\varepsilon$, $\delta$, $r$, $\omega$, $x$, or on the function being estimated. We write
@@ -716,14 +818,55 @@ The proof uses the constraint $\varepsilon\le c_0\delta^4$ in exactly three plac
 \end{equation}
 which follows from $Z^{\varepsilon,\delta}=\int_{B^d_\delta(0)}\zeta_\varepsilon\dd\nu_\varepsilon$, Lemma~\ref{lem:fibre}(ii), the lower bound $\nu_\varepsilon(B^d_\delta(0))\ge\nu_\varepsilon(\Omega_0)\ge\kappa^{-1}\varepsilon^{d/4}$ of Lemma~\ref{lem:core}, and the upper bound $\nu_\varepsilon(B^d_{\delta_0}(0))\le\int_{\R^d}e^{-q(x)/2\varepsilon}\dd x=\kappa\varepsilon^{d/4}$, valid because $U_{\rm eff}\ge q/2$ on $B^d_{\delta_0}(0)$, after decreasing $\delta_0$, by the comparison $|U_{\rm eff}-q|\le\kappa|x|\,q$ in the proof of Theorem~\ref{thm:general}, and $\int e^{-q}<\infty$ for $d>2$.
 
-The proof of Theorem~\ref{thm:markov} compares averages of the resolvent solution over three families of sets: the junction cylinders, spherical slices of the horns, and cross-sections of the arc tubes. The next four lemmas fix these averages and relate them. Throughout, $d=4$, $f=5$, and the transverse dimension of an arc is $8$; $\delta\in(0,\delta_0]$ is fixed, $R_0$, $r_0$, $c_0$ are as in the proof of Theorem~\ref{thm:poincare}, and $\kappa$ keeps its meaning, in particular it does not depend on $\delta$. Constants that depend on $\delta$ are written $\kappa_\delta$.
+The proof of Theorem~\ref{thm:general-markov} compares averages of the resolvent solution over three families of sets: the junction cylinders, spherical slices of the horns, and cross-sections of the arc tubes. The next five lemmas fix these averages and relate them. The hypotheses of Theorem~\ref{thm:general} are in force; $d>2$ is the common kernel dimension, $f=N-d$, and the transverse dimension of an arc is $N-1=(d-1)+f$. The number $\delta\in(0,\delta_0]$ is fixed, $R_0$, $r_0=R_0\varepsilon^{1/4}$ and $c_0$ are as in the proof of Theorem~\ref{thm:poincare}, and $\kappa$ keeps its meaning, with the junction data of all vertices; in particular it does not depend on $\delta$. Constants that depend on $\delta$ are written $\kappa_\delta$. Three exponents recur: the tube mass scale $\varepsilon^{(N-1)/2}$, the vertex mass scale $\varepsilon^{f/2+d/4}$ and the Dirichlet scale $\varepsilon^{(N+1)/2}$; they are related by \eqref{eq:general-exponents}. We halve $\delta_0$, so that (J1)--(J3) and Lemma~\ref{lem:cap-geometry} hold on $B^d_{2\delta_0}(0)$, and take $\delta_0\le\tfrac14\min_eL_e$.
 
-Let $e$ be an arc issuing from the vertex $i$ in the null direction $\omega_e\in S^3$, with cap $\mathcal C_e$. For $r\in[r_0,\delta]$ define the slice, its weight and its probability measure by
+Let $e$ be an arc joining $i$ to $j$, of length $L=L_e$, issuing from $i$ in the null direction $\omega_e\in S^{d-1}$. By Step~1 of the proof of Theorem~\ref{thm:general} every null direction of $q_i$ is the initial direction of exactly one arc. We use the flat tubular chart $(s,y_\perp)\in[0,L]\times\R^{N-1}$ of the proof of Theorem~\ref{thm:cap}, with $s$ the arclength from $i$; since $e$ is a geodesic of a flat torus, the chart is an isometry wherever it is injective. Near $i$ this chart and the vertex chart are affine charts of the same flat torus and are related as follows: writing $y_\perp=(\xi,y)$ with $\xi\in\omega_e^\perp\subset\R^d$ and $y\in\R^f$, for $s^2+|\xi|^2\le4\delta_0^2$,
+\begin{equation}\label{eq:s8-charts}
+ x=s\,\omega_e+\xi,\qquad|x|^2=s^2+|\xi|^2,\qquad Y=y-y(s\omega_e+\xi),\qquad|y(s\omega_e+\xi)|\le|\xi|,
+\end{equation}
+the last bound because $y$ vanishes on the line through $\omega_e$ and $|Dy|\le1$. Let $\mathsf T_R^\varepsilon=\{(s,y_\perp):s\in[\delta/2,L-\delta/2],\ |y_\perp|<\sqrt\varepsilon R\}$.
+
+\begin{lemma}[Cylinders: plateau property, masses, capacities]\label{lem:general-cyl}%
+\coverage{absent}%
+\uses{thm:general, thm:cap}%
+Let $\delta_f$ be so small that the cylinders $\widetilde A_i^{\delta_0}$, $i\in\mathcal I$, are pairwise disjoint. Then for every $\delta\in(0,\delta_0]$:
+\begin{enumerate}
+ \item[(i)] the cylinders $\widetilde A_i^\delta$ are plateau sets, that is, they satisfy (P1) and (P2);
+ \item[(ii)] as $\varepsilon\downarrow0$,
+ \[
+  \varepsilon^{-(f/2+d/4)}Z_i^{\varepsilon,\delta}\to\widetilde m_i,\qquad\varepsilon^{-(f/2+d/4)}Z_{\varepsilon,V}\to Z_0,
+ \]
+ hence $\mu_{\varepsilon,V}(\widetilde A_i^\delta)\to\pi_i$ and $\mu_{\varepsilon,V}(\E_\delta^c)\to0$;
+ \item[(iii)] for every $b\in\R^{\mathcal I}$, the capacity \eqref{eq:variational} with $P_i^\delta=\widetilde A_i^\delta$ satisfies
+ \[
+  \lim_{\varepsilon\downarrow0}\varepsilon^{-(N+1)/2}\mathcal C^\delta_{\varepsilon,V}(b)=\sum_{e=ij}g_{e,\delta,V}(b_i-b_j)^2 ;
+ \]
+ \item[(iv)] $0<g_{e,V}\le g_{e,\delta,V}\le g_{e,\delta_0,V}<\infty$ and $g_{e,\delta,V}-g_{e,V}\le\kappa'\delta^d$, with $\kappa'$ depending on $U$ and $V$ only.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) In the vertex chart, $U(x+y(x)+Y)=U_{\rm eff}(x)+\Phi(x,Y)\ge U_{\rm eff}(x)+\tfrac12c_1|Y|^2$ by (J3), and $U_{\rm eff}>0$ off $\mathcal L$ on $B^d_{\delta_0}(0)$ by Step~1 of the proof of Theorem~\ref{thm:general}. So $\widetilde A_i^\delta\cap\M=\{x\in\mathcal L,\ |x|\le\delta,\ Y=0\}$, and on $\mathcal L$ we have $y(x)=0$ by (J2) and $|x|=s$. This is (P1). Let $\eta\in(0,\delta)$ and $\rho=\min(\eta,\delta_f/2)$. By \eqref{eq:s8-charts}, a tube point with $s\le\delta-\eta$ and $|y_\perp|\le\rho$ has $|x|^2\le(\delta-\eta)^2+\eta^2\le\delta^2$ and $|Y|\le|y|+|\xi|\le2\rho\le\delta_f$, so it lies in $\widetilde A_i^\delta$. The arc segment $\{\delta+\eta\le s\le L-\delta-\eta\}$ is compact and, by (P1), disjoint from every closed cylinder $\widetilde A_j^\delta$; after decreasing $\rho$ its closed $\rho$-tube is disjoint from them too. This is (P2).
+
+(ii) The shear has Jacobian $1$, so with $x=\varepsilon^{1/4}X$ and $Y=\varepsilon^{1/2}\hat Z$,
+\[
+\begin{aligned}
+ \varepsilon^{-(f/2+d/4)}Z_i^{\varepsilon,\delta}={}&\int_{|X|\le\delta\varepsilon^{-1/4}}\int_{|\hat Z|\le\delta_f\varepsilon^{-1/2}}\\
+ & \exp\Bigl(-\frac{U_{\rm eff}(\varepsilon^{1/4}X)}{\varepsilon}-\frac{\Phi(\varepsilon^{1/4}X,\varepsilon^{1/2}\hat Z)}{\varepsilon}-\widetilde V(\varepsilon^{1/4}X,\varepsilon^{1/2}\hat Z)\Bigr)\dd\hat Z\dd X .
+\end{aligned}
+\]
+The exponent converges pointwise to $-q(X)-\tfrac12\hat Z^\top H_{f,i}\hat Z-V(i)$, by (J1) and because $D^2_{YY}\Phi(0,0)=H_{f,i}$. The integrand is at most $e^{\sup|V|}e^{-q(X)/2-c_1|\hat Z|^2/2}$, by (J3) and $U_{\rm eff}\ge q/2$ on $B^d_{\delta_0}(0)$ (see the proof of \eqref{eq:s8-Z}), and this bound is integrable because $d>2$. Dominated convergence gives the limit $(2\pi)^{f/2}(\det H_{f,i})^{-1/2}\int_{\R^d}e^{-q}\dd X\,e^{-V(i)}=\widetilde m_i$. The limit of $Z_{\varepsilon,V}$ is Theorem~\ref{thm:general}(1): the vertex neighbourhoods carry mass $\varepsilon^{f/2+d/4}\widetilde m_i(1+o(1))$ and their complement carries $o(\varepsilon^{f/2+d/4})$ (Steps~2 and~3 of its proof). The last two assertions follow, since $\mu_{\varepsilon,V}(\E_\delta^c)=1-\sum_iZ_i^{\varepsilon,\delta}/Z_{\varepsilon,V}$.
+
+(iii) The proof of Theorem~\ref{thm:cap} uses the sets $P_i^\delta$ only through (P1) and (P2), and the potential only through the flat tubular charts along compact sub-arcs, positivity of $H_\perp$ there, and positivity of $U$ off $\M$. With $N-1$ transverse coordinates in place of eight, the normal weight integrates to $\varepsilon^{(N-1)/2}w_e(s)e^{-V(e(s))}$ and the Dirichlet form carries one more factor $\varepsilon$; the argument then applies word for word, as in Step~4 of the proof of Theorem~\ref{thm:general}.
+
+(iv) By Step~4 of the proof of Theorem~\ref{thm:general}, $1/w_e$ is bounded on $[0,L]$, positive on $(0,L)$, and $1/w_e(s)\le\kappa s^{d-1}$ near $s=0$, and likewise near $s=L$. The inequalities follow from \eqref{eq:conductances}, with $g_{e,\delta,V}-g_{e,V}=g_{e,\delta,V}\,g_{e,V}\bigl(\int_0^\delta+\int_{L-\delta}^L\bigr)e^{V(e(s))}/w_e(s)\dd s$.
+\end{proof}
+
+For $r\in[r_0,\delta]$ and an arc $e$ issuing from $i$, with cap $\mathcal C_e\subset S^{d-1}$ about $\omega_e$, define the slice, its weight and its probability measure by
 \begin{equation}\label{eq:s8-slice}
 \begin{aligned}
  \Sigma_{r,e}&=\{r\omega+y(r\omega)+Y:\ \omega\in\mathcal C_e,\ |Y|\le\delta_f\},\qquad
- \rho_e(r)=r^{3}\int_{\mathcal C_e}\int_{|Y|\le\delta_f}e^{-U/\varepsilon-V}\dd Y\dd\omega,\\
- \mu^\Sigma_{r,e}(\dd\omega\dd Y)&=\rho_e(r)^{-1}r^{3}e^{-U/\varepsilon-V}\dd\omega\dd Y,
+ \rho_e(r)=r^{d-1}\int_{\mathcal C_e}\int_{|Y|\le\delta_f}e^{-U/\varepsilon-V}\dd Y\dd\omega,\\
+ \mu^\Sigma_{r,e}(\dd\omega\dd Y)&=\rho_e(r)^{-1}r^{d-1}e^{-U/\varepsilon-V}\dd\omega\dd Y,
 \end{aligned}
 \end{equation}
 with $U$ and $V$ evaluated at $r\omega+y(r\omega)+Y$. For $\psi\in H^1(\widetilde A_i^\delta)$ the \emph{slice average} is
@@ -734,27 +877,27 @@ Thus $\mu^\Sigma_{r,e}$ is the conditional law of $\mu_{\varepsilon,V}$ on the s
 \begin{equation}\label{eq:s8-coarea}
  \int_{H_J}\psi\,e^{-U/\varepsilon-V}\dvol=\int_J\bar\psi_e(r)\rho_e(r)\dd r,
 \end{equation}
-because the shear has Jacobian $1$ and $\dd x=r^3\dd r\dd\omega$.
+because the shear has Jacobian $1$ and $\dd x=r^{d-1}\dd r\dd\omega$.
 
 \begin{lemma}[Slice averages]\label{lem:slice}%
 \coverage{absent}%
 Let $0<\varepsilon\le c_0\delta^4$ and $\psi\in H^1(\widetilde A_i^\delta)$. Then:
 \begin{enumerate}
- \item[(i)] $\kappa^{-1}\varepsilon^4r^{-3}\le\rho_e(r)\le\kappa\,\varepsilon^4r^{-3}$ for $r\in[r_0,\delta]$;
+ \item[(i)] $\kappa^{-1}\varepsilon^{(N-1)/2}r^{-(d-1)}\le\rho_e(r)\le\kappa\,\varepsilon^{(N-1)/2}r^{-(d-1)}$ for $r\in[r_0,\delta]$;
  \item[(ii)] $\bar\psi_e$ is absolutely continuous on $[r_0,\delta]$ and $|\bar\psi_e'(r)|^2\le\kappa\int_{\Sigma_{r,e}}|\nabla\psi|^2\dd\mu^\Sigma_{r,e}$ for almost every $r$; hence
  \begin{equation}\label{eq:s8-slice-energy}
   \int_{r_0}^\delta|\bar\psi_e'(r)|^2\rho_e(r)\dd r\le\kappa\,\varepsilon^{-1}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta);
  \end{equation}
  \item[(iii)] for $r_0\le r'\le r\le\delta$,
  \begin{equation}\label{eq:s8-holder}
-  |\bar\psi_e(r)-\bar\psi_e(r')|^2\le\kappa\,r^3(r-r')\,\varepsilon^{-5}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta),
+  |\bar\psi_e(r)-\bar\psi_e(r')|^2\le\kappa\,r^{d-1}(r-r')\,\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta),
  \end{equation}
- in particular $|\bar\psi_e(\delta)-\bar\psi_e(r_0)|^2\le\kappa\,\delta^4\,\varepsilon^{-5}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta)$ and $|\bar\psi_e(r)-\bar\psi_e(r_0)|^2\le\kappa R_0^4\,\varepsilon\cdot\varepsilon^{-5}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta)$ for $r\in[r_0,2r_0]$;
+ in particular $|\bar\psi_e(\delta)-\bar\psi_e(r_0)|^2\le\kappa\,\delta^d\,\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta)$ and $|\bar\psi_e(r)-\bar\psi_e(r_0)|^2\le\kappa\,\varepsilon^{d/4}\cdot\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta)$ for $r\in[r_0,2r_0]$;
  \item[(iv)] if $m_{e,0}$ denotes the $\rho_e$-weighted mean of $\bar\psi_e$ over $[r_0,2r_0]$ and $a_i$ the $\mu_i^{\varepsilon,\delta}$-mean of $\psi$, then $|m_{e,0}-a_i|^2\le\kappa\operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(\psi)$.
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-(i) $\rho_e(r)=r^3\int_{\mathcal C_e}e^{-U_{\rm eff}(r\omega)/\varepsilon}\zeta_\varepsilon(r\omega)\dd\omega$; apply Lemma~\ref{lem:fibre}(ii) with $f=5$ and \eqref{eq:s8-rho} with $d=4$.
+(i) $\rho_e(r)=r^{d-1}\int_{\mathcal C_e}e^{-U_{\rm eff}(r\omega)/\varepsilon}\zeta_\varepsilon(r\omega)\dd\omega$. Lemma~\ref{lem:fibre}(ii) bounds $\zeta_\varepsilon$ between multiples of $\varepsilon^{f/2}$, and \eqref{eq:s8-rho} bounds the remaining factor between multiples of $\varepsilon^{(d-1)/2}r^{-(d-1)}$; the exponents add to $(N-1)/2$ by \eqref{eq:general-exponents}.
 
 (ii) Let $\psi$ be smooth. The density of $\lambda_r$ with respect to $\dd\omega$ is $e^{-U_{\rm eff}(r\omega)/\varepsilon}\zeta_\varepsilon(r\omega)$ divided by a function of $r$, so
 \[
@@ -763,11 +906,11 @@ Let $0<\varepsilon\le c_0\delta^4$ and $\psi\in H^1(\widetilde A_i^\delta)$. The
  S_r(\omega)=\frac{\partial_rU_{\rm eff}(r\omega)}{\varepsilon}-\partial_r\log\zeta_\varepsilon(r\omega).
 \end{gathered}
 \]
-By Lemma~\ref{lem:fibre}(ii), $\kappa_1^{-1}\mu_{r,e}\le\lambda_r\le\kappa_1\mu_{r,e}$. Hence, by \eqref{eq:s8-hs} and Lemma~\ref{lem:cap-measure}(i), $\operatorname{Var}_{\lambda_r}(\phi)\le\kappa\varepsilon r^{-4}\int|\nabla_{S^3}\phi|^2\dd\lambda_r$, and by Lemma~\ref{lem:cap-measure}(iv) and Lemma~\ref{lem:fibre}(iii), 
+By Lemma~\ref{lem:fibre}(ii), $\kappa_1^{-1}\mu_{r,e}\le\lambda_r\le\kappa_1\mu_{r,e}$. Hence, by \eqref{eq:s8-hs} and Lemma~\ref{lem:cap-measure}(i), $\operatorname{Var}_{\lambda_r}(\phi)\le\kappa\varepsilon r^{-4}\int|\nabla_{S^{d-1}}\phi|^2\dd\lambda_r$, and by Lemma~\ref{lem:cap-measure}(iv) and Lemma~\ref{lem:fibre}(iii),
 \[
  \operatorname{Var}_{\lambda_r}(S_r)\le2\kappa_1\int|\partial_rU_{\rm eff}/\varepsilon|^2\dd\mu_{r,e}+2\kappa\le\kappa r^{-2},
 \]
-using $r\le1$. Since $|\nabla_{S^3}[\bar\psi(r\,\cdot)]|\le r|\nabla\bar\psi(r\omega)|$,
+using $r\le1$. Here the powers $r^{-4}$ and $r^{-2}$ come from the quartic scaling $\beta=r^4/\varepsilon$ of Lemma~\ref{lem:cap-measure} and do not depend on $d$. Since $|\nabla_{S^{d-1}}[\bar\psi(r\,\cdot)]|\le r|\nabla\bar\psi(r\omega)|$,
 \[
  \bigl|\operatorname{Cov}_{\lambda_r}(\bar\psi(r\,\cdot),S_r)\bigr|^2\le\frac{\kappa\,\varepsilon}{r^4}\int_{\mathcal C_e}|\nabla\bar\psi(r\omega)|^2\lambda_r(\dd\omega)\le\kappa\int_{\mathcal C_e}|\nabla\bar\psi(r\omega)|^2\lambda_r(\dd\omega),
 \]
@@ -775,39 +918,43 @@ as $\varepsilon/r^4\le R_0^{-4}$. Therefore $|\bar\psi_e'(r)|^2\le\kappa\int|\na
 
 (iii) By Cauchy--Schwarz, (i) and \eqref{eq:s8-slice-energy},
 \[
- |\bar\psi_e(r)-\bar\psi_e(r')|^2\le\int_{r'}^{r}\frac{\dd t}{\rho_e(t)}\int_{r_0}^\delta|\bar\psi_e'|^2\rho_e\dd t\le\kappa\,\varepsilon^{-4}r^3(r-r')\cdot\kappa\,\varepsilon^{-1}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta).
+ |\bar\psi_e(r)-\bar\psi_e(r')|^2\le\int_{r'}^{r}\frac{\dd t}{\rho_e(t)}\int_{r_0}^\delta|\bar\psi_e'|^2\rho_e\dd t
+ \le\kappa\,\varepsilon^{-(N-1)/2}\int_{r'}^rt^{d-1}\dd t\cdot\kappa\,\varepsilon^{-1}\D_{\varepsilon,V}(\psi;\widetilde A_i^\delta),
 \]
-The two special cases use $r^3(r-r')\le\delta^4$ and $r^3(r-r')\le16r_0^4=16R_0^4\varepsilon$.
+and $\int_{r'}^rt^{d-1}\dd t\le r^{d-1}(r-r')$. The two special cases use $r^{d-1}(r-r')\le\delta^d$ and, for $r\le2r_0$, $r^{d-1}(r-r')\le2^{d-1}r_0^d=2^{d-1}R_0^d\,\varepsilon^{d/4}$.
 
-(iv) By \eqref{eq:s8-coarea}, $m_{e,0}$ is the $\mu_{\varepsilon,V}$-mean of $\psi$ over the collar $H_{[r_0,2r_0]}\subset\widetilde A_i^\delta$, so $|m_{e,0}-a_i|^2\le\operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(\psi)\,Z_i^{\varepsilon,\delta}/\int_{r_0}^{2r_0}\rho_e$. By (i), $\int_{r_0}^{2r_0}\rho_e\ge\kappa^{-1}\varepsilon^4r_0^{-2}=\kappa^{-1}R_0^{-2}\varepsilon^{7/2}$, and $Z_i^{\varepsilon,\delta}\le\kappa\varepsilon^{7/2}$ by \eqref{eq:s8-Z}.
+(iv) By \eqref{eq:s8-coarea}, $m_{e,0}$ is the $\mu_{\varepsilon,V}$-mean of $\psi$ over the collar $H_{[r_0,2r_0]}\subset\widetilde A_i^\delta$, so $|m_{e,0}-a_i|^2\le\operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(\psi)\,Z_i^{\varepsilon,\delta}/\int_{r_0}^{2r_0}\rho_e$. By (i),
+\[
+\begin{aligned}
+ \int_{r_0}^{2r_0}\rho_e\dd r&\ge\kappa^{-1}\varepsilon^{(N-1)/2}\,r_0\,(2r_0)^{-(d-1)}\\
+ &=\kappa^{-1}2^{-(d-1)}R_0^{2-d}\,\varepsilon^{(N-1)/2-(d-2)/4}=\kappa^{-1}2^{-(d-1)}R_0^{2-d}\,\varepsilon^{f/2+d/4}
+\end{aligned}
+\]
+by \eqref{eq:general-exponents}, and $Z_i^{\varepsilon,\delta}\le\kappa\varepsilon^{f/2+d/4}$ by \eqref{eq:s8-Z}. The hypothesis $d>2$ enters here through \eqref{eq:s8-Z}: the collar carries a fixed fraction of the cylinder mass only because the mass of the horn is concentrated near the core.
 \end{proof}
 
-On each arc $e$ joining $i$ to $j$ we use the flat tubular chart $(s,y_\perp)\in[\delta/2,L-\delta/2]\times\R^8$ of the proof of Theorem~\ref{thm:cap}, with $s$ the arclength from $i$. Near $i$ this chart and the vertex chart are affine charts of the same flat torus and are related as follows: writing $y_\perp=(\xi,y)$ with $\xi\in\omega_e^\perp\subset\R^4$ and $y\in\R^5$,
-\begin{equation}\label{eq:s8-charts}
- x=s\,\omega_e+\xi,\qquad|x|^2=s^2+|\xi|^2,\qquad Y=y-y(s\omega_e+\xi),\qquad|y(s\omega_e+\xi)|\le|\xi|,
-\end{equation}
-the last bound because $y$ vanishes on the line through $\omega_e$ and $|Dy|\le1$. Let $\mathsf T_R^\varepsilon=\{(s,y_\perp):s\in[\delta/2,L-\delta/2],\ |y_\perp|<\sqrt\varepsilon R\}$.
+By (i), $\varepsilon^{-(N-1)/2}\rho_e(r)\asymp r^{-(d-1)}$, which is the order of the arc weight $w_e(s)$ at $s=r$ (Step~4 of the proof of Theorem~\ref{thm:general}). The estimate \eqref{eq:s8-holder} is thus the junction counterpart of the bound $|F(s)-F(s')|^2\le\int_{s'}^s\dd t/w_e(t)\cdot\int w_e|F'|^2$ for a profile on the arc, and the two fit together at $r=s=\delta$.
 
 \begin{lemma}[Tube limits]\label{lem:tube-limit}%
 \coverage{absent}%
-Let $\varepsilon_n\downarrow0$ and let $\psi_n\in H^1(\mathbb T^{10}/S^1)$ satisfy $\|\psi_n\|_\infty\le\Lambda_\infty$ and $\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n)\le\Lambda_{\D}$ for all $n$. Then there are a subsequence, not relabelled, and for each of the thirty arcs $e$ a function $F_e\in H^1(\delta/2,L-\delta/2)$ such that, for every $R\in\mathbb N$, the rescaled functions $F_n(s,\hat Y)=\psi_n(s,\sqrt{\varepsilon_n}\hat Y)$ converge to $(s,\hat Y)\mapsto F_e(s)$ weakly in $H^1\bigl((\delta/2,L-\delta/2)\times B^8_R\bigr)$. Moreover $|F_e|\le\Lambda_\infty$, $F_e$ is continuous on $[\delta/2,L-\delta/2]$, and
+Let $\varepsilon_n\downarrow0$ and let $\psi_n$ be $H^1$ functions on the torus with $\|\psi_n\|_\infty\le\Lambda_\infty$ and $\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n)\le\Lambda_{\D}$ for all $n$. Then there are a subsequence, not relabelled, and for each arc $e$ a function $F_e\in H^1(\delta/2,L_e-\delta/2)$ such that, for every $R\in\mathbb N$, the rescaled functions $F_n(s,\hat Y)=\psi_n(s,\sqrt{\varepsilon_n}\hat Y)$ converge to $(s,\hat Y)\mapsto F_e(s)$ weakly in $H^1\bigl((\delta/2,L_e-\delta/2)\times B^{N-1}_R\bigr)$. Moreover $|F_e|\le\Lambda_\infty$, $F_e$ is continuous on $[\delta/2,L_e-\delta/2]$, and
 \begin{equation}\label{eq:s8-Fe-energy}
- \int_{\delta/2}^{L-\delta/2}w_e(s)e^{-V(e(s))}|F_e'(s)|^2\dd s\le\Lambda_{\D}.
+ \int_{\delta/2}^{L_e-\delta/2}w_e(s)e^{-V(e(s))}|F_e'(s)|^2\dd s\le\Lambda_{\D}.
 \end{equation}
 \end{lemma}
 \begin{proof}
-For $n$ large the cylinder $\mathsf T_R^{\varepsilon_n}$ is embedded and the chart is isometric, so $\dvol=\varepsilon_n^4\dd s\dd\hat Y$ and $|\nabla\psi_n|^2=|\partial_sF_n|^2+\varepsilon_n^{-1}|\nabla_{\hat Y}F_n|^2$. Hence
+Fix an arc and write $L=L_e$. The segment $s\in[\delta/2,L-\delta/2]$ is a compact embedded geodesic segment, so for $n$ large the cylinder $\mathsf T_R^{\varepsilon_n}$ is embedded and the chart is isometric; then $\dvol=\varepsilon_n^{(N-1)/2}\dd s\dd\hat Y$ and $|\nabla\psi_n|^2=|\partial_sF_n|^2+\varepsilon_n^{-1}|\nabla_{\hat Y}F_n|^2$. Hence
 \[
 \begin{gathered}
- \int_{\delta/2}^{L-\delta/2}\!\!\int_{|\hat Y|<R}\bigl(|\partial_sF_n|^2+\varepsilon_n^{-1}|\nabla_{\hat Y}F_n|^2\bigr)\,\varpi_n\dd\hat Y\dd s\le\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n)\le\Lambda_{\D},\\
+ \int_{\delta/2}^{L-\delta/2}\!\!\int_{|\hat Y|<R}\bigl(|\partial_sF_n|^2+\varepsilon_n^{-1}|\nabla_{\hat Y}F_n|^2\bigr)\,\varpi_n\dd\hat Y\dd s\le\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n)\le\Lambda_{\D},\\
  \varpi_n=e^{-U(s,\sqrt{\varepsilon_n}\hat Y)/\varepsilon_n-V(s,\sqrt{\varepsilon_n}\hat Y)}.
 \end{gathered}
 \]
 Since $U$ and $\nabla U$ vanish on the arc, Taylor's formula gives $|U(s,\sqrt\varepsilon\hat Y)/\varepsilon-\tfrac12\hat Y^\top H_\perp(s)\hat Y|\le\kappa_\delta\sqrt\varepsilon R^3$ on the cylinder, so
 \begin{equation}\label{eq:s8-weight}
- \varpi_n\longrightarrow\varpi_0(s,\hat Y)=e^{-\frac12\hat Y^\top H_\perp(s)\hat Y-V(e(s))}\quad\text{uniformly on }[\delta/2,L-\delta/2]\times\overline{B^8_R},
+ \varpi_n\longrightarrow\varpi_0(s,\hat Y)=e^{-\frac12\hat Y^\top H_\perp(s)\hat Y-V(e(s))}\quad\text{uniformly on }[\delta/2,L-\delta/2]\times\overline{B^{N-1}_R},
 \end{equation}
-and $\varpi_0$ is bounded below there by a positive constant. Thus $F_n$ is bounded in $H^1$ of each cylinder and $\nabla_{\hat Y}F_n\to0$ in $L^2$. A diagonal argument over $R\in\mathbb N$ and the thirty arcs gives a subsequence converging weakly in $H^1$ of every cylinder; the limit has vanishing $\hat Y$-gradient, so it is a function $F_e(s)$, the same for all $R$ by restriction. The bound $|F_e|\le\Lambda_\infty$ passes to the weak limit. By \eqref{eq:s8-weight} and weak lower semicontinuity, $\int\!\int_{|\hat Y|<R}|F_e'|^2\varpi_0\dd\hat Y\dd s\le\Lambda_{\D}$; letting $R\to\infty$ by monotone convergence and using $\int_{\R^8}e^{-\frac12\hat Y^\top H_\perp(s)\hat Y}\dd\hat Y=w_e(s)$ gives \eqref{eq:s8-Fe-energy}. Continuity follows from $F_e\in H^1$ of an interval.
+and $\varpi_0$ is bounded below there by a positive constant. Thus $F_n$ is bounded in $H^1$ of each cylinder and $\nabla_{\hat Y}F_n\to0$ in $L^2$. A diagonal argument over $R\in\mathbb N$ and the finitely many arcs gives a subsequence converging weakly in $H^1$ of every cylinder; the limit has vanishing $\hat Y$-gradient, so it is a function $F_e(s)$, the same for all $R$ by restriction. The bound $|F_e|\le\Lambda_\infty$ passes to the weak limit. By \eqref{eq:s8-weight} and weak lower semicontinuity, $\int\!\int_{|\hat Y|<R}|F_e'|^2\varpi_0\dd\hat Y\dd s\le\Lambda_{\D}$; letting $R\to\infty$ by monotone convergence and using $\int_{\R^{N-1}}e^{-\frac12\hat Y^\top H_\perp(s)\hat Y}\dd\hat Y=(2\pi)^{(N-1)/2}(\det H_\perp(s))^{-1/2}=w_e(s)$ gives \eqref{eq:s8-Fe-energy}. Continuity follows from $F_e\in H^1$ of an interval.
 \end{proof}
 
 \begin{lemma}[Horn-to-tube trace matching]\label{lem:trace}%
@@ -820,85 +967,85 @@ In the setting of Lemma~\ref{lem:tube-limit}, along the subsequence found there,
 \begin{proof}
 The argument compares averages over a short radial interval, where both objects are volume integrals, and then removes the interval by equicontinuity. No trace on the curved sphere $\{|x|=\delta\}$ is taken.
 
-Fix $\vartheta\in(0,\delta/4]$ and $J=[\delta-\vartheta,\delta]$, and write $\varepsilon=\varepsilon_n$, $\psi=\psi_n$. By \eqref{eq:s8-coarea}, the $\rho_e$-weighted mean of $\bar\psi_e$ over $J$ is
+Fix $\vartheta\in(0,\delta/4]$ and $J=[\delta-\vartheta,\delta]$, and write $\varepsilon=\varepsilon_n$, $\psi=\psi_n$, $L=L_e$. By \eqref{eq:s8-coarea}, the $\rho_e$-weighted mean of $\bar\psi_e$ over $J$ is
 \begin{equation}\label{eq:s8-ratio}
  \frac{\int_J\bar\psi_e\rho_e\dd r}{\int_J\rho_e\dd r}=\frac{I_\varepsilon}{M_\varepsilon},\qquad
- I_\varepsilon=\varepsilon^{-4}\int_{H_J}\psi\,e^{-U/\varepsilon-V}\dvol,\quad M_\varepsilon=\varepsilon^{-4}\int_{H_J}e^{-U/\varepsilon-V}\dvol .
+ I_\varepsilon=\varepsilon^{-(N-1)/2}\int_{H_J}\psi\,e^{-U/\varepsilon-V}\dvol,\quad M_\varepsilon=\varepsilon^{-(N-1)/2}\int_{H_J}e^{-U/\varepsilon-V}\dvol .
 \end{equation}
 
-\emph{Step 1: the horn region inside the tube.} Fix $R\in\mathbb N$. By \eqref{eq:s8-charts}, a point of $\mathsf T_R^\varepsilon$ with $s\in[\delta/2,\delta]$ has $|\xi|<\sqrt\varepsilon R$, angle $\theta_e\le|\xi|/s\le2\sqrt\varepsilon R/\delta$, fibre coordinate $|Y|\le|y|+|\xi|\le2\sqrt\varepsilon R$, and
+\emph{Step 1: the horn region inside the tube.} Fix $R\in\mathbb N$. The arc segment $s\in[3\delta/2,L-\delta/2]$ is compact and disjoint from $\widetilde A_i^\delta$, and by \eqref{eq:s8-charts} a tube point with $\delta<s\le3\delta/2$ has $|x|\ge s>\delta$; so for $\varepsilon$ small the tube $\mathsf T_R^\varepsilon$ meets $\widetilde A_i^\delta$, and hence $H_J$, only in points with $s\le\delta$. By \eqref{eq:s8-charts}, a point of $\mathsf T_R^\varepsilon$ with $s\in[\delta/2,\delta]$ has $|\xi|<\sqrt\varepsilon R$, angle $\theta_e\le|\xi|/s\le2\sqrt\varepsilon R/\delta$, fibre coordinate $|Y|\le|y|+|\xi|\le2\sqrt\varepsilon R$, and
 \[
  s\le|x|\le s+\frac{|\xi|^2}{2s}\le s+\frac{\varepsilon R^2}\delta .
 \]
-For $\varepsilon$ small (depending on $\delta$, $R$) the first two bounds give $\theta_e\le\alpha$ and $|Y|\le\delta_f$, so such a point lies in $H_J$ exactly when $|x|\in J$. Consequently the symmetric difference of $H_J\cap\mathsf T_R^\varepsilon$ and the straight piece $G_J=\{(s,y_\perp)\in\mathsf T_R^\varepsilon:s\in J\}$ is contained in the two slabs of $\mathsf T_R^\varepsilon$ with $s\in[\delta-\vartheta-\varepsilon R^2/\delta,\ \delta-\vartheta]$ and $s\in[\delta-\varepsilon R^2/\delta,\ \delta]$. By \eqref{eq:s8-weight} the weight $\varpi_n$ is bounded on the cylinder uniformly in $n$, so the $\varepsilon^{-4}$-scaled weighted volume of these slabs is at most $\kappa_{\delta,R}\,\varepsilon$.
+For $\varepsilon$ small (depending on $\delta$, $R$) the first two bounds give $\theta_e\le\alpha$ and $|Y|\le\delta_f$, so such a point lies in $H_J$ exactly when $|x|\in J$. Consequently the symmetric difference of $H_J\cap\mathsf T_R^\varepsilon$ and the straight piece $G_J=\{(s,y_\perp)\in\mathsf T_R^\varepsilon:s\in J\}$ is contained in the two slabs of $\mathsf T_R^\varepsilon$ with $s\in[\delta-\vartheta-\varepsilon R^2/\delta,\ \delta-\vartheta]$ and $s\in[\delta-\varepsilon R^2/\delta,\ \delta]$. By \eqref{eq:s8-weight} the weight $\varpi_n$ is bounded on the cylinder uniformly in $n$, and each slab has volume at most $(\varepsilon R^2/\delta)\,|B^{N-1}_1|\,(\sqrt\varepsilon R)^{N-1}$, so the $\varepsilon^{-(N-1)/2}$-scaled weighted volume of these slabs is at most $\kappa_{\delta,R}\,\varepsilon$.
 
 \emph{Step 2: the horn region outside the tube.} For a point $r\omega+y(r\omega)+Y$ of $H_J$, Lemma~\ref{lem:cap-geometry}(ii) and (J3) give
 \[
  U=U_{\rm eff}(r\omega)+\Phi(r\omega,Y)\ge\tfrac12c_2r^4\theta_e^2+\tfrac12c_1|Y|^2\ge c_\delta\bigl(\theta_e^2+|Y|^2\bigr),\qquad c_\delta=\tfrac12\min\bigl(c_2(\delta/2)^4,c_1\bigr),
 \]
-while by \eqref{eq:s8-charts} its squared distance to the arc is $|\xi|^2+|y(r\omega)+Y|^2\le3r^2\sin^2\theta_e+2|Y|^2\le3(\theta_e^2+|Y|^2)$. Every point of $H_J$ has $s=r\cos\theta_e\ge\tfrac34\delta\cos\tfrac\pi4>\delta/2$, so it lies in the range of the tube chart, and on $H_J\setminus\mathsf T_R^\varepsilon$ we have $\theta_e^2+|Y|^2\ge\varepsilon R^2/3$. Using $\dd\omega\le\dd z$ in the normal coordinate $z=\theta_e\sigma\in\R^3$ on the cap,
+where the fourth power is that of the quartic and $r\ge\tfrac34\delta$. By \eqref{eq:s8-charts}, with $|\xi|=r\sin\theta_e$, the squared distance of the point to the arc is $|\xi|^2+|y(r\omega)+Y|^2\le3r^2\sin^2\theta_e+2|Y|^2\le3(\theta_e^2+|Y|^2)$. Every point of $H_J$ has $s=r\cos\theta_e\ge\tfrac34\delta\cos\tfrac\pi4>\delta/2$ and $s\le\delta$, so it lies in the range of the tube chart, and on $H_J\setminus\mathsf T_R^\varepsilon$ we have $\theta_e^2+|Y|^2\ge\varepsilon R^2/3$. In geodesic polar coordinates on the cap, $\dd\omega=\sin^{d-2}\theta\dd\theta\dd\sigma\le\dd z$ for the normal coordinate $z=\theta_e\sigma\in\R^{d-1}$, and $(z,Y)$ ranges in $\R^{d-1}\times\R^f=\R^{N-1}$. Therefore
 \[
 \begin{aligned}
- \varepsilon^{-4}\int_{H_J\setminus\mathsf T_R^\varepsilon}e^{-U/\varepsilon-V}\dvol
- &\le e^{\sup|V|}\varepsilon^{-4}\int_Jr^3\dd r\\
- &\qquad\times\int_{\{(z,Y)\in\R^8:\ |z|^2+|Y|^2\ge\varepsilon R^2/3\}}e^{-c_\delta(|z|^2+|Y|^2)/\varepsilon}\dd z\dd Y=:\tau_\delta(R),
+ \varepsilon^{-(N-1)/2}\int_{H_J\setminus\mathsf T_R^\varepsilon}e^{-U/\varepsilon-V}\dvol
+ &\le e^{\sup|V|}\varepsilon^{-(N-1)/2}\int_Jr^{d-1}\dd r\\
+ &\qquad\times\int_{\{(z,Y)\in\R^{N-1}:\ |z|^2+|Y|^2\ge\varepsilon R^2/3\}}e^{-c_\delta(|z|^2+|Y|^2)/\varepsilon}\dd z\dd Y=:\tau_\delta(R),
 \end{aligned}
 \]
-and after rescaling by $\sqrt\varepsilon$ the right side is independent of $\varepsilon$, with $\tau_\delta(R)\to0$ as $R\to\infty$.
+and after rescaling $(z,Y)$ by $\sqrt\varepsilon$ the right side is independent of $\varepsilon$, with $\tau_\delta(R)\to0$ as $R\to\infty$.
 
-\emph{Step 3: limits of $M_\varepsilon$ and $I_\varepsilon$.} On $G_J$, $\dvol=\varepsilon^4\dd s\dd\hat Y$. Steps 1 and 2 and $|\psi|\le\Lambda_\infty$ give
+\emph{Step 3: limits of $M_\varepsilon$ and $I_\varepsilon$.} On $G_J$, $\dvol=\varepsilon^{(N-1)/2}\dd s\dd\hat Y$. Steps 1 and 2 and $|\psi|\le\Lambda_\infty$ give
 \[
  \Bigl|I_\varepsilon-\int_J\!\int_{|\hat Y|<R}F_n\,\varpi_n\dd\hat Y\dd s\Bigr|\le\Lambda_\infty\bigl(\kappa_{\delta,R}\,\varepsilon+\tau_\delta(R)\bigr),
 \]
-and the same with $\psi$, $F_n$, $\Lambda_\infty$ replaced by $1$ for $M_\varepsilon$. By Lemma~\ref{lem:tube-limit}, $F_n\to F_e$ weakly in $L^2(J\times B^8_R)$, and $\varpi_n\to\varpi_0$ uniformly by \eqref{eq:s8-weight}; hence $\int_J\int_{|\hat Y|<R}F_n\varpi_n\to\int_J F_e(s)\int_{|\hat Y|<R}\varpi_0\dd\hat Y\dd s$. Letting $n\to\infty$ and then $R\to\infty$,
+and the same with $\psi$, $F_n$, $\Lambda_\infty$ replaced by $1$ for $M_\varepsilon$. By Lemma~\ref{lem:tube-limit}, $F_n\to F_e$ weakly in $L^2(J\times B^{N-1}_R)$, and $\varpi_n\to\varpi_0$ uniformly by \eqref{eq:s8-weight}; hence $\int_J\int_{|\hat Y|<R}F_n\varpi_n\to\int_J F_e(s)\int_{|\hat Y|<R}\varpi_0\dd\hat Y\dd s$. Letting $n\to\infty$ and then $R\to\infty$,
 \[
  \lim_{n\to\infty}I_{\varepsilon_n}=\int_JF_e(s)\,w_e(s)e^{-V(e(s))}\dd s,\qquad\lim_{n\to\infty}M_{\varepsilon_n}=\int_Jw_e(s)e^{-V(e(s))}\dd s>0 .
 \]
 
-\emph{Step 4: removing the interval.} By \eqref{eq:s8-holder}, every value of $\bar\psi_{n,e}$ on $J$ differs from $\bar\psi_{n,e}(\delta)$ by at most $(\kappa\delta^3\vartheta\Lambda_{\D})^{1/2}$, uniformly in $n$; so does the weighted mean \eqref{eq:s8-ratio}. Likewise the $w_ee^{-V\circ e}$-weighted mean of $F_e$ over $J$ differs from $F_e(\delta)$ by at most $\operatorname{osc}_JF_e$. With Step 3,
+\emph{Step 4: removing the interval.} By \eqref{eq:s8-holder}, every value of $\bar\psi_{n,e}$ on $J$ differs from $\bar\psi_{n,e}(\delta)$ by at most $(\kappa\,\delta^{d-1}\vartheta\,\Lambda_{\D})^{1/2}$, uniformly in $n$; so does the weighted mean \eqref{eq:s8-ratio}. Likewise the $w_ee^{-V\circ e}$-weighted mean of $F_e$ over $J$ differs from $F_e(\delta)$ by at most $\operatorname{osc}_JF_e$. With Step 3,
 \[
- \limsup_{n\to\infty}\bigl|\bar\psi_{n,e}(\delta)-F_e(\delta)\bigr|\le(\kappa\,\delta^3\vartheta\,\Lambda_{\D})^{1/2}+\operatorname{osc}_{[\delta-\vartheta,\delta]}F_e .
+ \limsup_{n\to\infty}\bigl|\bar\psi_{n,e}(\delta)-F_e(\delta)\bigr|\le(\kappa\,\delta^{d-1}\vartheta\,\Lambda_{\D})^{1/2}+\operatorname{osc}_{[\delta-\vartheta,\delta]}F_e .
 \]
 The left side does not depend on $\vartheta$, and the right side tends to $0$ as $\vartheta\downarrow0$ because $F_e$ is continuous.
 \end{proof}
 
-The same statement holds at the far end of the arc, with $\delta$ replaced by $L-\delta$ and the vertex $i$ by $j$.
+The same statement holds at the far end of the arc, with $\delta$ replaced by $L_e-\delta$ and the vertex $i$ by $j$.
 
 \begin{lemma}[Harmonic profile and the Dirichlet pairing]\label{lem:profile}%
 \coverage{absent}%
-Let $b\in\R^6$, $0<\eta<\delta/4$, and for an arc $e$ from $i$ to $j$ let $\varphi_{e,\eta}$ be the one-dimensional capacity minimizer on $[\delta+\eta,L-\delta-\eta]$ for the weight $w_ee^{-V\circ e}$, extended by constants:
+Let $b\in\R^{\mathcal I}$, $0<\eta<\delta/4$, and for an arc $e$ from $i$ to $j$, of length $L=L_e$, let $\varphi_{e,\eta}$ be the one-dimensional capacity minimizer on $[\delta+\eta,L-\delta-\eta]$ for the weight $w_ee^{-V\circ e}$, extended by constants:
 \begin{equation}\label{eq:s8-profile}
  \varphi_{e,\eta}(s)=b_i+(b_j-b_i)\,g_{e,\delta+\eta,V}\int_{\delta+\eta}^{\min(\max(s,\delta+\eta),\,L-\delta-\eta)}\frac{e^{V(e(t))}}{w_e(t)}\dd t ,
 \end{equation}
-so that $w_e(s)e^{-V(e(s))}\varphi_{e,\eta}'(s)=(b_j-b_i)\,g_{e,\delta+\eta,V}$ on $(\delta+\eta,L-\delta-\eta)$ and $\varphi_{e,\eta}'=0$ outside. There is a Lipschitz function $\tilde\phi_\eta$ on the torus, independent of $\varepsilon$, with values in $[\min b,\max b]$, equal to $b_i$ on each $\widetilde A_i^\delta$ and to $\varphi_{e,\eta}(s)$ on a closed tube $\{s\in[\delta/2,L-\delta/2],\ |y_\perp|\le\varrho_{\mathsf T}\}$ about each arc, for some $\varrho_{\mathsf T}=\varrho_{\mathsf T}(\delta,\eta)>0$. Let $\phi_\varepsilon$ be the minimizer of $\D_{\varepsilon,V}$ among $H^1$ functions equal to $b_i$ almost everywhere on $\widetilde A_i^\delta$ for each $i$. Then:
+so that $w_e(s)e^{-V(e(s))}\varphi_{e,\eta}'(s)=(b_j-b_i)\,g_{e,\delta+\eta,V}$ on $(\delta+\eta,L-\delta-\eta)$ and $\varphi_{e,\eta}'=0$ outside. There is a Lipschitz function $\tilde\phi_\eta$ on the torus, independent of $\varepsilon$, with values in $[\min b,\max b]$, equal to $b_i$ on each $\widetilde A_i^\delta$ and to $\varphi_{e,\eta}(s)$ on a closed tube $\{s\in[\delta/2,L-\delta/2],\ |y_\perp|\le\varrho_{\mathsf T}\}$ about each arc, for some $\varrho_{\mathsf T}=\varrho_{\mathsf T}(\delta,\eta)>0$. Let $\phi_\varepsilon$ be the minimizer of $\D_{\varepsilon,V}$ among $H^1$ functions equal to $b_i$ almost everywhere on $\widetilde A_i^\delta$ for each $i\in\mathcal I$. Then:
 \begin{enumerate}
  \item[(i)] $\D_{\varepsilon,V}(\phi_\varepsilon-\tilde\phi_\eta)=\D_{\varepsilon,V}(\tilde\phi_\eta)-\D_{\varepsilon,V}(\phi_\varepsilon)$ for every $\varepsilon>0$;
- \item[(ii)] $\lim_{\varepsilon\downarrow0}\varepsilon^{-5}\D_{\varepsilon,V}(\tilde\phi_\eta)=\sum_{e=ij}g_{e,\delta+\eta,V}(b_i-b_j)^2$, and hence
+ \item[(ii)] $\lim_{\varepsilon\downarrow0}\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\tilde\phi_\eta)=\sum_{e=ij}g_{e,\delta+\eta,V}(b_i-b_j)^2$, and hence
  \[
-  \lim_{\varepsilon\downarrow0}\varepsilon^{-5}\D_{\varepsilon,V}(\phi_\varepsilon-\tilde\phi_\eta)=\sum_{e=ij}\bigl(g_{e,\delta+\eta,V}-g_{e,\delta,V}\bigr)(b_i-b_j)^2=:\gamma_\eta(b),\qquad\gamma_\eta(b)\to0\ (\eta\downarrow0);
+  \lim_{\varepsilon\downarrow0}\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\phi_\varepsilon-\tilde\phi_\eta)=\sum_{e=ij}\bigl(g_{e,\delta+\eta,V}-g_{e,\delta,V}\bigr)(b_i-b_j)^2=:\gamma_\eta(b),\qquad\gamma_\eta(b)\to0\ (\eta\downarrow0);
  \]
  \item[(iii)] in the setting of Lemma~\ref{lem:tube-limit}, along the subsequence found there,
  \[
-  \lim_{n\to\infty}\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n,\tilde\phi_\eta)=\sum_{e=ij}g_{e,\delta+\eta,V}(b_j-b_i)\bigl(F_e(L-\delta-\eta)-F_e(\delta+\eta)\bigr);
+  \lim_{n\to\infty}\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n,\tilde\phi_\eta)=\sum_{e=ij}g_{e,\delta+\eta,V}(b_j-b_i)\bigl(F_e(L_e-\delta-\eta)-F_e(\delta+\eta)\bigr);
  \]
  \item[(iv)] consequently
  \[
-  \lim_{n\to\infty}\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n})=\sum_{e=ij}g_{e,\delta,V}(b_j-b_i)\bigl(F_e(L-\delta)-F_e(\delta)\bigr).
+  \lim_{n\to\infty}\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n})=\sum_{e=ij}g_{e,\delta,V}(b_j-b_i)\bigl(F_e(L_e-\delta)-F_e(\delta)\bigr).
  \]
 \end{enumerate}
 \end{lemma}
 \begin{proof}
-\emph{Construction of $\tilde\phi_\eta$.} Choose $\varrho_{\mathsf T}>0$ so small that the closed tubes $\mathsf T_e=\{s\in[\delta/2,L-\delta/2],\ |y_\perp|\le\varrho_{\mathsf T}\}$ are embedded, pairwise disjoint, disjoint from the cylinders at vertices other than their two endpoints, satisfy $U\ge c_{\mathsf T}|y_\perp|^2$ with $c_{\mathsf T}>0$, and meet $\widetilde A_i^\delta$ only in points with $s\le\delta$; the last property holds because $|x|\ge s$ in \eqref{eq:s8-charts}. Define $\tilde\phi_\eta$ on the closed set $\mathsf S=\E_\delta\cup\bigcup_e\mathsf T_e$ by the two prescriptions in the statement. They agree on overlaps, since $\varphi_{e,\eta}=b_i$ for $s\le\delta+\eta$. The function is Lipschitz on each piece. The part of $\mathsf T_e$ on which $\varphi_{e,\eta}\ne b_i$ lies in $\{s>\delta+\eta\}$, hence in $\{|x|>\delta+\eta\}$ in the vertex chart, at distance at least $\eta$ from $\widetilde A_i^\delta$; the same holds at the other endpoint, and all remaining pairs of pieces are disjoint compact sets. Two points of $\mathsf S$ in different pieces at which the function takes different values are therefore at distance bounded below. So $\tilde\phi_\eta$ is Lipschitz on $\mathsf S$; extend it to the torus with the same Lipschitz constant and truncate to $[\min b,\max b]$. Every point of $\M$ is interior to $\mathsf S$, hence $U\ge u_{\mathsf S}>0$ on the complement of $\mathsf S$.
+\emph{Construction of $\tilde\phi_\eta$.} The arcs are compact and embedded, distinct arcs meet only at common endpoints, and the segments $s\in[\delta/2,L_e-\delta/2]$ are pairwise disjoint and disjoint from the vertices. Choose $\varrho_{\mathsf T}>0$ so small that the closed tubes $\mathsf T_e=\{s\in[\delta/2,L_e-\delta/2],\ |y_\perp|\le\varrho_{\mathsf T}\}$ are embedded, pairwise disjoint, disjoint from the cylinders at vertices other than their two endpoints, satisfy $U\ge c_{\mathsf T}|y_\perp|^2$ with $c_{\mathsf T}>0$, and meet $\widetilde A_i^\delta$ only in points with $s\le\delta$; the last property holds by the argument in the first sentence of Step~1 in the proof of Lemma~\ref{lem:trace}, with $\varrho_{\mathsf T}$ in place of $\sqrt\varepsilon R$. The bound $U\ge c_{\mathsf T}|y_\perp|^2$ holds because $H_\perp$ is positive definite on the compact segment. Define $\tilde\phi_\eta$ on the closed set $\mathsf S=\E_\delta\cup\bigcup_e\mathsf T_e$ by the two prescriptions in the statement. They agree on overlaps, since $\varphi_{e,\eta}=b_i$ for $s\le\delta+\eta$. The function is Lipschitz on each piece. The part of $\mathsf T_e$ on which $\varphi_{e,\eta}\ne b_i$ lies in $\{s>\delta+\eta\}$; by \eqref{eq:s8-charts} its points in the vertex chart have $|x|>\delta+\eta$, and its remaining points lie over a compact arc segment disjoint from $\widetilde A_i^\delta$, so after decreasing $\varrho_{\mathsf T}$ it is at positive distance from $\widetilde A_i^\delta$. The same holds at the other endpoint, and all remaining pairs of pieces are disjoint compact sets. Two points of $\mathsf S$ in different pieces at which the function takes different values are therefore at distance bounded below. So $\tilde\phi_\eta$ is Lipschitz on $\mathsf S$; extend it to the torus with the same Lipschitz constant and truncate to $[\min b,\max b]$. Every point of $\M$ is interior to $\mathsf S$, hence $U\ge u_{\mathsf S}>0$ on the complement of $\mathsf S$.
 
 (i) The difference $\tilde\phi_\eta-\phi_\varepsilon$ vanishes almost everywhere on $\E_\delta$, so $\phi_\varepsilon+t(\tilde\phi_\eta-\phi_\varepsilon)$ is admissible for every $t\in\R$, and minimality of $\phi_\varepsilon$ gives the Euler--Lagrange identity $\D_{\varepsilon,V}(\phi_\varepsilon,\tilde\phi_\eta-\phi_\varepsilon)=0$. Expanding $\D_{\varepsilon,V}(\tilde\phi_\eta)=\D_{\varepsilon,V}(\phi_\varepsilon+(\tilde\phi_\eta-\phi_\varepsilon))$ gives (i). Only minimality of $\phi_\varepsilon$ and admissibility of $\tilde\phi_\eta$ are used.
 
 (ii) The gradient of $\tilde\phi_\eta$ vanishes on $\E_\delta$ and equals $\varphi_{e,\eta}'(s)\partial_s$ on $\mathsf T_e$. The complement of $\mathsf S$ contributes at most $\kappa_{\delta,\eta}\,\varepsilon\,e^{-u_{\mathsf S}/\varepsilon}$. On $\mathsf T_e$, after rescaling $y_\perp=\sqrt\varepsilon\hat Y$,
 \[
- \varepsilon^{-5}\cdot\varepsilon\int_{\mathsf T_e}|\varphi_{e,\eta}'(s)|^2e^{-U/\varepsilon-V}\dvol=\int_{\delta+\eta}^{L-\delta-\eta}|\varphi_{e,\eta}'(s)|^2\int_{|\hat Y|\le\varrho_{\mathsf T}/\sqrt\varepsilon}\varpi_\varepsilon\dd\hat Y\dd s,
+ \varepsilon^{-(N+1)/2}\cdot\varepsilon\int_{\mathsf T_e}|\varphi_{e,\eta}'(s)|^2e^{-U/\varepsilon-V}\dvol=\int_{\delta+\eta}^{L-\delta-\eta}|\varphi_{e,\eta}'(s)|^2\int_{|\hat Y|\le\varrho_{\mathsf T}/\sqrt\varepsilon}\varpi_\varepsilon\dd\hat Y\dd s,
 \]
-with $\varpi_\varepsilon$ as in \eqref{eq:s8-weight}. The integrand is dominated by $\sup|\varphi_{e,\eta}'|^2e^{\sup|V|}e^{-c_{\mathsf T}|\hat Y|^2}$ and converges pointwise, so the limit is $\int|\varphi_{e,\eta}'|^2w_ee^{-V\circ e}\dd s=g_{e,\delta+\eta,V}(b_i-b_j)^2$ by \eqref{eq:s8-profile}. The second assertion follows from (i) and Theorem~\ref{thm:cap} for the cylinders $\widetilde A_i^\delta$, which gives $\varepsilon^{-5}\D_{\varepsilon,V}(\phi_\varepsilon)\to\sum_eg_{e,\delta,V}(b_i-b_j)^2$; and $g_{e,\delta+\eta,V}\downarrow g_{e,\delta,V}$ as $\eta\downarrow0$ by \eqref{eq:conductances}.
+with $\varpi_\varepsilon$ as in \eqref{eq:s8-weight}. The integrand is dominated by $\sup|\varphi_{e,\eta}'|^2e^{\sup|V|}e^{-c_{\mathsf T}|\hat Y|^2}$ and converges pointwise, so the limit is $\int|\varphi_{e,\eta}'|^2w_ee^{-V\circ e}\dd s=g_{e,\delta+\eta,V}(b_i-b_j)^2$ by \eqref{eq:s8-profile}. The second assertion follows from (i) and Lemma~\ref{lem:general-cyl}(iii), which gives $\varepsilon^{-(N+1)/2}\D_{\varepsilon,V}(\phi_\varepsilon)\to\sum_eg_{e,\delta,V}(b_i-b_j)^2$; and $g_{e,\delta+\eta,V}\downarrow g_{e,\delta,V}$ as $\eta\downarrow0$ by \eqref{eq:conductances}.
 
-(iii) Write $\varepsilon=\varepsilon_n$. As in (ii), by Cauchy--Schwarz the complement of $\mathsf S$ contributes at most $\Lambda_{\D}^{1/2}(\kappa_{\delta,\eta}\varepsilon^{-4}e^{-u_{\mathsf S}/\varepsilon})^{1/2}\to0$. On $\mathsf T_e$ the contribution is
+(iii) Write $\varepsilon=\varepsilon_n$. As in (ii), by Cauchy--Schwarz the complement of $\mathsf S$ contributes at most $\Lambda_{\D}^{1/2}(\kappa_{\delta,\eta}\varepsilon^{-(N-1)/2}e^{-u_{\mathsf S}/\varepsilon})^{1/2}\to0$. On $\mathsf T_e$ the contribution is
 \[
  \int_{\delta+\eta}^{L-\delta-\eta}\int_{|\hat Y|\le\varrho_{\mathsf T}/\sqrt\varepsilon}\partial_sF_n\,\varphi_{e,\eta}'(s)\,\varpi_n\dd\hat Y\dd s .
 \]
@@ -910,9 +1057,9 @@ where the equality is the defining property of the harmonic profile: its flux $w
 
 (iv) By Cauchy--Schwarz and (ii),
 \[
- \limsup_{n\to\infty}\bigl|\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n}-\tilde\phi_\eta)\bigr|\le\bigl(\Lambda_{\D}\,\gamma_\eta(b)\bigr)^{1/2}.
+ \limsup_{n\to\infty}\bigl|\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n}-\tilde\phi_\eta)\bigr|\le\bigl(\Lambda_{\D}\,\gamma_\eta(b)\bigr)^{1/2}.
 \]
-Combined with (iii), every limit point of $\varepsilon_n^{-5}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n})$ lies within $(\Lambda_{\D}\gamma_\eta(b))^{1/2}$ of the right side of (iii). The sequence does not depend on $\eta$; let $\eta\downarrow0$ and use continuity of $F_e$ and $g_{e,\delta+\eta,V}\to g_{e,\delta,V}$.
+Combined with (iii), every limit point of $\varepsilon_n^{-(N+1)/2}\D_{\varepsilon_n,V}(\psi_n,\phi_{\varepsilon_n})$ lies within $(\Lambda_{\D}\gamma_\eta(b))^{1/2}$ of the right side of (iii). The sequence does not depend on $\eta$; let $\eta\downarrow0$ and use continuity of $F_e$ and $g_{e,\delta+\eta,V}\to g_{e,\delta,V}$.
 \end{proof}
 
 \section{Exact critical-point census for six oscillators}\label{app:six}
@@ -989,6 +1136,10 @@ AI-assisted material, and assumes responsibility for all content.
 \bibitem{moessner} R. Moessner, J. T. Chalker, Low-temperature properties of classical, geometrically frustrated antiferromagnets, \emph{Phys. Rev. B} 58 (1998), 12049, \url{https://arxiv.org/abs/cond-mat/9807384}.
 \bibitem{holmescerfon} M. Holmes-Cerfon, S. J. Gortler, M. P. Brenner, A geometrical approach to computing free-energy landscapes from short-ranged potentials, \emph{Proc. Natl. Acad. Sci. USA} 110 (2013), no.~1, \href{https://doi.org/10.1073/pnas.1211720110}{doi:10.1073/pnas.1211720110}, \url{https://arxiv.org/abs/1210.5451}.
 \bibitem{hsu} W.-T. Hsu, Metastability of diffusion processes in narrow tubes, preprint (2025, revised 2026), \url{https://arxiv.org/abs/2511.21548}.
+\bibitem{schmidtluban} H.-J. Schmidt, M. Luban, Classical ground states of symmetric Heisenberg spin systems, \emph{J. Phys. A} 36 (2003), 6351--6378, \url{https://arxiv.org/abs/cond-mat/0209157}.
+\bibitem{schmidt2017} H.-J. Schmidt, Theory of ground states for classical Heisenberg spin systems I, preprint (2017), \url{https://arxiv.org/abs/1701.02489}.
+\bibitem{mpr2} E. Marinari, G. Parisi, F. Ritort, Replica field theory for deterministic models. II. A non-random spin glass with glassy behaviour, \emph{J. Phys. A} 27 (1994), 7647--7668, \url{https://arxiv.org/abs/cond-mat/9406074}.
+\bibitem{parisipotters} G. Parisi, M. Potters, Mean-field equations for spin models with orthogonal interaction matrices, \emph{J. Phys. A} 28 (1995), 5267--5285, \url{https://arxiv.org/abs/cond-mat/9503009}.
 \bibitem{hwang} C. Hwang, Laplace's method revisited: weak convergence of probability measures, \emph{Ann. Probab.} 8 (1980), no.~6, 1177--1182, \href{https://doi.org/10.1214/aop/1176994579}{doi:10.1214/aop/1176994579}.
 \bibitem{katzenberger} G. Katzenberger, Solutions of a stochastic differential equation forced onto a manifold by a large drift, \emph{Ann. Probab.} 19 (1991), no.~4, 1587--1628, \href{https://doi.org/10.1214/aop/1176990225}{doi:10.1214/aop/1176990225}.
 \bibitem{fkve} I. Fatkullin, G. Kova\v{c}i\v{c}, E. Vanden-Eijnden, Reduced dynamics of stochastically perturbed gradient flows, \emph{Commun. Math. Sci.} 8 (2010), no.~2, 439--461, \href{https://doi.org/10.4310/cms.2010.v8.n2.a8}{doi:10.4310/cms.2010.v8.n2.a8}.
