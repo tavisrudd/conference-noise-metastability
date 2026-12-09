@@ -75,3 +75,12 @@ Prints the Lean axiom dependencies of every public terminal exported by
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.chainResolvent_bijective
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_kolmogorov
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_autocorrelation
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.unitTriple_sum_one
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadrature_normalForm
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.gridCell_cover
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_grid
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.apex_eq_cellSum
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.rowPair_onCircle
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.columnPair_onCircle
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.rowGroundState_onCircle
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.columnGroundState_onCircle

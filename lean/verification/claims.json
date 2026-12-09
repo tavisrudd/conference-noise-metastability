@@ -10,7 +10,8 @@
     "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralSpectrum",
     "TavisRudd.Papers.ConferenceNoiseMetastability.DodecahedralGraph",
     "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -34,14 +35,23 @@
         "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_eq_neg_fifteen_iff",
         "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_normSq",
         "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConferenceMatrix_mulVec_quadratureCircle",
-        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_quadratureCircle"
+        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_quadratureCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.unitTriple_sum_one",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadrature_normalForm",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.gridCell_cover",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_grid",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.apex_eq_cellSum",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.rowPair_onCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.columnPair_onCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.rowGroundState_onCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.columnGroundState_onCircle"
       ],
-      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid), its six binary +3 eigenstates binaryEigenstate, the same matrix over a commutative ring (orderTenConferenceMatrix), the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) of z : Fin 10 -> C, the matrix negativeProjection P_- = (I - C/3)/2, and the quadrature-circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau.",
+      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid), its six binary +3 eigenstates binaryEigenstate, the same matrix over a commutative ring (orderTenConferenceMatrix), the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) of z : Fin 10 -> C, the matrix negativeProjection P_- = (I - C/3)/2, and the quadrature-circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau. Grid coordinates: apex 0 and cells gridCell i j = 1 + 3i + j, row labels rowLabel p and column labels columnLabel q.",
       "hypotheses": "Explicit finite definitions on Fin 10 and Fin 6; for the energy statements, every coordinate of z has modulus one (normSq (z k) = 1); a, b range over all of Fin 6 and tau over all reals.",
-      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15.",
-      "cautions": "Fragment. Lean proves that the minimum energy over unit-modulus vectors is -15, that its minimizers are exactly the unit-modulus +3 eigenvectors, and that each of the fifteen quadrature circles lies in the ground-state locus (the inclusion half and the energy value of the theorem). It does not formalize the converse classification (every ground state is a common phase times a quadrature-circle point), the quotient by common phase, the fact that distinct circles meet only at the six binary vertices, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
+      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15. Converse in the one-direction case: a unit-modulus z with E(z) = -15 that is constant along every row (respectively column) of the grid equals c (s_a cos tau + i s_b sin tau) for two distinct row (respectively column) eigenvectors, a unit complex c and a real tau.",
+      "cautions": "Fragment. Lean proves that the minimum energy over unit-modulus vectors is -15, that its minimizers are exactly the unit-modulus +3 eigenvectors, that each of the fifteen quadrature circles lies in the ground-state locus, and the converse classification for ground states whose grid array depends on one direction only (the manuscript's first case). It does not formalize the converse for arrays varying in both directions, the quotient by common phase as a space, the fact that distinct circles meet only at the six binary vertices, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
       "statement_digest": "bd77c8e3f998ee40997390c60e788e9b37204f3f642b5a78249b84c75349cead",
-      "terminal_digest": "9bc37be42051c5f329bcda0cfee7931a53053a74a41265e562ef9e0fb50fa4cd"
+      "terminal_digest": "5adc805b993e9cc11ca1eb889c5bbbc770964727a87b36ba121f353f5fb8830b"
     },
     {
       "manuscript_label": "thm:bridge",

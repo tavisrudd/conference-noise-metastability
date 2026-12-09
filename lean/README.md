@@ -21,7 +21,7 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 68 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 77 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`fragment`):** for the order-ten signed symmetric conference
@@ -36,8 +36,11 @@ What Lean certifies:
   `s_a cos τ + i s_b sin τ` of a quadrature circle has unit-modulus
   coordinates and energy `-15`. This is the energy value, the eigenspace
   description of the ground states, and the inclusion of the fifteen circles in
-  the ground-state locus. The converse classification (every ground state is a
-  common phase times a circle point), the fact that distinct circles meet only
+  the ground-state locus. The converse classification is proved for ground
+  states whose grid array depends on one direction only: a ground state
+  constant along every row (or every column) is a common phase times a point
+  of the circle through two row (or two column) eigenvectors. The converse for
+  arrays varying in both directions, the fact that distinct circles meet only
   at the six binary vertices, and the doubled-`K_6` topology with first Betti
   number `25` are proved in the manuscript only.
 - **`thm:bridge` (`fragment`):** the order-ten instance of the algebraic core.
@@ -157,6 +160,9 @@ What Lean does **not** certify (`absent`, 4 of 10 claims):
 - `TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain` — the
   first-passage limit arithmetic and the six-state chain `chainGenerator`,
   its resolvent map, and the symmetric semigroup at `V = 0`.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification` —
+  grid coordinates, the unit-triple and quadrature lemmas, and the
+  one-direction case of the ground-state classification.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface` — thin
   reviewer-facing aggregate of public paper terminals.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit` —

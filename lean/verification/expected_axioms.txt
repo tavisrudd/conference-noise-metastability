@@ -67,3 +67,12 @@ TavisRudd.Papers.ConferenceNoiseMetastability.chainGenerator_stationary: propext
 TavisRudd.Papers.ConferenceNoiseMetastability.chainResolvent_bijective: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_kolmogorov: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.symmetricSemigroup_autocorrelation: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.unitTriple_sum_one: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadrature_normalForm: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.gridCell_cover: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_grid: propext, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.apex_eq_cellSum: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.rowPair_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.columnPair_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.rowGroundState_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.columnGroundState_onCircle: propext, Classical.choice, Quot.sound
