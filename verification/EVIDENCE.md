@@ -1,9 +1,9 @@
 # Evidence and trust map
 
-This supplement contains two deterministic exact evidence bundles and one
-non-load-bearing numerical diagnostic script. Each exact bundle has a SymPy
-generator (`--check` mode), a canonical sorted JSON certificate, and an
-independently written standard-library rational replay.
+This supplement contains three deterministic exact evidence bundles and one
+non-load-bearing numerical diagnostic script. Each exact bundle has a generator
+(`--check` mode), a canonical sorted JSON certificate, and an independently
+written standard-library replay.
 
 ## Ten-mode metastability
 
@@ -41,6 +41,28 @@ The standard-library replay independently checks $C_6^2=5I_6$, $|G|=|H|=60$,
 binary energies, $G(10,2)$ isomorphism, the dodecahedral Laplacian polynomial
 via Faddeev–LeVerrier over $\mathbb Q$, and numeric values of $\Delta, D, \kappa$.
 It does not certify Michel's semiclassical Witten-Laplacian theorem.
+
+## Order 26: Paley(25) binary ground states
+
+Files: `evidence/paley25_binary_states.py`, `evidence/paley25_binary_states.json`,
+and `evidence/paley25_binary_states_replay.py` (standard library only).
+
+Certifies the order-26 remark after the general quartic-junction theorem, for the
+Paley conference matrix of order 26 built over $\mathbb F_5[t]/(t^2-2)$. The
+generator searches all $2^{25}$ sign vectors with apex entry $+1$ by an exact
+meet-in-the-middle join on $(5I-C)s$ and finds exactly $130$ binary $+5$
+eigenvectors, each with ten negative entries and energy $-65$. It also records
+one witness of a higher-dimensional ground stratum: binary states $a,b,c$ with
+$a\circ b\circ c$ again a $+5$ eigenvector and four nonempty sign blocks $B$
+(sizes $8,6,6,6$) such that each $a\circ\mathbf 1_B$ is a $+5$ eigenvector, so
+$z=\sum_B e^{i\theta_B}a\circ\mathbf 1_B$ is a three-parameter flat torus of
+ground states modulo common rotation.
+
+The replay recounts the states by a different method, a backtracking search
+for equitable two-partitions of the Paley graph (every point of $N$ has six
+neighbours in $N$, every other point four), and rechecks every eigenvector,
+energy, and witness identity. It does not certify which states noise selects
+at order 26.
 
 ## Numerical diagnostics (non-load-bearing)
 

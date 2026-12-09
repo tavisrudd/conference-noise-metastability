@@ -82,3 +82,5 @@ TavisRudd.Papers.ConferenceNoiseMetastability.collinear_unit_twoValues: propext,
 TavisRudd.Papers.ConferenceNoiseMetastability.rectangle_centered: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_relation_const: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet: propext, Classical.choice, Quot.sound

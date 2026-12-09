@@ -2,9 +2,9 @@
 """Standard-library verification gate for conference-noise-metastability.
 
 Checks:
-  1. Both exact JSON certificates (`evidence/ten_mode_metastability.json` and
-     `evidence/six_mode_dodecahedron.json`) via their independent stdlib-only
-     replay modules.
+  1. All three exact JSON certificates (`evidence/ten_mode_metastability.json`,
+     `evidence/six_mode_dodecahedron.json`, `evidence/paley25_binary_states.json`)
+     via their independent stdlib-only replay modules.
   2. Byte counts and SHA-256 digests of every load-bearing verification file
      against `verification/evidence_manifest.json`.
   3. Absence of internal workflow identifiers or host-specific paths in all
@@ -35,6 +35,9 @@ PINNED_FILES = [
     "verification/EVIDENCE.md",
     "verification/README.md",
     "verification/evidence/numerical_diagnostics.py",
+    "verification/evidence/paley25_binary_states.json",
+    "verification/evidence/paley25_binary_states.py",
+    "verification/evidence/paley25_binary_states_replay.py",
     "verification/evidence/six_mode_dodecahedron.json",
     "verification/evidence/six_mode_dodecahedron.py",
     "verification/evidence/six_mode_dodecahedron_replay.py",
@@ -47,6 +50,7 @@ PINNED_FILES = [
 REPLAY_SCRIPTS = [
     EVIDENCE_DIR / "ten_mode_metastability_replay.py",
     EVIDENCE_DIR / "six_mode_dodecahedron_replay.py",
+    EVIDENCE_DIR / "paley25_binary_states_replay.py",
 ]
 
 FORBIDDEN_PATTERNS = [

@@ -12,7 +12,8 @@
     "TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy",
     "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain",
     "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
@@ -51,14 +52,16 @@
         "TavisRudd.Papers.ConferenceNoiseMetastability.collinear_unit_twoValues",
         "TavisRudd.Papers.ConferenceNoiseMetastability.rectangle_centered",
         "TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle",
-        "TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle"
+        "TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_relation_const",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet"
       ],
       "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid), its six binary +3 eigenstates binaryEigenstate, the same matrix over a commutative ring (orderTenConferenceMatrix), the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) of z : Fin 10 -> C, the matrix negativeProjection P_- = (I - C/3)/2, and the quadrature-circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau. Grid coordinates: apex 0 and cells gridCell i j = 1 + 3i + j, row labels rowLabel p and column labels columnLabel q.",
       "hypotheses": "Explicit finite definitions on Fin 10 and Fin 6; for the energy statements, every coordinate of z has modulus one (normSq (z k) = 1); a, b range over all of Fin 6 and tau over all reals.",
-      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15. Converse: every unit-modulus z with E(z) = -15 equals c (s_a cos tau + i s_b sin tau) for some a != b in Fin 6, a unit complex c and a real tau (groundState_onCircle), via the one-direction cases and the rectangle case (additive form, mixed differences, at most two values per list, centred inscribed rectangle).",
-      "cautions": "Fragment. Lean proves the energy value -15, the eigenspace description of the ground states, the inclusion of the fifteen quadrature circles in the ground-state locus, and the converse: every ground state is a common phase times a point of one of these circles. It does not formalize the fact that distinct circles meet only at the six binary vertices, the quotient by common phase as a space, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
+      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15. Converse: every unit-modulus z with E(z) = -15 equals c (s_a cos tau + i s_b sin tau) for some a != b in Fin 6, a unit complex c and a real tau (groundState_onCircle), via the one-direction cases and the rectangle case (additive form, mixed differences, at most two values per list, centred inscribed rectangle). Intersections: the only linear relations among s_0, ..., s_5 have equal coefficients; if c (s_a cos tau + i s_b sin tau) = c' (s_a' cos tau' + i s_b' sin tau') with |c| = 1, a != b, a' != b' and {a, b} != {a', b'}, then the pairs share a label x and the point is a unit complex multiple of s_x (quadratureCircles_meet).",
+      "cautions": "Fragment. Lean proves the energy value -15, the eigenspace description of the ground states, the inclusion of the fifteen quadrature circles in the ground-state locus, the converse (every ground state is a common phase times a point of one of these circles), and that circles for different pairs meet only at a shared binary state. It does not formalize the quotient by common phase as a topological space, the decomposition of each circle into two arcs between its binary endpoints, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
       "statement_digest": "bd77c8e3f998ee40997390c60e788e9b37204f3f642b5a78249b84c75349cead",
-      "terminal_digest": "7ff37830cecd9a9057287cee830aa8326999294f8e794fec2b074edcd0e45653"
+      "terminal_digest": "09643df3129f37d2b5d881e8b27b1063866a1e6dbbc1474bfc937955c0f124f7"
     },
     {
       "manuscript_label": "thm:bridge",

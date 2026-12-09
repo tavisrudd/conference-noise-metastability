@@ -23,6 +23,8 @@ verify-sources:
 	python3 verification/evidence/ten_mode_metastability_replay.py
 	$(UV) run --frozen python verification/evidence/six_mode_dodecahedron.py --check
 	python3 verification/evidence/six_mode_dodecahedron_replay.py
+	python3 verification/evidence/paley25_binary_states.py --check
+	python3 verification/evidence/paley25_binary_states_replay.py
 
 verify-diagnostics:
 	$(UV) run --frozen python verification/evidence/numerical_diagnostics.py

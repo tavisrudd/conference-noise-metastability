@@ -9,6 +9,7 @@ import TavisRudd.Papers.ConferenceNoiseMetastability.OrderSixEnergy
 import TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain
 import TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification
 import TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle
+import TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles
 
 /-!
 # Reviewer-facing paper interface
@@ -33,6 +34,8 @@ array depends on one direction only: a ground state constant along every row
 through two row (or two column) eigenvectors. `GroundStateRectangle` treats
 the remaining case and proves the full converse: every ground state is a
 common phase times a point of one of the fifteen quadrature circles.
+`GroundStateCircles` shows that circles for different pairs meet only at a
+shared binary state.
 
 `PairCuts` treats, for each of the thirty ordered pairs `a ≠ b`, the matrix
 switched by `s_a` and its cut into the agreement set `S` (four elements) and
@@ -67,8 +70,8 @@ autocorrelation `1/6 + (5/6) e^{-12 g t / K}`.
 Scope and trust boundary: the energy statements are the energy bound, the
 eigenspace description of the ground states, and the inclusion of the fifteen
 circles in the ground-state locus, which are parts of the manuscript's
-ground-state graph theorem, together with its converse classification. The intersection
-pattern of the circles and the graph topology are not formalized. The pair-cut statements are the order-ten instance of the
+ground-state graph theorem, together with its converse classification and the intersection
+pattern of the circles. The graph topology is not formalized. The pair-cut statements are the order-ten instance of the
 algebraic core of the manuscript's optical-dynamical identity; the Hessian of
 the energy, the deduction of the optical eigenvalues `h_j = 8/9`, the
 eigenvalue formula, the general order-`n` statement, and the manuscript's

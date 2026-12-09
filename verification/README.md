@@ -15,8 +15,8 @@ Run the compact standard-library gate from the paper directory:
 python3 verification/verify.py --check
 ```
 
-Run both symbolic generators in `--check` mode and both independent stdlib
-replays with:
+Run all three generators in `--check` mode (two SymPy, one standard-library
+order-26 count) and all three independent stdlib replays with:
 
 ```text
 make verify-sources
@@ -31,7 +31,7 @@ make verify-diagnostics
 
 ## Formal-annotation and Lean claim-map audit
 
-Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 83 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 85 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 Dependency-graph coverage: `\uses`, `\imports`, and `\evidence` annotations have been authored for all 10 theorem-like environments and their proofs in `body.tex` (`thm:graph`, `thm:bridge`, `lem:comparison`, `thm:mass`, `thm:cap`, `thm:time`, `thm:general`, `thm:poincare`, `thm:markov`, `thm:six-census`). The Section 9 prose application of `Michel:witten-laplacian` (equation `eq:sixgap`) sits outside a theorem environment and is recorded in `verification/imported-sources.json`.
 
