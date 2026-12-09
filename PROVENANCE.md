@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/conference-noise-metastability`
-- Exported-content SHA-256: `ff4c46956330f832ef56a0cc8d3ac16e13df80c39aa0deb226836ae9df8ef5cb`
+- Exported-content SHA-256: `57ca0844c10da08357f8f9d7722878c69ffa2d2f4ddd80baac34db582eec0472`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
 - Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.
