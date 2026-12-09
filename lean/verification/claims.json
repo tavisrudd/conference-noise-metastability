@@ -190,7 +190,7 @@
       "hypotheses": "m_i nonzero (positive for invertibility), c symmetric (nonnegative for invertibility), lambda > 0.",
       "conclusion": "sum_i m_i b_i (Q a)_i = -(1/2) sum_ij c_ij (a_j - a_i)(b_j - b_i); Q self-adjoint in L^2(m); sum_i m_i (Q a)_i = 0 (pi proportional to m is invariant); lambda - Q is bijective on R^6; at V = 0, P_0 = I and d/dt P_t = Q P_t, and sum_i (1/6)(P_t e_i)_i = 1/6 + (5/6) e^{-12 g t/K}.",
       "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
-      "statement_digest": "5832896369b5be7961c9c3b4307fe7d2e6787d5518ae7a42662af16725f27e3c",
+      "statement_digest": "772d1b2dcb459cbbe7e9d9c55b5a632bb4487f545eba3691608cfee97fc1150d",
       "terminal_digest": "ab84f4520514a301588c635a3986432fa817c081024c88078b028de08c2d6078"
     },
     {
@@ -223,6 +223,116 @@
       "cautions": "Fragment. Not formalized: the projective scheme, its zero-dimensionality and Bezout degree 252, the boundary scheme lengths, the 40 three-phase and 120 quartic points, reducedness, the deduction from the finite block facts to the boundary classification, criticality and Morse indices, global minimality of -6, the saddle energies -sqrt(13 + 16 sqrt 2), the invariance of the two-torus and the trapping argument, and the identification of the Lean adjacency with the descending saddle connections (the minima list is generated as the orbit of the representative minimum under the signed automorphisms of C_6; the group action is not formalized). The 20 phase vectors and the isomorphism are witness data from lean/verification/generate_dodecahedron_data.py; every property stated is kernel-checked.",
       "statement_digest": "8de3a0b9749e66d8437afa6c1ce9f643cce1138c075fa4d42aa39e8d3d5e86ff",
       "terminal_digest": "6e677117d955ef535522931485bb742008837186759c0b514c7b7a713c695796"
+    },
+    {
+      "manuscript_label": "lem:neumann",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Riemannian manifold N, relatively compact smooth domain Omega with nonnegative second fundamental form, weight e^{-W}.",
+      "hypotheses": "Ric + Hess W >= rho g on Omega with rho > 0; Neumann boundary.",
+      "conclusion": "Var_mu(phi) <= (1/rho) int |grad phi|^2 dmu for the normalized weighted measure on Omega.",
+      "cautions": "Classical (Bakry-Emery curvature criterion with convex boundary); proof recalled in the appendix via the weighted Bochner/Reilly identity. Absent from Lean.",
+      "statement_digest": "488bd0f018376332f39e9d050c1395b9d5c02b608769d93e2b2b0c817f8cb71c"
+    },
+    {
+      "manuscript_label": "lem:cap-geometry",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Null directions omega_k of the junction quartic q on S^{d-1}, geodesic caps C_k of radius alpha, effective potential U_eff.",
+      "hypotheses": "Hypotheses of thm:general at one vertex (junction data fixed).",
+      "conclusion": "Disjoint caps with Hess_{S^{d-1}} U_eff(r.) >= c_2 r^4 on each cap including the O(|x|^5) remainder, and radial-derivative bounds outside the caps, for 0 < r <= delta_0.",
+      "cautions": "Constants depend only on the junction data. Absent from Lean.",
+      "statement_digest": "6c929f2d9242684b8a77d99f081155131d71ca113dd82e8ee2beea607703cf30"
+    },
+    {
+      "manuscript_label": "lem:cap-measure",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Cap probability measures mu_{r,k} proportional to exp(-U_eff(r omega)/eps) on C_k; beta = r^4/eps.",
+      "hypotheses": "beta >= 1, 0 < r <= delta_0.",
+      "conclusion": "Cap Poincare inequality with constant eps/(c_2 r^4), cap mass of order beta^{-(d-1)/2}, and Var(d_r log mu_{r,k}) <= kappa/r^2 via a fourth-moment bound.",
+      "cautions": "Absent from Lean.",
+      "statement_digest": "5d2b2d26f2b3dc2b49c9a7ce3cac8cbad971b792da93d9e81515ad9281326591"
+    },
+    {
+      "manuscript_label": "lem:fibre",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Fibre measures mu_x on the fast ball |Y| <= delta_f and fibre partition function zeta_eps(x).",
+      "hypotheses": "0 < eps <= eps_1, |x| <= delta_0.",
+      "conclusion": "Fibre Poincare inequality with constant 2 eps/c_1, gradient bound for fibre averages, two-sided bounds on zeta_eps, and the reduction eq:s8-reduction of the cylinder variance to the effective marginal plus a fibre term of size eps.",
+      "cautions": "The reduction needs eps <= C delta^2 to absorb the fibre term. Absent from Lean.",
+      "statement_digest": "95ff7cce56178132f88e58c13111a94b8d02e1d68666492aaeb56dbc70212c1f"
+    },
+    {
+      "manuscript_label": "lem:core",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Core Omega_0 = {|x| <= 2 r_0}, r_0 = R_0 eps^{1/4}, unnormalized effective measure nu_eps.",
+      "hypotheses": "R_0 >= 1, 2 r_0 <= delta <= delta_0.",
+      "conclusion": "Poincare inequality on the core with constant kappa eps^{1/2}, and nu_eps(Omega_0) of order eps^{d/4}.",
+      "cautions": "Absent from Lean.",
+      "statement_digest": "88f7c0322f382d9024bf99211c7a2fc12f45d59a3f5384a4f3a8a42e99aa66c3"
+    },
+    {
+      "manuscript_label": "lem:horn",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Polar horn Omega_k over cap C_k on [r_0, delta], radial marginal rho_k.",
+      "hypotheses": "R_0 >= 1, r_0 < delta <= delta_0, d > 2.",
+      "conclusion": "rho_k comparable to eps^{(d-1)/2} r^{-(d-1)}, radial-derivative bound for cap averages, and horn Poincare inequality with constant kappa delta^2 via Muckenhoupt's weighted Hardy inequality.",
+      "cautions": "d > 2 enters through the Hardy constant. Absent from Lean.",
+      "statement_digest": "9abec150343c5cb152c5285f1cd02a338ddf68885c362bdfbc41166daba053cb"
+    },
+    {
+      "manuscript_label": "lem:exterior",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Off-horn exterior Omega_ext (rays outside the caps) and its part beyond 2 r_0.",
+      "hypotheses": "R_0^4 >= 2(d+2)/c_3, 2 r_0 <= delta <= delta_0.",
+      "conclusion": "Variance on the outer exterior about any constant controlled by kappa eps^{1/2} times the radial energy plus the collar term (ray anchoring), eq:s8-ext.",
+      "cautions": "Absent from Lean.",
+      "statement_digest": "d25cfe07209748f06f20c411c9a8ac4fc0ac1a634a7f9e1d675bd67d6885d0a6"
+    },
+    {
+      "manuscript_label": "lem:slice",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Slice averages bar psi_e on horn slices Sigma_{r,e} (fibre average then cap average) with radial weight rho_e, order-ten model.",
+      "hypotheses": "0 < eps <= c_0 delta^4, psi in H^1 of the sheared cylinder.",
+      "conclusion": "rho_e comparable to eps^4 r^{-3}; bar psi_e absolutely continuous with |bar psi_e'|^2 controlled by the slice energy, hence int |bar psi_e'|^2 rho_e <= kappa eps^{-1} D(psi); Holder-type and collar-mean comparisons.",
+      "cautions": "Order-ten (d = 4, f = 5, N = 9). Absent from Lean.",
+      "statement_digest": "92d639ece455a3cb6a8f1939b627fde92fe562c0cb3c27c4adc2df689a51d378"
+    },
+    {
+      "manuscript_label": "lem:tube-limit",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Rescaled tube functions F_n(s, Yhat) = psi_n(s, sqrt(eps_n) Yhat) on each of the thirty arcs.",
+      "hypotheses": "eps_n -> 0, uniform L^infty bound Lambda_infty and energy bound eps_n^{-5} D(psi_n) <= Lambda_D.",
+      "conclusion": "Along a subsequence, F_n converges weakly in H^1 on every bounded transverse cylinder to a function F_e(s) of arc length alone.",
+      "cautions": "Order-ten. Absent from Lean.",
+      "statement_digest": "9d1e7f4dd7c3af7ed4e90ff231689c95357ba313d947960c33e53873bf39e551"
+    },
+    {
+      "manuscript_label": "lem:trace",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Slice averages at radius delta and tube limits F_e.",
+      "hypotheses": "Setting and subsequence of lem:tube-limit.",
+      "conclusion": "lim_n bar psi_{n,e}(delta) = F_e(delta) for every arc e (horn-to-tube trace matching), handling the curved slice and the chart change by volume averages.",
+      "cautions": "Order-ten. Absent from Lean.",
+      "statement_digest": "4116f0b0573ae4a76b7c3c077a4ee8d6e2bc9bd71bcaa7f2f727779482e2acf2"
+    },
+    {
+      "manuscript_label": "lem:profile",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "One-dimensional capacity-minimizing profile phi_{e,eta} on each arc, extended to the torus; minimizer phi_eps with boundary values b on the valleys.",
+      "hypotheses": "b in R^6, 0 < eta < delta/4.",
+      "conclusion": "Constant-flux profile realizing the conductance; Dirichlet-principle identity D(phi_eps - tilde phi_eta) = D(tilde phi_eta) - D(phi_eps) with vanishing scaled limit as eta -> 0, and the limit of the scaled Dirichlet pairing with f in terms of g_{e,delta,V} and tube limits.",
+      "cautions": "Order-ten; uses thm:cap on the sheared cylinders. Absent from Lean.",
+      "statement_digest": "0a6a10f30ed437580dc8a34d1f6599b2b0294733bc4efa868129f932f5213de6"
     }
   ],
   "machinery": [

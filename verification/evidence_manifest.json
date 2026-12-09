@@ -5,8 +5,8 @@
       "sha256": "b1cecb1cc24902c6f3e6e75444129b8d6042d9ef3de876a8217c006c8496a7d7"
     },
     "verification/README.md": {
-      "bytes": 1925,
-      "sha256": "76bd08d0e3609d460893597004cee339fb9bf6d29e67e535aa56aebdc81a5568"
+      "bytes": 1926,
+      "sha256": "9389ce49d7c05ad2d1ce35e105ee13dec3ec3590275944d743494d39844fc44a"
     },
     "verification/evidence/numerical_diagnostics.py": {
       "bytes": 4432,
