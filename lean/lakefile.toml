@@ -22,6 +22,7 @@ roots = [
   "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification",
   "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle",
   "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles",
+  "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateGraph",
   "TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface",
 ]
 

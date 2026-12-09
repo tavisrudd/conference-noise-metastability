@@ -6,7 +6,7 @@ digraph manuscript {
   "thm:bridge" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:cap" [fillcolor="#ffffff", tooltip="absent"];
   "thm:general" [fillcolor="#ffffff", tooltip="absent"];
-  "thm:graph" [fillcolor="#fde8c8", tooltip="fragment"];
+  "thm:graph" [fillcolor="#cdeccd", tooltip="complete"];
   "thm:markov" [fillcolor="#fde8c8", tooltip="fragment"];
   "thm:mass" [fillcolor="#ffffff", tooltip="absent"];
   "thm:poincare" [fillcolor="#ffffff", tooltip="absent"];

@@ -92,3 +92,16 @@ Prints the Lean axiom dependencies of every public terminal exported by
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_relation_const
 #print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_swap
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_add_int_mul_pi
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_eq_exp
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_binary_sin_two_mul
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_modPhase
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_modPhase_injective
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_smul
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_continuous
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_endpoints
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_ne_binary
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_unique
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.arcIndex_card
+#print axioms TavisRudd.Papers.ConferenceNoiseMetastability.groundStateLocus_decomposition

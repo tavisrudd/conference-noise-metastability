@@ -13,14 +13,15 @@
     "TavisRudd.Papers.ConferenceNoiseMetastability.FiniteChain",
     "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateClassification",
     "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateRectangle",
-    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles"
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles",
+    "TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateGraph"
   ],
   "axiom_audit_module": "TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit",
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
   "claims": [
     {
       "manuscript_label": "thm:graph",
-      "coverage": "fragment",
+      "coverage": "complete",
       "declarations": [
         "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_diag",
         "TavisRudd.Papers.ConferenceNoiseMetastability.orderTenConference_symm",
@@ -54,14 +55,27 @@
         "TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle",
         "TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle",
         "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_relation_const",
-        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet"
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_swap",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_add_int_mul_pi",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_eq_exp",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_binary_sin_two_mul",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_modPhase",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_modPhase_injective",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_smul",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_continuous",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_endpoints",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_ne_binary",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_unique",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.arcIndex_card",
+        "TavisRudd.Papers.ConferenceNoiseMetastability.groundStateLocus_decomposition"
       ],
-      "objects": "The 10x10 integer conference matrix orderTenConference (apex plus 3x3 rook-signed grid), its six binary +3 eigenstates binaryEigenstate, the same matrix over a commutative ring (orderTenConferenceMatrix), the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) of z : Fin 10 -> C, the matrix negativeProjection P_- = (I - C/3)/2, and the quadrature-circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau. Grid coordinates: apex 0 and cells gridCell i j = 1 + 3i + j, row labels rowLabel p and column labels columnLabel q.",
-      "hypotheses": "Explicit finite definitions on Fin 10 and Fin 6; for the energy statements, every coordinate of z has modulus one (normSq (z k) = 1); a, b range over all of Fin 6 and tau over all reals.",
-      "conclusion": "C has zero diagonal, is symmetric, satisfies C^2 = 9 I_10 (also as a Mathlib matrix over every commutative ring), each s_a satisfies C s_a = 3 s_a, V^T V = 12 I_6 - 2 J_6 and V V^T = 6 I_10 + 2 C; for unit-modulus z, E(z) + 15 = 3 sum_k |(P_- z)_k|^2, hence E(z) >= -15, with E(z) = -15 iff C z = 3 z; every quadrature-circle point has unit-modulus coordinates, is a +3 eigenvector, and has energy -15. Converse: every unit-modulus z with E(z) = -15 equals c (s_a cos tau + i s_b sin tau) for some a != b in Fin 6, a unit complex c and a real tau (groundState_onCircle), via the one-direction cases and the rectangle case (additive form, mixed differences, at most two values per list, centred inscribed rectangle). Intersections: the only linear relations among s_0, ..., s_5 have equal coefficients; if c (s_a cos tau + i s_b sin tau) = c' (s_a' cos tau' + i s_b' sin tau') with |c| = 1, a != b, a' != b' and {a, b} != {a', b'}, then the pairs share a label x and the point is a unit complex multiple of s_x (quadratureCircles_meet).",
-      "cautions": "Fragment. Lean proves the energy value -15, the eigenspace description of the ground states, the inclusion of the fifteen quadrature circles in the ground-state locus, the converse (every ground state is a common phase times a point of one of these circles), and that circles for different pairs meet only at a shared binary state. It does not formalize the quotient by common phase as a topological space, the decomposition of each circle into two arcs between its binary endpoints, or the identification of the locus with the doubled complete graph K_6 of first Betti number 25; those remain proved in the manuscript.",
-      "statement_digest": "bd77c8e3f998ee40997390c60e788e9b37204f3f642b5a78249b84c75349cead",
-      "terminal_digest": "09643df3129f37d2b5d881e8b27b1063866a1e6dbbc1474bfc937955c0f124f7"
+      "objects": "The order-ten conference matrix C (orderTenConference, orderTenConferenceMatrix) and its six binary +3 eigenvectors s_a (binaryEigenstate); the Kuramoto energy phaseEnergy z = -(1/2) Re(z^* C z) on z : Fin 10 -> C; the circle points quadratureCircle a b tau = s_a cos tau + i s_b sin tau; the open arcs arcPoint a b eps t (a < b, eps in Fin 2, t in (0, pi/2)); grid coordinates gridCell, rowLabel, columnLabel; identification modulo common phase expressed by unit complex multiples.",
+      "hypotheses": "z : Fin 10 -> C with |z_k| = 1 for every k (the phase torus); a, b, a', b' in Fin 6; tau, t real; phase factors c with |c| = 1.",
+      "conclusion": "E(z) >= -15 on the torus with equality exactly for C z = 3 z; every point c gamma_ab(tau) has unit-modulus coordinates and energy -15; conversely every z with E(z) = -15 is c gamma_ab(tau) for some a != b, |c| = 1, tau (groundState_onCircle), and modulo phase gamma_ab is traced once by tau in R/piZ; circles for different pairs meet only at a shared binary state; gamma_ab(tau) is a binary state modulo phase only at sin 2 tau = 0 (s_a and s_b), so each circle minus its two binary vertices is two open arcs; every coordinate of gamma_ab(tau) is s_a(k) exp(i s_a(k) s_b(k) tau), so the arcs are straight lines in the phase torus; modulo phase the locus {E = -15} is the disjoint union of the six binary states and the thirty open arcs (a, b, eps), each arc continuous, injectively parametrized and joining s_a and s_b, two arcs for every pair (groundStateLocus_decomposition, arcPoint_unique, arcPoint_ne_binary, arcPoint_endpoints, arcIndex_card).",
+      "cautions": "Complete for the statement as worded: ground-state locus modulo common phase as the union of the fifteen circles, intersections only at the six binary vertices, each circle minus its binary vertices two open geodesic arcs, the disjoint union of six points and thirty open arcs with the incidence of the doubled K_6, and energy -15. Modulo common phase is expressed through unit complex multiples; the quotient is not built as a topological space. 'Geodesic' is formalized as every coordinate phase being affine in tau (a straight line in the flat phase torus); the identification of straight lines with geodesics of the flat quotient metric is standard and not formalized. The sentence after the proof (the homeomorphism of M with the geometric realization of the doubled K_6 and its first Betti number 25) is proved in the manuscript only.",
+      "statement_digest": "df00d580061b029c8a2d205664fec12eae9dd5c67f3443ef153e65f69721404d",
+      "terminal_digest": "7cea7414c2e5ad3eb7decea071af593a9299ed120bf23a3c3fde6a2f4180e26b"
     },
     {
       "manuscript_label": "thm:bridge",

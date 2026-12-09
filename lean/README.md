@@ -21,26 +21,28 @@ lists all ten labelled theorem-like environments in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 10 claims; 4 absent; 6 fragmentary; 0 conditional; 0 complete; 85 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 10 claims; 4 absent; 5 fragmentary; 0 conditional; 1 complete; 98 reviewer terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
-- **`thm:graph` (`fragment`):** for the order-ten signed symmetric conference
-  matrix `C` (`orderTenConference`) and its six binary `+3` eigenvectors `s_a`
-  (`binaryEigenstate`): the integer identities `C_{ii} = 0`, `C = C^T`,
+- **`thm:graph` (`complete`):** for the order-ten conference matrix `C`
+  (`orderTenConference`) and its six binary `+3` eigenvectors `s_a`
+  (`binaryEigenstate`), with the Kuramoto energy `E(z) = -(1/2) Re (z^* C z)` on
+  vectors `z : Fin 10 → ℂ` with unit-modulus coordinates: `E(z) ≥ -15`, with
+  equality exactly when `C z = 3 z`; every point of every circle
+  `γ_ab(τ) = s_a cos τ + i s_b sin τ` is a ground state, and conversely every
+  ground state is a common phase times such a point (`groundState_onCircle`);
+  modulo phase each circle is traced once by `τ ∈ ℝ/πℤ`; circles for different
+  pairs meet only at a shared binary state (`quadratureCircles_meet`); each
+  circle minus its two binary points is two open arcs whose coordinate phases
+  are affine in `τ`; and modulo phase the ground-state locus is the disjoint
+  union of the six binary states and thirty open arcs, two joining each pair
+  (`groundStateLocus_decomposition`). Modulo common phase is expressed through
+  unit complex multiples, and "geodesic" through the affine phases; the
+  homeomorphism of the locus with the geometric realization of the doubled
+  `K_6` and its first Betti number `25`, stated after the theorem, are proved
+  in the manuscript only. Setup identities: `C_{ii} = 0`, `C = C^T`,
   `C^2 = 9 I_10`, `C s_a = 3 s_a`, `V^T V = 12 I_6 - 2 J_6`,
-  `V V^T = 6 I_10 + 2 C`; and, for the Kuramoto energy
-  `E(z) = -(1/2) Re (z^* C z)` on vectors `z : Fin 10 → ℂ` with unit-modulus
-  coordinates, the spectral-defect identity `E(z) + 15 = 3 ‖P_- z‖^2` with
-  `P_- = (I - C/3)/2`, the bound `E(z) ≥ -15`, the equivalence
-  `E(z) = -15 ⇔ C z = 3 z`, and the fact that every point
-  `s_a cos τ + i s_b sin τ` of a quadrature circle has unit-modulus
-  coordinates and energy `-15`. This is the energy value, the eigenspace
-  description of the ground states, and the inclusion of the fifteen circles in
-  the ground-state locus, and the converse classification: every ground state
-  is a common phase times a point of one of the fifteen circles
-  (`groundState_onCircle`); and circles for different pairs meet only at a
-  shared binary state (`quadratureCircles_meet`). The doubled-`K_6` topology
-  with first Betti number `25` is proved in the manuscript only.
+  `V V^T = 6 I_10 + 2 C`.
 - **`thm:bridge` (`fragment`):** the order-ten instance of the algebraic core.
   For each of the thirty ordered pairs `a ≠ b`, switch `C` by `s_a`, cut
   `Fin 10` into the agreement set `S = {k : s_a(k) = s_b(k)}` and its
@@ -167,6 +169,9 @@ What Lean does **not** certify (`absent`, 4 of 10 claims):
 - `TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateCircles` — linear
   relations among the binary eigenvectors and the intersections of the
   circles.
+- `TavisRudd.Papers.ConferenceNoiseMetastability.GroundStateGraph` — circle
+  parametrization modulo phase, straight arcs, the thirty arcs `arcPoint`, and
+  the decomposition of the ground-state locus.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.PaperInterface` — thin
   reviewer-facing aggregate of public paper terminals.
 - `TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit` —

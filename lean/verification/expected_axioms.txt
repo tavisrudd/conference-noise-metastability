@@ -84,3 +84,16 @@ TavisRudd.Papers.ConferenceNoiseMetastability.rectangleGroundState_onCircle: pro
 TavisRudd.Papers.ConferenceNoiseMetastability.groundState_onCircle: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_relation_const: propext, Classical.choice, Quot.sound
 TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircles_meet: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_swap: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_add_int_mul_pi: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_eq_exp: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_binary_sin_two_mul: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.quadratureCircle_modPhase: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.binaryEigenstate_modPhase_injective: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.phaseEnergy_smul: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_continuous: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_endpoints: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_ne_binary: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.arcPoint_unique: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.arcIndex_card: propext, Classical.choice, Quot.sound
+TavisRudd.Papers.ConferenceNoiseMetastability.groundStateLocus_decomposition: propext, Classical.choice, Quot.sound
