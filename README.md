@@ -36,7 +36,7 @@ For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the fr
 
 ## Acknowledgments
 
-This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). Rather than treating a paper as a fixed, timestamped artifact, we treat it as an open-ended exploration: looking back at our earlier work on [balanced cuts of conference matrices](https://doi.org/10.5281/zenodo.21766747), we asked how that structure might evolve into a dynamical result Steven would appreciate. The mathematical question answered here was not among the questions posed at the outset.
+This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). Rather than treating a paper as a fixed, timestamped artifact, we treat it as an open-ended exploration: looking back at our earlier work on [balanced cuts of conference matrices](https://doi.org/10.5281/zenodo.21766747), we asked how that structure might evolve into a dynamical result Steven would appreciate.
 
 ## AI assistance
 
