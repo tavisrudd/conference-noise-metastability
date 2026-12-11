@@ -104,6 +104,14 @@ def main() -> None:
     draw_volume(fig.add_subplot(gs[0, 3]))
     fig.savefig(out / "model.pdf")
     plt.close(fig)
+    # the three phasor panels alone, for the visual companion
+    fig = plt.figure(figsize=(5.6, 2.55), constrained_layout=True)
+    fig.get_layout_engine().set(h_pad=0.01, w_pad=0.01)
+    gs = fig.add_gridspec(1, 3)
+    for k, (tau, title) in enumerate(zip([0.0, np.pi / 4, np.pi / 2], titles)):
+        draw_state(fig.add_subplot(gs[0, k]), arc_point(sa, sb, tau), title)
+    fig.savefig(out / "model-hop.pdf")
+    plt.close(fig)
 
 
 if __name__ == "__main__":

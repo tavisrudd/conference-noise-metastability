@@ -12,15 +12,17 @@ No energy barrier separates these states. We prove that weak noise of diffusivit
 
 ## Visual companion
 
-Four pages that carry the main idea: the ground-state graph, the quartic junction, the comparison of volumes that selects six states, and the arcs as resistors. The same pages as a [PDF](visual_proof/noise_visual_proof.pdf).
+Five pages that carry the main idea: the ground-state graph, the quartic junction, the comparison of volumes that selects six states, the arcs as resistors, and the switching as a random walk. The same pages as a [PDF](visual_proof/noise_visual_proof.pdf).
 
-![Page 1: the ten oscillators on a 3×3 grid with an apex, the rectangle lemma, the six binary states as a doubled K6, and one hop along an arc as phasors](visual_proof/pages/page-1.png)
+![Page 1: the ten oscillators on a 3×3 grid with an apex, the rectangle lemma, and the six binary states joined by fifteen circles as a doubled K6](visual_proof/pages/page-1.png)
 
 ![Page 2: at a junction the quadratic valley becomes quartic where five ground-state lines meet](visual_proof/pages/page-2.png)
 
 ![Page 3: the Gibbs mass of a junction against that of a regular tube, and the finite volume of the horns](visual_proof/pages/page-3.png)
 
-![Page 4: the tube along an arc as an electrical resistor, and the waiting time as stored mass divided by escape conductance](visual_proof/pages/page-4.png)
+![Page 4: the tube along an arc as an electrical resistor, and why resistances add](visual_proof/pages/page-4.png)
+
+![Page 5: one hop along an arc as phasors, the waiting time as stored mass divided by escape conductance, and the six-state random walk](visual_proof/pages/page-5.png)
 
 ## Method
 

@@ -9,8 +9,8 @@
 \definecolor{ink}{HTML}{172D38}\definecolor{teal}{HTML}{176C70}\definecolor{gold}{HTML}{B77831}\definecolor{pale}{HTML}{E5F2EF}\definecolor{warm}{HTML}{FAECD9}\definecolor{gray}{HTML}{62737B}
 \color{ink}
 \newcommand{\heading}[3]{\noindent{\small\color{teal}\bfseries VISUAL PROOF \enspace / \enspace #1}\par\vspace{3pt}{\LARGE\bfseries #2}\par\vspace{3pt}{\large #3}\par\vspace{7pt}{\color{teal}\hrule height .65pt}\vspace{12pt}}
-\newcommand{\footer}[1]{\vfill{\color{gray}\small Noise chooses six states \hfill #1 / 4}}
-\newcommand{\kicker}[1]{\par{\color{teal}\bfseries #1}\par}
+\newcommand{\footer}[1]{\vfill{\color{gray}\small Noise chooses six states \hfill #1 / 5}}
+\newcommand{\kicker}[1]{\par\vspace{5pt}{\color{teal}\bfseries #1}\par}
 \newcommand{\result}[1]{\par\vspace{4pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\vspace{5pt}#1\vspace{5pt}}}\par}
 \newcommand{\s}{\mathsf s}
 \begin{document}
@@ -47,9 +47,9 @@ Since $|a_i+b_j|^2=1$, when both lists vary mixed differences make the row and c
 \end{minipage}\hfill
 \begin{minipage}[t]{.50\linewidth}
 \kicker{Six sign states, every pair joined}
-Turning one row half a turn against the rest gives a binary state $r_i$, one column gives $c_j$: with $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, six states with every oscillator in phase or antiphase.
+Turning one row of the grid half a turn against the rest gives a binary state $r_i$; turning one column gives $c_j$. Oriented as $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, these are six phase-locked states in which every oscillator is in phase or in antiphase with the others.
 \begin{center}
-\begin{tikzpicture}[scale=.92,>=Latex]
+\begin{tikzpicture}[scale=1.18,>=Latex]
 \foreach \i in {1,...,6} {\coordinate (v\i) at ({90-60*(\i-1)}:1.57);}
 \foreach \i in {1,...,5} {\pgfmathtruncatemacro{\jstart}{\i+1}\foreach \j in {\jstart,...,6} {\ifnum\i=1\ifnum\j=2\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi}}
 \draw[gold,line width=1.8pt] (v1) to[bend left=14] (v2);\draw[gold,line width=1.8pt] (v1) to[bend right=14] (v2);
@@ -60,13 +60,12 @@ Turning one row half a turn against the rest gives a binary state $r_i$, one col
  z(\tau)=\s_i\cos\tau+\mathrm i\s_j\sin\tau,
  \qquad |z_k(\tau)|=1.
 \]
-By the rectangle lemma every ground state is, up to phase, such a combination of two of them. Their Gram matrix $12I-2J$ makes any five independent, so circles meet only at shared states; each circle is cut into two arcs.
+By the rectangle lemma every ground state is, up to a common phase, such a combination of two of them. The six states have Gram matrix $12I-2J$, so any five are independent and two such circles meet only at a shared binary state. Each pair of states spans one circle of ground states, cut by its endpoints into two arcs.
 \result{\large\bfseries 6 junctions \quad 15 circles \quad 30 arcs}
-Along an arc the oscillators move together: rows 1 and 2 turn through half a turn against the apex and row 3, at constant energy.
+Along an arc the oscillators move together at constant energy; page~5 shows one hop.
 
-{\centering\includegraphics[width=.62\linewidth,trim={0 0 272 0},clip]{../figures/model.pdf}\par}
 \end{minipage}
-\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, v0.16.0, doi:10.5281/zenodo.24986561.\hfill 1 / 4}\newpage
+\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, v0.16.1, doi:10.5281/zenodo.24986561.\hfill 1 / 5}\newpage
 \heading{02 / LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
 \begin{minipage}[t]{.49\linewidth}
 \kicker{On a regular arc: a thin tube}
@@ -186,7 +185,7 @@ So the tube around the arc carries Gaussian weight, per unit length,
 \node[font=\small,gold,anchor=west] at (.08,2.14){Resistance $\propto\sin^3(2\tau)$};
 \end{tikzpicture}
 \end{center}
-Widest near the junctions, narrowest mid-arc; resistance per unit length is the reciprocal (exact regular-arc limits, not junction widths; teal on a log scale). In total,
+The tube is widest near the junctions and narrowest mid-arc, and its resistance per unit length is the reciprocal (exact regular-arc limits, not widths at the junctions; teal on a log scale). The total resistance is
 \[
  R=\int_{0}^{L}\frac{ds}{w(s)},\qquad
  g=R^{-1}=\frac{\sqrt{30}\pi^4}{96},\quad ds=\sqrt{48/5}\,d\tau.
@@ -207,21 +206,31 @@ Hold the ends of an arc at voltages $a_i$ and $a_j$. For any profile $f$ between
 \[
  (a_i-a_j)^2\le\left(\int w|f'|^2 ds\right)\left(\int\frac{ds}{w}\right).
 \]
-with equality when $f'\propto1/w$: the voltage drops fastest where the tube is narrowest. Varying across the tube would cost an extra factor $\varepsilon^{-1}$, so at low noise the best profile is one-dimensional, and at fixed junction radius $\delta$ each arc conducts like a resistor of conductance $\varepsilon^5g_\delta$, with $g_\delta\to g$ as $\delta\to0$.
+with equality when $f'\propto1/w$: the voltage drops fastest where the tube is narrowest. In the nine-dimensional landscape a voltage that varied across the tube would cost an extra factor $\varepsilon^{-1}$, so at low noise the best profile is one-dimensional, and at fixed junction radius $\delta$ each arc conducts like a resistor of conductance $\varepsilon^5g_\delta$, with $g_\delta\to g$ as $\delta\to0$.
+\end{minipage}
+\footer{4}\newpage
+\heading{05 / SWITCHING}{Hops become a random walk}{The waiting time is the stored mass divided by the escape conductance.}
+\begin{minipage}[t]{.49\linewidth}
+\kicker{One hop along an arc}
+A hop from one binary state to another follows an arc. Rows 1 and 2 turn together through half a turn against the apex and row 3; every frame has the same energy.
+\begin{center}\includegraphics[width=.95\linewidth]{../figures/model-hop.pdf}\end{center}
+\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}
 \kicker{Divide stored mass by escape conductance}
 \begin{center}
 \begin{tikzpicture}[>=Latex]
 \fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$K$};
-\foreach \a in {-24,-12,0,12,24} {\draw[->,gold,thick] (\a:.46)--(\a:1.45);}
-\foreach \a in {156,168,180,192,204} {\draw[->,gold,thick] (\a:.46)--(\a:1.45);}
-\node[font=\small,below] at (0,-.62){10 escape arcs from each vertex};
+\foreach \a in {-30,-15,0,15,30} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
+\foreach \a in {150,165,180,195,210} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
+\node[font=\small,below] at (0,-.86){10 escape arcs from each vertex};
 \end{tikzpicture}
 \end{center}
 \[
  \frac{K\varepsilon^{7/2}}{10g\varepsilon^5}
  =\boxed{\frac{K}{10g}\,\varepsilon^{-3/2}}.
 \]
-With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is the mean first-passage time from the capacitary start. Markov switching needs these capacities, local equilibration (a Poincar\'e inequality) and horn-to-arc matching (Section~7). Started at equilibrium in a valley and seen at finitely many times $\varepsilon^{-3/2}t$, the oscillators then perform the random walk on the six states jumping between each pair at rate $2g/K$.
+With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is the mean first-passage time from the capacitary start. That the oscillators switch as a Markov chain takes three further ingredients: these capacity asymptotics, local equilibration at each junction (a local Poincar\'e inequality) and a matching of the horns to the arcs (Section~7). Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the oscillators then perform the random walk on the six states that jumps between each pair at rate $2g/K$.
 \end{minipage}
-\vfill{\small\color{gray}Visual companion to \emph{Noise Chooses Six States}, v0.16.0, Sections 1--7. Pictures encode, but do not replace, the estimates.\hfill 4 / 4}
+\result{\large\bfseries Six states, a jump rate $2g/K$ between each pair, on the timescale $\varepsilon^{-3/2}$.}
+\vfill{\small\color{gray}Visual companion to \emph{Noise Chooses Six States}, v0.16.1, Sections 1--7. Pictures encode, but do not replace, the estimates.\hfill 5 / 5}
 \end{document}

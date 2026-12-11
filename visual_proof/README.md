@@ -1,6 +1,6 @@
 # Visual companion
 
-Four-page visual companion (`noise_visual_proof.tex`, `noise_visual_proof.pdf`)
+Five-page visual companion (`noise_visual_proof.tex`, `noise_visual_proof.pdf`)
 to *Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators*
 (`../main.tex`). Rebuild from the parent paper directory with `make visual`, which also renders the
 pages as 220 dpi PNG images in `pages/` (shown in the paper README).
