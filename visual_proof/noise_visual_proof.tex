@@ -10,13 +10,13 @@
 \color{ink}
 \newcommand{\heading}[3]{\noindent{\small\color{teal}\bfseries VISUAL PROOF \enspace / \enspace #1}\par\vspace{3pt}{\LARGE\bfseries #2}\par\vspace{3pt}{\large #3}\par\vspace{7pt}{\color{teal}\hrule height .65pt}\vspace{12pt}}
 \newcommand{\footer}[1]{\vfill{\color{gray}\small Noise chooses six states \hfill #1 / 5}}
-\newcommand{\kicker}[1]{\par\vspace{5pt}{\color{teal}\bfseries #1}\par}
+\newcommand{\kicker}[2][]{\par\vspace{5pt}{\color{teal}\bfseries #2}\hfill{\color{gray}\small\itshape #1}\par}
 \newcommand{\result}[1]{\par\vspace{4pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\vspace{5pt}#1\vspace{5pt}}}\par}
 \newcommand{\s}{\mathsf s}
 \begin{document}
 \heading{01 / EXACT GEOMETRY}{A flat energy landscape becomes a graph}{No energy barrier separates the ground states, yet weak noise picks out six and switches among them on the timescale $\varepsilon^{-3/2}$.}
 \begin{minipage}[t]{.46\linewidth}
-\kicker{The ten oscillators}
+\kicker[exact]{The ten oscillators}
 \begin{center}
 \begin{tikzpicture}[x=1cm,y=1cm,>=Latex]
 \foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\coordinate (g\i\j) at (.87*\j,2-.87*\i);}}
@@ -32,7 +32,7 @@ The coupling matrix satisfies $C^2=9I$, and with phasors $z_j=e^{i\theta_j}$ the
  U=15-\tfrac12z^*Cz=3\|P_-z\|^2,\qquad P_-=(I-C/3)/2.
 \]
 So a configuration is a ground state exactly when its phasors lie in the $+3$ eigenspace. There each grid phasor is a row term plus a column term, $f_{ij}=a_i+b_j$, and the apex is three times their mean.
-\kicker{The key rectangle lemma}
+\kicker[exact]{The key rectangle lemma}
 \begin{center}
 \begin{tikzpicture}[scale=.86,>=Latex]
 \draw[gray!55] (0,0) circle(1.12);\draw[teal,very thick] (-.87,-.705) rectangle(.87,.705);
@@ -46,7 +46,7 @@ Since $|a_i+b_j|^2=1$, when both lists vary mixed differences make the row and c
 
 \end{minipage}\hfill
 \begin{minipage}[t]{.50\linewidth}
-\kicker{Six sign states, every pair joined}
+\kicker[exact]{Six sign states, every pair joined}
 Turning one row of the grid half a turn against the rest gives a binary state $r_i$; turning one column gives $c_j$. Oriented as $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, these are six phase-locked states in which every oscillator is in phase or in antiphase with the others.
 \begin{center}
 \begin{tikzpicture}[scale=1.18,>=Latex]
@@ -65,10 +65,10 @@ By the rectangle lemma every ground state is, up to a common phase, such a combi
 Along an arc the oscillators move together at constant energy; page~5 shows one hop.
 
 \end{minipage}
-\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, v0.16.1, doi:10.5281/zenodo.24986561.\hfill 1 / 5}\newpage
+\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, manuscript v0.16.0, companion v0.16.2,\newline doi:10.5281/zenodo.24986561. Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.\hfill 1 / 5}\newpage
 \heading{02 / LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
 \begin{minipage}[t]{.49\linewidth}
-\kicker{On a regular arc: a thin tube}
+\kicker[exact rates; scaling]{On a regular arc: a thin tube}
 \begin{center}
 \begin{tikzpicture}[x=.9cm,y=.88cm,>=Latex]
 \fill[pale] (-2,-.42) rectangle(2,.42);\draw[teal,thick] (-2,-.42)--(2,-.42) (-2,.42)--(2,.42);
@@ -90,7 +90,7 @@ Inside an arc, eight restoring forces act across it. At a binary state three of 
 This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{1/4}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
-\kicker{At a junction: a quartic horn}
+\kicker[exact]{At a junction: a quartic horn}
 In coordinates $x=Mu$ on the four soft directions ($\sum u_i=0$, with $M$ the edge--vertex incidence matrix of $K_5$), the effective energy in the soft directions, after minimizing over the five fast ones, begins at fourth order:
 \[
 q(x)=\frac{13(\sum u_i^2)^2-20\sum u_i^4}{8}.
@@ -116,7 +116,7 @@ The shaded region $q\le1$ bulges at the junction and thins along the line, but i
 \footer{2}\newpage
 \heading{03 / GIBBS MASS}{Count the room, not the ground states}{At low noise, probability goes where the fluctuations have room.}
 \begin{minipage}[t]{.49\linewidth}
-\kicker{The regular tube and the junction core}
+\kicker[scaling heuristic]{The regular tube and the junction core}
 \begin{center}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
 \node[font=\small,anchor=west] at (-.2,2.65){Regular arc, fixed length};
@@ -139,7 +139,7 @@ Along an arc the noise explores eight narrow directions: weight of order $\varep
 The blocks count independent width factors; they are not rectangles in phase space.
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
-\kicker{The missing step: the horns have finite volume}
+\kicker[rigorous, local]{The missing step: the horns have finite volume}
 Near each of the ten soft rays $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the distance to the ray, so the horn has width of order $1/r$ in each of its three transverse directions.
 \begin{center}
 \begin{tikzpicture}[x=.8cm,y=.65cm,>=Latex]
@@ -165,7 +165,7 @@ The six junctions are equivalent by symmetry, and the ground-state classificatio
 \footer{3}\newpage
 \heading{04 / TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
 \begin{minipage}[t]{.49\linewidth}
-\kicker{The cut of the coupling matrix sets the width}
+\kicker[exact]{The cut of the coupling matrix sets the width}
 Along an arc the oscillators split $4+6$, and the cut of the coupling matrix between the two groups fixes the restoring rates: $RR^\top/9$ has eigenvalue $8/9$ three times, and the eight rates are $6,6$ and three pairs
 \[
  \lambda^\pm=3\left(1\pm\sqrt{1-\tfrac89\sin^2(2\tau)}\right).
@@ -192,7 +192,7 @@ The tube is widest near the junctions and narrowest mid-arc, and its resistance 
 \]
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
-\kicker{Why resistances add}
+\kicker[rigorous, local]{Why resistances add}
 \begin{center}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
 \draw[teal,line width=1.5pt] (-.2,.3)--(.3,.3);\draw[teal,line width=1.5pt] (3.7,.3)--(4.2,.3);
@@ -211,26 +211,43 @@ with equality when $f'\propto1/w$: the voltage drops fastest where the tube is n
 \footer{4}\newpage
 \heading{05 / SWITCHING}{Hops become a random walk}{The waiting time is the stored mass divided by the escape conductance.}
 \begin{minipage}[t]{.49\linewidth}
-\kicker{One hop along an arc}
-A hop from one binary state to another follows an arc. Rows 1 and 2 turn together through half a turn against the apex and row 3; every frame has the same energy.
-\begin{center}\includegraphics[width=.95\linewidth]{../figures/model-hop.pdf}\end{center}
-\end{minipage}\hfill
-\begin{minipage}[t]{.47\linewidth}
-\kicker{Divide stored mass by escape conductance}
+\kicker[exact]{One hop along an arc}
+An exact ground-state path between two binary states: rows 1 and 2 turn half a turn against the apex and row 3 at constant energy. A noisy trajectory does not follow such a path exactly.
+\begin{center}\includegraphics[width=.85\linewidth]{../figures/model-hop.pdf}\end{center}
+
+\kicker[from the paper]{Divide stored mass by escape conductance}
 \begin{center}
 \begin{tikzpicture}[>=Latex]
 \fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$K$};
 \foreach \a in {-30,-15,0,15,30} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
 \foreach \a in {150,165,180,195,210} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
 \node[font=\small,below] at (0,-.86){10 escape arcs from each vertex};
+\end{tikzpicture}\qquad$\displaystyle\frac{K\varepsilon^{7/2}}{10g\varepsilon^5}=\boxed{\frac{K}{10g}\,\varepsilon^{-3/2}}$
+\end{center}
+With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is, as $\varepsilon\to0$, the mean first-passage time from the capacitary start (Theorem~6.1).
+\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}
+\kicker[from the paper]{Two obstacles to a Markov chain}
+First passage is not yet switching: inside a valley the oscillators must forget where they entered before they leave,
+\[
+ \underbrace{c\,\varepsilon/\delta^2}_{\text{relaxation in a valley}}\ \gg\ \underbrace{\varepsilon^{3/2}}_{\text{switching}}\qquad(\varepsilon\le c_0\delta^4).
+\]
+The relaxation rate is a local Poincar\'e inequality, and it needs $d>2$ a second time: the horns must carry little mass.
+
+\smallskip
+Second, valley averages must match the arc profile at the mouth. At a junction the resistance per unit length vanishes like $s^3$ (page~4), so the horn is a short resistor:
+\begin{center}
+\begin{tikzpicture}[x=2.6cm,y=1.35cm,>=Latex]
+\draw[->,gray] (0,0)--(1.25,0) node[right,font=\small]{$s$};\draw[->,gray] (0,0)--(0,1.15);
+\fill[gold!35] plot[domain=0:.72,samples=60] (\x,{\x*\x*\x}) -- (.72,0) -- cycle;
+\draw[gold,very thick] plot[domain=0:1.0,samples=80] (\x,{\x*\x*\x});
+\draw[gray] (.72,0)--(.72,-.05) node[below,font=\small]{$\delta$};
+\node[font=\small,anchor=south west] at (0,1.15){resistance per unit length $\asymp s^3$};
+\node[font=\small,anchor=east,align=right] at (-.04,.32){\color{gold}horn resistance\\\color{gold}$\int_0^\delta s^3\,ds\asymp\delta^4$};
 \end{tikzpicture}
 \end{center}
-\[
- \frac{K\varepsilon^{7/2}}{10g\varepsilon^5}
- =\boxed{\frac{K}{10g}\,\varepsilon^{-3/2}}.
-\]
-With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is the mean first-passage time from the capacitary start. That the oscillators switch as a Markov chain takes three further ingredients: these capacity asymptotics, local equilibration at each junction (a local Poincar\'e inequality) and a matching of the horns to the arcs (Section~7). Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the oscillators then perform the random walk on the six states that jumps between each pair at rate $2g/K$.
+By the weighted Cauchy--Schwarz inequality of page~4, the squared change of the slice averages along the horn is at most the scaled Dirichlet energy, which stays bounded, times this resistance: the averages move by $O(\delta^2)$ between the core and the mouth. A separate step, the local Poincar\'e inequality again, identifies the core average with the valley mean; comparing two radii $\delta$ then removes the $O(\delta^2)$ error.
 \end{minipage}
-\result{\large\bfseries Six states, a jump rate $2g/K$ between each pair, on the timescale $\varepsilon^{-3/2}$.}
-\vfill{\small\color{gray}Visual companion to \emph{Noise Chooses Six States}, v0.16.1, Sections 1--7. Pictures encode, but do not replace, the estimates.\hfill 5 / 5}
+\result{\bfseries Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/K$ between each pair.}
+\vfill{\small\color{gray}A visual guide to the proof in \emph{Noise Chooses Six States} (manuscript v0.16.0, companion v0.16.2); full proofs are in the paper.\hfill 5 / 5}
 \end{document}
