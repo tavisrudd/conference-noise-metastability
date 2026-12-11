@@ -197,7 +197,14 @@ where $\ker D^2 U(s_i)\subset\one^\perp$ is four-dimensional, integrals use Eucl
 \begin{equation}\label{eq:Kpolar}
  K=\frac94\left(\frac\pi3\right)^{5/2}\int_{S^3\subset\one^\perp\subset\R^5}\frac{\dd\omega}{\Q(\omega)}.
 \end{equation}
-Near each of the ten null directions on $S^3$, $\Q(\omega)$ is comparable to squared angular distance $\theta^2$, which cancels the $\theta^2\dd\theta$ factor in the three-dimensional spherical volume element, so $K<\infty$.
+Near each of the ten null directions on $S^3$, $\Q(\omega)$ is comparable to squared angular distance $\theta^2$, which cancels the $\theta^2\dd\theta$ factor in the three-dimensional spherical volume element, so $K<\infty$. Figure~\ref{fig:quartic} shows why the dimension matters. A two-dimensional slice through a null line has infinite sublevel area: along the line the region $q\le1$ narrows only like $1/|a|$. In the four soft dimensions the same narrowing happens in three transverse directions at once, so the cross-section of a horn at radius $r$ is of order $r^{-3}$, which is integrable.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/quartic.pdf}
+\caption{Why the junction mass is finite. (a) The exact slice of the junction quartic through a null line: with $u=a(4,-1,-1,-1,-1)/\sqrt{60}+b(0,1,-1,0,0)/\sqrt6$, so that $(a,b)$ are orthonormal coordinates for $\|x\|^2=3\|u\|^2$, the quartic is $q(a,b)=\tfrac5{18}a^2b^2+\tfrac1{24}b^4$; the shaded region is $q\le1$, whose area is infinite. (b) Schematic, not to scale: in the four soft dimensions each of the three directions transverse to a null line has width of order $1/r$ at radius $r$, so the cross-section is of order $r^{-3}$ and the horns have finite volume.}
+\label{fig:quartic}
+\end{figure}
 
 \begin{theorem}[Noise-induced selection]\label{thm:mass}%
 \coverage{absent}%
@@ -250,7 +257,11 @@ Consequently, the sequential limit as $\delta\downarrow0$ replaces $g_{e,\delta,
 \begin{proof}
 By Lemma~\ref{lem:ten-check}, the order-ten landscape satisfies the hypotheses of Theorem~\ref{thm:general} on the flat torus $\mathbb T^{10}/S^1$ with $N=9$, $d=4$ and $f=5$, with the radius $\delta_1$ fixed above. The balls $A_i^\delta$ are plateau sets (Appendix~\ref{app:poincare}), so Theorem~\ref{thm:general-cap} of that appendix is \eqref{eq:cap}, with $\varepsilon^{-(N+1)/2}=\varepsilon^{-5}$. The same limit holds for every family of plateau sets, in particular for the valleys of Section~\ref{sec:poincare}. The sequential limit holds because $1/w_e$ is bounded, so $g_{e,\delta,V}\to g_{e,V}$ as $\delta\downarrow0$.
 
-The proof of Theorem~\ref{thm:general-cap} is one-dimensional. Across an arc the landscape is a narrow Gaussian valley of width $\sqrt\varepsilon$; a function of bounded scaled energy cannot vary across it, so in the limit it depends on arc length alone, and its energy is that of a wire of conductivity $w_e(s)e^{-V(e(s))}$. The cheapest profile with end values $a_i$ and $a_j$ is the harmonic one, whose energy is $g_{e,\delta,V}(a_i-a_j)^2$. The junctions cost nothing: the function is held constant on the balls around them.
+The proof of Theorem~\ref{thm:general-cap} is one-dimensional. Across an arc the landscape is a narrow Gaussian valley of width $\sqrt\varepsilon$; a function of bounded scaled energy cannot vary across it, so in the limit it depends on arc length alone, and its energy is that of a wire of conductivity $\sigma_e(s)=w_e(s)e^{-V(e(s))}$. For a profile $f$ with $f(\delta)=a_i$ and $f(L-\delta)=a_j$, Cauchy--Schwarz gives
+\[
+ (a_i-a_j)^2=\Bigl(\int_\delta^{L-\delta}f'\dd s\Bigr)^2\le\int_\delta^{L-\delta}\sigma_e|f'|^2\dd s\cdot\int_\delta^{L-\delta}\frac{\dd s}{\sigma_e}=\frac{1}{g_{e,\delta,V}}\int_\delta^{L-\delta}\sigma_e|f'|^2\dd s,
+\]
+with equality exactly when $f'$ is proportional to $1/\sigma_e$: the voltage changes fastest where the conductivity is lowest, which at $V=0$ is where the tube is narrowest. The least energy is therefore $g_{e,\delta,V}(a_i-a_j)^2$, and resistances add along the arc. The junctions cost nothing: the function is held constant on the balls around them.
 
 At $V=0$, substituting \eqref{eq:weight} gives the full-arc resistance
 \[

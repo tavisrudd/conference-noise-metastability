@@ -14,7 +14,7 @@
 \newcommand{\result}[1]{\par\vspace{4pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\vspace{5pt}#1\vspace{5pt}}}\par}
 \newcommand{\s}{\mathsf s}
 \begin{document}
-\heading{01 / EXACT GEOMETRY}{A flat energy landscape becomes a graph}{Every point on fifteen circles has the same minimum energy.}
+\heading{01 / EXACT GEOMETRY}{A flat energy landscape becomes a graph}{No energy barrier separates the ground states, yet weak noise picks out six and switches among them on the timescale $\varepsilon^{-3/2}$.}
 \begin{minipage}[t]{.46\linewidth}
 \kicker{The ten oscillators}
 \begin{center}
@@ -27,11 +27,11 @@
 \node[align=left,font=\small,anchor=west] at (2.05,1.1){$+$ same row/column\\$-$ otherwise\\$+$ from apex};
 \end{tikzpicture}
 \end{center}
-The signed matrix satisfies $C^2=9I$. For $z_j=e^{i\theta_j}$,
+The coupling matrix satisfies $C^2=9I$, and with phasors $z_j=e^{i\theta_j}$ the energy above its minimum is a squared distance:
 \[
  U=15-\tfrac12z^*Cz=3\|P_-z\|^2,\qquad P_-=(I-C/3)/2.
 \]
-Zero energy means $z$ is a unit-modulus vector in the positive eigenspace. Its cell entries have the additive form $f_{ij}=a_i+b_j$, with $z_0=3\operatorname{mean}(f)$.
+So a configuration is a ground state exactly when its phasors lie in the $+3$ eigenspace. There each grid phasor is a row term plus a column term, $f_{ij}=a_i+b_j$, and the apex is three times their mean.
 \kicker{The key rectangle lemma}
 \begin{center}
 \begin{tikzpicture}[scale=.86,>=Latex]
@@ -42,13 +42,14 @@ Zero energy means $z$ is a unit-modulus vector in the positive eigenspace. Its c
 \node[align=left,anchor=west,font=\small] at (2.12,.08){Four sums on the circle\\form a rectangle.\\The difference spans\\are perpendicular.};
 \end{tikzpicture}
 \end{center}
-Mixed differences of $|a_i+b_j|^2=1$ give the right angle. Each varying list therefore has at most two values. If only one list varies, its three unit values sum to $1$; their reciprocals do too, forcing an opposite pair. These exhaust the cases.
+Since $|a_i+b_j|^2=1$, when both lists vary mixed differences make the row and column increments perpendicular, so each list takes at most two values. If only one list varies, its three values are unit vectors summing to $1$ whose reciprocals also sum to $1$, which forces an opposite pair. Nothing else can happen.
+
 \end{minipage}\hfill
 \begin{minipage}[t]{.50\linewidth}
 \kicker{Six sign states, every pair joined}
-Each row sign $r_i$ flips just row $i$; each column sign $c_j$ flips just column $j$. Orient the six binary eigenvectors as $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$.
+Turning one row half a turn against the rest gives a binary state $r_i$, one column gives $c_j$: with $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, six states with every oscillator in phase or antiphase.
 \begin{center}
-\begin{tikzpicture}[scale=1.18,>=Latex]
+\begin{tikzpicture}[scale=.92,>=Latex]
 \foreach \i in {1,...,6} {\coordinate (v\i) at ({90-60*(\i-1)}:1.57);}
 \foreach \i in {1,...,5} {\pgfmathtruncatemacro{\jstart}{\i+1}\foreach \j in {\jstart,...,6} {\ifnum\i=1\ifnum\j=2\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi}}
 \draw[gold,line width=1.8pt] (v1) to[bend left=14] (v2);\draw[gold,line width=1.8pt] (v1) to[bend right=14] (v2);
@@ -59,11 +60,13 @@ Each row sign $r_i$ flips just row $i$; each column sign $c_j$ flips just column
  z(\tau)=\s_i\cos\tau+\mathrm i\s_j\sin\tau,
  \qquad |z_k(\tau)|=1.
 \]
-The rectangle lemma shows every flat vector has this form, up to a common phase. Distinct pair spans intersect only at shared sign states: the six sign vectors have Gram matrix $12I-2J$, so any five are independent. Each pair gives a circle with two arcs between its endpoints.
+By the rectangle lemma every ground state is, up to phase, such a combination of two of them. Their Gram matrix $12I-2J$ makes any five independent, so circles meet only at shared states; each circle is cut into two arcs.
 \result{\large\bfseries 6 junctions \quad 15 circles \quad 30 arcs}
-The graph is exact, not a projected numerical trajectory. The drawing is a schematic of its incidence structure.
+Along an arc the oscillators move together: rows 1 and 2 turn through half a turn against the apex and row 3, at constant energy.
+
+{\centering\includegraphics[width=.62\linewidth,trim={0 0 272 0},clip]{../figures/model.pdf}\par}
 \end{minipage}
-\footer{1}\newpage
+\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, v0.16.0, doi:10.5281/zenodo.24986561.\hfill 1 / 4}\newpage
 \heading{02 / LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
 \begin{minipage}[t]{.49\linewidth}
 \kicker{On a regular arc: a thin tube}
@@ -79,21 +82,21 @@ The graph is exact, not a projected numerical trajectory. The drawing is a schem
 \end{scope}
 \end{tikzpicture}
 \end{center}
-The eight normal Hessian eigenvalues are positive at every interior point. At a binary endpoint three of them vanish; the tangent also has zero curvature.
+Inside an arc, eight restoring forces act across it. At a binary state three of them fade away, and the direction along the arc was never restoring:
 \[
 \underbrace{8}_{\text{quadratic normals}}+\underbrace{1}_{\text{tangent}}
 \quad\longrightarrow\quad
 \underbrace{5}_{\text{quadratic}}+\underbrace{4}_{\text{soft}}.
 \]
-A quadratic direction of energy $a y^2$ admits fluctuations of width proportional to $\varepsilon^{1/2}$. A quartic direction of energy $b x^4$ admits the larger width $\varepsilon^{1/4}$.
+This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{1/4}$.
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
 \kicker{At a junction: a quartic horn}
-In orthogonal coordinates $x=Mu$ in the four-dimensional soft space, $\sum u_i=0$, where $M$ is the edge-vertex incidence matrix of $K_5$, the leading effective energy is
+In coordinates $x=Mu$ on the four soft directions ($\sum u_i=0$, with $M$ the edge--vertex incidence matrix of $K_5$), the effective energy in the soft directions, after minimizing over the five fast ones, begins at fourth order:
 \[
 q(x)=\frac{13(\sum u_i^2)^2-20\sum u_i^4}{8}.
 \]
-It vanishes exactly on the five lines obtained by permuting $(4,-1,-1,-1,-1)$ in $u$-coordinates.
+It vanishes exactly on five lines, the permutations of $(4,-1,-1,-1,-1)$: the five ground-state circles through the state.
 \begin{center}
 \begin{tikzpicture}[x=.49cm,y=.55cm,>=Latex]
 \fill[pale] plot[domain=-4.7:4.7,samples=100] (\x,{sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))}) -- plot[domain=4.7:-4.7,samples=100] (\x,{-sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))}) -- cycle;
@@ -104,15 +107,15 @@ It vanishes exactly on the five lines obtained by permuting $(4,-1,-1,-1,-1)$ in
 \node[font=\small] at (0,-3.12){Actual quartic sublevel in one orthonormal slice};
 \end{tikzpicture}
 \end{center}
-In the slice $u=a(4,-1,-1,-1,-1)/\sqrt{60}+b(0,1,-1,0,0)/\sqrt6$, the $x$-coordinates $(a,b)$ are orthonormal and
+Cut through one of these lines, with $u=a(4,-1,-1,-1,-1)/\sqrt{60}+b(0,1,-1,0,0)/\sqrt6$ so that $(a,b)$ are orthonormal in $x$:
 \[
  q(a,b)=\frac5{18}a^2b^2+\frac1{24}b^4.
 \]
-The teal region is $q\le1$. It is wider near the intersection, but its tails narrow. This is an exact slice of the leading quartic, not the whole four-dimensional space.
+The shaded region $q\le1$ bulges at the junction and thins along the line, but in this slice only like $1/|a|$, so its area is infinite. In four dimensions the picture changes (page 3).
 \end{minipage}
 \result{\large\bfseries The ground energy never changes. The amount of room around it does.}
 \footer{2}\newpage
-\heading{03 / GIBBS MASS}{Count the room, not the ground states}{The proof is a comparison of volumes at the thermal scale.}
+\heading{03 / GIBBS MASS}{Count the room, not the ground states}{At low noise, probability goes where the fluctuations have room.}
 \begin{minipage}[t]{.49\linewidth}
 \kicker{The regular tube and the junction core}
 \begin{center}
@@ -129,16 +132,16 @@ The teal region is $q\le1$. It is wider near the intersection, but its tails nar
 \node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\varepsilon^{4/4}=\varepsilon^{7/2}$};
 \end{tikzpicture}
 \end{center}
-A fixed regular arc has unnormalized Gibbs mass $O(\varepsilon^4)$. Each junction has mass asymptotic to $K\varepsilon^{7/2}$, provided the scaled quartic integral is finite.
+Along an arc the noise explores eight narrow directions: weight of order $\varepsilon^4$ per piece of arc. A junction carries weight $K\varepsilon^{7/2}$, provided the quartic integral below is finite:
 \[
 \frac{\text{regular-arc mass}}{\text{junction mass}}
 =O(\sqrt\varepsilon)\longrightarrow0.
 \]
-The blocks encode independent width factors, not literal rectangles in phase space.
+The blocks count independent width factors; they are not rectangles in phase space.
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
 \kicker{The missing step: the horns have finite volume}
-Near each of the ten soft-space rays, the exact quartic satisfies $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the distance to the nearest line. Thus at radius $r$ each of the three transverse widths is $O(1/r)$ in the rescaled coordinates.
+Near each of the ten soft rays $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the distance to the ray, so the horn has width of order $1/r$ in each of its three transverse directions.
 \begin{center}
 \begin{tikzpicture}[x=.8cm,y=.65cm,>=Latex]
 \fill[pale] (1,.0) -- plot[domain=1:5,samples=70] (\x,{1/\x}) -- (5,-.2) -- plot[domain=5:1,samples=70] (\x,{-1/\x}) -- cycle;
@@ -149,26 +152,26 @@ Near each of the ten soft-space rays, the exact quartic satisfies $q(x)\asymp r^
 \node[align=center,font=\small] at (3,1.52){One of ten rays;\ 3 transverse dimensions};
 \end{tikzpicture}
 \end{center}
-Doubling radius halves each width; cross-sectional volume falls by $2^{-3}$. A shell twice as long still contributes only $2^{-2}$ as much volume. Therefore
+Doubling the radius halves each width, so the cross-section shrinks by $2^{-3}$, while a shell twice as far out is only twice as long: its volume falls by $2^{-2}$. The horns have finite volume:
 \[
  \int_1^\infty r^{-3}\,dr<\infty.
 \]
-The quartic comparison follows from a positive normal Hessian on each zero direction and homogeneity. The uniform estimate $U\gtrsim q(x)+|Y|^2$ after minimizing the fast coordinates gives an integrable dominating density. Rescaling $x=\varepsilon^{1/4}X$, $Y=\varepsilon^{1/2}Z$ now proves, by dominated convergence,
+Here the four soft directions matter: in the slice of page 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{1/4}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
 \[
  K=\left(\frac\pi3\right)^{5/2}\int_{\mathbb R^4}e^{-q(X)}\,dX.
 \]
-The six junctions are symmetry-equivalent. No other ground states exist by page 1.
+The six junctions are equivalent by symmetry, and the ground-state classification of page 1 is exhaustive.
 \end{minipage}
 \result{\large $\displaystyle Z_\varepsilon\sim6K\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}
 \footer{3}\newpage
 \heading{04 / TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
 \begin{minipage}[t]{.49\linewidth}
-\kicker{The optical spectrum tells us the width}
-Along a circle, the three cut exchange eigenvalues are $h_j=8/9$. The positive normal rates are $6,6$ and three pairs
+\kicker{The cut of the coupling matrix sets the width}
+Along an arc the oscillators split $4+6$, and the cut of the coupling matrix between the two groups fixes the restoring rates: $RR^\top/9$ has eigenvalue $8/9$ three times, and the eight rates are $6,6$ and three pairs
 \[
  \lambda^\pm=3\left(1\pm\sqrt{1-\tfrac89\sin^2(2\tau)}\right).
 \]
-Consequently the Gaussian cross-sectional mass per unit length is
+So the tube around the arc carries Gaussian weight, per unit length,
 \[
  w(\tau)=\frac{(2\pi)^4}{96\sqrt2\,\sin^3(2\tau)}.
 \]
@@ -183,14 +186,14 @@ Consequently the Gaussian cross-sectional mass per unit length is
 \node[font=\small,gold,anchor=west] at (.08,2.14){Resistance $\propto\sin^3(2\tau)$};
 \end{tikzpicture}
 \end{center}
-Both shapes are exact on open arcs (teal on a logarithmic scale; gold proportional to resistance). Teal is truncated at the endpoints, not regularized. The junction law is on page 3.
+Widest near the junctions, narrowest mid-arc; resistance per unit length is the reciprocal (exact regular-arc limits, not junction widths; teal on a log scale). In total,
 \[
  R=\int_{0}^{L}\frac{ds}{w(s)},\qquad
  g=R^{-1}=\frac{\sqrt{30}\pi^4}{96},\quad ds=\sqrt{48/5}\,d\tau.
 \]
 \end{minipage}\hfill
 \begin{minipage}[t]{.47\linewidth}
-\kicker{Why resistances add: a one-line proof}
+\kicker{Why resistances add}
 \begin{center}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
 \draw[teal,line width=1.5pt] (-.2,.3)--(.3,.3);\draw[teal,line width=1.5pt] (3.7,.3)--(4.2,.3);
@@ -200,25 +203,25 @@ Both shapes are exact on open arcs (teal on a logarithmic scale; gold proportion
 \node[below,font=\small] at (2,-.12){Each infinitesimal resistance is $ds/w(s)$};
 \end{tikzpicture}
 \end{center}
-For any profile joining the endpoints, Cauchy--Schwarz gives
+Hold the ends of an arc at voltages $a_i$ and $a_j$. For any profile $f$ between them, Cauchy--Schwarz gives
 \[
  (a_i-a_j)^2\le\left(\int w|f'|^2 ds\right)\left(\int\frac{ds}{w}\right).
 \]
-Equality occurs for $f'\propto1/w$: the voltage changes fastest where the tube is narrow. In the full nine-dimensional diffusion, rescaling the eight normal coordinates makes transverse variation cost an extra $\varepsilon^{-1}$. Bounded scaled energy therefore forces a one-dimensional profile. Constant-normal extensions attain the matching upper bound. This gives capacity $\sim\varepsilon^5g$ per arc (first fix small junction balls, then shrink them).
+with equality when $f'\propto1/w$: the voltage drops fastest where the tube is narrowest. Varying across the tube would cost an extra factor $\varepsilon^{-1}$, so at low noise the best profile is one-dimensional, and at fixed junction radius $\delta$ each arc conducts like a resistor of conductance $\varepsilon^5g_\delta$, with $g_\delta\to g$ as $\delta\to0$.
 \kicker{Divide stored mass by escape conductance}
 \begin{center}
 \begin{tikzpicture}[>=Latex]
 \fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$K$};
-\foreach \a in {-30,-15,0,15,30} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
-\foreach \a in {150,165,180,195,210} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
-\node[font=\small,below] at (0,-.86){10 escape arcs from each vertex};
+\foreach \a in {-24,-12,0,12,24} {\draw[->,gold,thick] (\a:.46)--(\a:1.45);}
+\foreach \a in {156,168,180,192,204} {\draw[->,gold,thick] (\a:.46)--(\a:1.45);}
+\node[font=\small,below] at (0,-.62){10 escape arcs from each vertex};
 \end{tikzpicture}
 \end{center}
 \[
  \frac{K\varepsilon^{7/2}}{10g\varepsilon^5}
  =\boxed{\frac{K}{10g}\,\varepsilon^{-3/2}}.
 \]
-This gives the mean first-passage asymptotic for the capacitary boundary starting law; Section~8 of the manuscript combines this with a local Poincar\'e inequality ($\lambda_1^{\rm loc}\ge c\,\varepsilon/\delta^2$) to prove finite-dimensional Markov-chain convergence.
+With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is the mean first-passage time from the capacitary start. Markov switching needs these capacities, local equilibration (a Poincar\'e inequality) and horn-to-arc matching (Section~7). Started at equilibrium in a valley and seen at finitely many times $\varepsilon^{-3/2}t$, the oscillators then perform the random walk on the six states jumping between each pair at rate $2g/K$.
 \end{minipage}
-\vfill{\small\color{gray}Visual companion to \emph{Noise Chooses Six States}, Sections 1--8. Pictures encode, but do not replace, the analytic estimates.\hfill 4 / 4}
+\vfill{\small\color{gray}Visual companion to \emph{Noise Chooses Six States}, v0.16.0, Sections 1--7. Pictures encode, but do not replace, the estimates.\hfill 4 / 4}
 \end{document}

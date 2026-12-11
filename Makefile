@@ -3,6 +3,7 @@ export FORCE_SOURCE_DATE = 1
 
 TEXSHELL ?= nix develop .\#manuscript --command
 PDFLATEX ?= $(TEXSHELL) pdflatex -interaction=nonstopmode -halt-on-error
+PDFSHELL ?= nix develop .\#manuscript-pdf --command
 UV ?= uv
 SOURCE := main.tex
 
@@ -39,6 +40,9 @@ illustrated:
 
 visual:
 	cd visual_proof && $(PDFLATEX) noise_visual_proof.tex && $(PDFLATEX) noise_visual_proof.tex
+	mkdir -p visual_proof/pages
+	rm -f visual_proof/pages/page-*.png
+	$(PDFSHELL) pdftoppm -r 220 -png visual_proof/noise_visual_proof.pdf visual_proof/pages/page
 
 clean:
 	rm -f main.aux main.log main.out main.toc main_illustrated.aux main_illustrated.log main_illustrated.out main_illustrated.toc visual_proof/noise_visual_proof.aux visual_proof/noise_visual_proof.log visual_proof/noise_visual_proof.out

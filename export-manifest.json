@@ -1,5 +1,5 @@
 {
-  "content_sha256": "e37036255d1f806dda147e4bb3b0ff1d1aaf50b94c5b5f449f562ac7f90d9985",
+  "content_sha256": "0a25f62055920724adde66c5a271d7d3d0021c1a6035b582eceeb767b0d58144",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -31,39 +31,39 @@
       "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
     },
     {
-      "bytes": 1587,
+      "bytes": 1799,
       "mode": "100644",
       "path": "Makefile",
       "rewrites": [],
       "role": "support",
-      "sha256": "cbb1081fdc2f7895b7a519ee215bb85b37017de86d27c91b4fb2cc652fb117ad",
-      "source_blob": "72e97ef4fe8d37cbf9aecc86d791cb54e85f435e"
+      "sha256": "ee29417ef4661c657563fe00ff6ffd9a0e52b5672977af580ace4e762569cb1c",
+      "source_blob": "a76e505d31af52f1944614388dcfb43417ad2df2"
     },
     {
       "bytes": 516,
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "35d38144f1c9839ffb13920d4cfc8f90332b261708d6c84cd48d7004768c9f70",
+      "sha256": "7db207a0df92ce18cbd8cbcdf0a0d739bcf6f7d8e398c105fa4e675da06ed88b",
       "source_blob": null
     },
     {
-      "bytes": 13104,
+      "bytes": 13965,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "5b8eb5b1b177eb0e7aa67d7245da1c73d49a8fe1a8e58f0f84706d59ec614916",
-      "source_blob": "b448f6d52e72b12cdc1cc0717370144b7b972dbe"
+      "sha256": "ffa0a6433c9dd21305d7d3f1deac3d373b1a176d0a73ad423869582e0b42353e",
+      "source_blob": "64cc7942ab67862b3472bf863066be12673a7215"
     },
     {
-      "bytes": 217354,
+      "bytes": 218892,
       "mode": "100644",
       "path": "body.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "148e9df6631b3b10f2b99f2020cf52e6cd8df46f31e3d44b4f3c1c8ab1d08d36",
-      "source_blob": "3d297e40bc9e4e83874eec0bad9ff82a96b628a8"
+      "sha256": "715ec8b54d8eacad8478e218c84e0feebdc8ab8f44a3a203e776aba95634db81",
+      "source_blob": "5c98a9064796c7fb737153c83d525a4fc30c809e"
     },
     {
       "bytes": 5635,
@@ -100,6 +100,24 @@
       "role": "verification",
       "sha256": "d5023b002dabbe563f97928edeacb47696bed183b14bf69ecf72e33e55cc14cf",
       "source_blob": "f4369616b21db68cf6466f76b59d0543414b884e"
+    },
+    {
+      "bytes": 50659,
+      "mode": "100644",
+      "path": "figures/quartic.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "a60b4287161396889e810b792ee31e9daa00ee835eff0e4b0962050c64a3f7db",
+      "source_blob": "73e126db41a53866f07a1478633b8013ed4ce6c6"
+    },
+    {
+      "bytes": 3205,
+      "mode": "100644",
+      "path": "figures/quartic.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "0c519ab81a17c3cb5b806efa00f888066e9b13ac1d25f974f2839df753289066",
+      "source_blob": "fe0963ee8de6665fe17180422bcba35cd9cf9ace"
     },
     {
       "bytes": 31857,
@@ -399,13 +417,13 @@
       "source_blob": "ca74e5420ac1336a78618c8ef2273f78ff5e83c5"
     },
     {
-      "bytes": 861005,
+      "bytes": 911130,
       "mode": "100644",
       "path": "main.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "0d3484a2576933a1f03e26c3a2d07f158bdedfee3d38a1fd91369f9417e6ef97",
-      "source_blob": "72a77773cf1bf7bba3a4bb55f4a64fcb134b3962"
+      "sha256": "d8a8946d3d1cba71a942355c9c324f198125db53727b8a281997a5edb5a3dc2e",
+      "source_blob": "c80eb38945fb7765b1b57afe6373446c5ff3f61a"
     },
     {
       "bytes": 2932,
@@ -417,13 +435,13 @@
       "source_blob": "be152200779bf475e4b361c0e94c029d2d344841"
     },
     {
-      "bytes": 797421,
+      "bytes": 846833,
       "mode": "100644",
       "path": "main_illustrated.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "4f040da681e6e8d46aa8b51846e61b9308dd0909ec133ce048f971d0a425d6c2",
-      "source_blob": "f24428b302736c6491236990919da8f32b9dc0e0"
+      "sha256": "df6461da8f6a8816712a393513eff2365a8127452d9d4e5967399fcb44df73ed",
+      "source_blob": "135025cab91745374dce9a9199469e2425e4ffe5"
     },
     {
       "bytes": 3815,
@@ -786,31 +804,67 @@
       "source_blob": "a6fa42d24c4c1a0cfe4308603a6521f7ceb337a8"
     },
     {
-      "bytes": 754,
+      "bytes": 846,
       "mode": "100644",
       "path": "visual_proof/README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "2acdc0d272a6b331b918a98c49731f4604b0e9dd72e261b0d58a52f71c9a408b",
-      "source_blob": "7f3342e3b0a3fd8d5fe99248e9cc5f037525065e"
+      "sha256": "4da4bef7f8b840cb4177b03767d5018f5def247598b93306da3a024b2c9ab5d4",
+      "source_blob": "a2a4e3e13e685c8d9a3265eb1ceda7de8587f899"
     },
     {
-      "bytes": 313580,
+      "bytes": 351248,
       "mode": "100644",
       "path": "visual_proof/noise_visual_proof.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "f1e1e343245e2a1871cb98d5385464c2191a347d7fc358f8c8c70bfc436696a3",
-      "source_blob": "e9072c9ada4e85054fe32117617030d6238964f5"
+      "sha256": "eabbe72834faeefe9b61475cb9d96cd79e93d314d08a7789bf17cbf48747e273",
+      "source_blob": "00049aef64b06b36598def3034de173840fe32a5"
     },
     {
-      "bytes": 15190,
+      "bytes": 16054,
       "mode": "100644",
       "path": "visual_proof/noise_visual_proof.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "bbcd89cab09ec92a5c1b71afee34aff51093f435cb71ba0d43774883a09ee942",
-      "source_blob": "589796e098b90075435fdfaae0072061392d0282"
+      "sha256": "0ec8e79443513e999e5fec804241aca1d71ed690e23cdb1df532f5b3636db027",
+      "source_blob": "539778d6b2c8a27f4407a234ef44fe0f5ad0cd0d"
+    },
+    {
+      "bytes": 527847,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "d8cf8068d7ee3d52d8d1d4b4e75aaa430bb0aac46c903b48d3e7a69c2a83b90e",
+      "source_blob": "ff65085b711a52b4e88b4fbab46425c898bfa14d"
+    },
+    {
+      "bytes": 368366,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "8e51eaf5f85835e923b626257005248d52b4bbdcbf4120bb4bf418492b075750",
+      "source_blob": "5e8e9379431e5605b224a4fdd2ec5c40db56c29e"
+    },
+    {
+      "bytes": 370514,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "9103706508021d8aee1ae87fde8e916595868a9ea30e71bdb3062faad4cac15b",
+      "source_blob": "2f01644ec854a6f493d5f08b9c8dc60eafdef094"
+    },
+    {
+      "bytes": 500961,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "dfe9dd96ee0921a9757e6fcf261b02915b1bc9034aa5c3f383bc72fcd38df7ea",
+      "source_blob": "affe4002995b6bbc2e88c61a70c1984309bb42fd"
     }
   ],
   "github": "tavisrudd/conference-noise-metastability",

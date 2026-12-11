@@ -10,6 +10,18 @@ Tavis Rudd · December 2026
 
 No energy barrier separates these states. We prove that weak noise of diffusivity ε nevertheless selects them and makes the system switch among them on the polynomial timescale $\varepsilon^{-3/2}$. On that timescale the occupied state, observed at any finite set of times, converges to a random walk on the six states with explicit jump rates, both for the stationary process and for the process started from the stationary law near one state. The mechanism is entropic: at each binary state three transverse restoring forces vanish, the energy rises only quartically in four directions, vanishing along the arcs through the state, and the region around the state outweighs the narrow arcs, which act as resistors. More generally, we prove the same selection and switching for graphs of straight arcs on a flat torus meeting at nondegenerate quartic junctions with a common number d > 2 of soft directions, on the timescale $\varepsilon^{-(d+2)/4}$. Six oscillators coupled in the same way have isolated minima and relax at Arrhenius rates, exponentially slow in 1/ε.
 
+## Visual companion
+
+Four pages that carry the main idea: the ground-state graph, the quartic junction, the comparison of volumes that selects six states, and the arcs as resistors. The same pages as a [PDF](visual_proof/noise_visual_proof.pdf).
+
+![Page 1: the ten oscillators on a 3×3 grid with an apex, the rectangle lemma, the six binary states as a doubled K6, and one hop along an arc as phasors](visual_proof/pages/page-1.png)
+
+![Page 2: at a junction the quadratic valley becomes quartic where five ground-state lines meet](visual_proof/pages/page-2.png)
+
+![Page 3: the Gibbs mass of a junction against that of a regular tube, and the finite volume of the horns](visual_proof/pages/page-3.png)
+
+![Page 4: the tube along an arc as an electrical resistor, and the waiting time as stored mass divided by escape conductance](visual_proof/pages/page-4.png)
+
 ## Method
 
 For a real symmetric conference matrix $C$ of order $n$ ($C^2 = (n-1)I$), the frustrated phase energy $E(\theta) = -\frac{1}{2}z^* C z$ ($z_j = e^{i\theta_j}$) satisfies the spectral-defect identity $E + n\ell/2 = \ell\|P_- z\|^2$ with $\ell = \sqrt{n-1}$. On the phase quotient $\mathbb{T}^n/S^1$, we study the reversible diffusion $L_{\varepsilon,V} = \varepsilon\Delta - \nabla(U + \varepsilon V)\cdot\nabla$.
