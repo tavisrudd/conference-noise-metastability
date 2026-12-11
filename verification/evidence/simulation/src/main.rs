@@ -237,6 +237,17 @@ fn run_replica(args: &Args, c: &[[f64; N]; N], s: &[[f64; N]; 6], idx: usize) ->
     Replica { labels, trace, residences }
 }
 
+/// standard error of the mean of per-replica values (sample standard deviation / sqrt(n))
+fn se_across(v: &[f64]) -> f64 {
+    let n = v.len() as f64;
+    if n < 2.0 {
+        return 0.0;
+    }
+    let m = v.iter().sum::<f64>() / n;
+    let var = v.iter().map(|x| (x - m) * (x - m)).sum::<f64>() / (n - 1.0);
+    (var / n).sqrt()
+}
+
 fn main() {
     let args = Args::parse();
     let (c, s) = build();
@@ -283,8 +294,36 @@ fn main() {
                 }
             }
         }
-        agree.push((lu, num as f64 / den.max(1) as f64, num_cond as f64 / den_cond.max(1) as f64));
+        // per-replica conditioned agreement, for a standard error across replicas
+        let per: Vec<f64> = reps
+            .iter()
+            .filter(|r| r.labels.len() > lag)
+            .map(|r| {
+                let l = &r.labels;
+                let (mut n, mut d) = (0usize, 0usize);
+                for t in 0..(l.len() - lag) {
+                    let (a, b) = (l[t], l[t + lag]);
+                    if a != 0 && b != 0 {
+                        d += 1;
+                        if a == b {
+                            n += 1;
+                        }
+                    }
+                }
+                n as f64 / d.max(1) as f64
+            })
+            .collect();
+        agree.push((
+            lu,
+            num as f64 / den.max(1) as f64,
+            num_cond as f64 / den_cond.max(1) as f64,
+            se_across(&per),
+        ));
     }
+    let outside_per: Vec<f64> = reps
+        .iter()
+        .map(|r| r.labels.iter().filter(|&&l| l == 0).count() as f64 / r.labels.len().max(1) as f64)
+        .collect();
     let res: Vec<f64> = reps.iter().flat_map(|r| r.residences.iter().copied()).collect();
     let nres = res.len() as f64;
     let mean = res.iter().sum::<f64>() / nres.max(1.0);
@@ -302,12 +341,13 @@ fn main() {
         mean,
         se
     );
+    print!("\"outside_fraction_se\":{:.6},", se_across(&outside_per));
     print!("\"agreement\":[");
-    for (i, (lu, a, ac)) in agree.iter().enumerate() {
+    for (i, (lu, a, ac, acse)) in agree.iter().enumerate() {
         if i > 0 {
             print!(",");
         }
-        print!("[{:.2},{:.6},{:.6}]", lu, a, ac);
+        print!("[{:.2},{:.6},{:.6},{:.6}]", lu, a, ac, acse);
     }
     println!("]}}");
 }

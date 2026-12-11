@@ -17,11 +17,11 @@ TavisRudd.Papers.ConferenceNoiseMetastability.Verification.AxiomAudit
 ## Coverage
 
 This is a partial formal companion, not a complete formalization. The machine-checked claim inventory (`verification/claims.json`)
-lists all ten labelled theorem-like environments in the manuscript and
+lists every labelled theorem-like environment in the manuscript and
 classifies each as `absent`, `fragment`, `conditional_deduction`, or
 `complete`.
 
-Checked coverage snapshot: 24 claims; 18 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 28 claims; 22 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
 
 What Lean certifies:
 - **`thm:graph` (`complete`):** for the order-ten conference matrix `C`
@@ -105,16 +105,16 @@ What Lean certifies:
   convergence in `L^2(μ_{ε,V})` and the finite-dimensional distribution limit
   are proved in the manuscript only.
 
-What Lean does **not** certify (`absent`, 17 of 23 claims):
+What Lean does **not** certify (`absent`, 22 of 28 claims):
 - **Finite algebraic and combinatorial claims verified only by the
   manuscript and the symbolic/stdlib bundles under `../verification/`:** the exact conductance algebra
   `g = sqrt(30) pi^4 / 96` and doubled-`K_6` Laplacian spectrum (`thm:cap`).
 - **Analytic, geometric, and stochastic-process theorems primary in the
   manuscript:** singular Laplace mass law
-  (`thm:mass`), two-sided Dirichlet-form capacity limit (`thm:cap`),
-  general quartic-junction graph principle (`thm:general`), local
-  Poincaré inequality (`thm:poincare`), the general-dimension Markov limit
-  (`thm:general-markov`), and the supporting lemmas of Appendix
+  (`thm:mass`), two-sided Dirichlet-form capacity limit (`thm:cap`) and its
+  general-graph form (`thm:general-cap`), general quartic-junction graph principle with its Markov-chain limit
+  (`thm:general`), local Poincaré inequality (`thm:poincare`), the
+  hypothesis check for ten oscillators (`lem:ten-check`), the local structure and static asymptotics (`lem:static`), and the supporting lemmas of Appendix
   `app:poincare` (`lem:neumann` through `lem:profile`, and `lem:general-cyl`).
 
 ## Toolchain

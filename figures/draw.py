@@ -149,7 +149,7 @@ def draw_landscapes() -> None:
     ax10.set_xlim(-1.28, 1.28)
     ax10.set_ylim(-1.35, 1.28)
     ax10.set_title(
-        "Order 10: doubled $K_6$ zero-energy graph\nNo barrier: escape time of order $\\varepsilon^{-3/2}$",
+        "Order 10: doubled $K_6$ minimum-energy graph\nNo barrier: escape time of order $\\varepsilon^{-3/2}$",
         fontsize=10.2,
         color="#193c52",
         pad=8,

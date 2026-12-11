@@ -34,9 +34,9 @@ The illustrative switching simulation and its figure live in `evidence/simulatio
 
 ## Formal-annotation and Lean claim-map audit
 
-Checked coverage snapshot: 24 claims; 18 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
+Checked coverage snapshot: 28 claims; 22 absent; 5 fragmentary; 0 conditional; 1 complete; 98 interface terminals, of which 5 are machinery serving no current manuscript claim.
 
-Dependency-graph coverage: every theorem-like environment in `body.tex` carries `\coverage`. The `\uses`, `\imports` and `\evidence` annotations are filled for every statement and proof of the main text (including `thm:general-markov` and `cor:conditioned-start`), for the order-six census and for `lem:general-cyl`; the other lemmas of the Poincaré appendix carry `\coverage` only, and their mutual dependencies are stated in the appendix prose. The order-six prose application of `Michel:witten-laplacian` (equation `eq:sixgap`) sits outside a theorem environment and is recorded in `verification/imported-sources.json`.
+Dependency-graph coverage: every theorem-like environment in `body.tex` carries `\coverage`. The `\uses`, `\imports` and `\evidence` annotations are filled for every statement and proof of the main text (including the merged mechanism theorem `thm:general` and the hypothesis check `lem:ten-check`), for the order-six census and for `lem:general-cyl`; the other lemmas of the Poincaré appendix carry `\coverage` only, and their mutual dependencies are stated in the appendix prose. The order-six application of `Michel:witten-laplacian` is Proposition `prop:six-arrhenius` (equation `eq:sixgap`); its proof carries the `\imports` annotation, recorded in `verification/imported-sources.json`.
 
 Check manuscript annotations, imported-source and evidence registries, the deterministic dependency graph (`verification/dependency-graph.dot`), and the Lean claim map with:
 

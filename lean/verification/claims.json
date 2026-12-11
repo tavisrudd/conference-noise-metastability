@@ -20,6 +20,16 @@
   "terminal_namespace": "TavisRudd.Papers.ConferenceNoiseMetastability",
   "claims": [
     {
+      "manuscript_label": "thm:main",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Ten identical Kuramoto oscillators coupled by the order-ten conference matrix, with noise of strength eps (V = 0); the ground-state network of U = E + 15; the stationary law mu_eps; the valleys (sheared junction cylinders tilde A_i^delta) and the valley record.",
+      "hypotheses": "V = 0; for item 3, 0 < delta <= delta_0 fixed; start from mu_eps or from mu_eps restricted to one valley.",
+      "conclusion": "(1) Zero set of U = thirty arcs joining six binary states, two per pair (doubled K_6). (2) mu_eps -> uniform law on the six binary states. (3) On the timescale eps^{-3/2}, the valley record converges in finite-dimensional distributions to the random walk on six states with rate 2g/K between any two states, for the stationary start and for the valley-conditioned start (walk started at that state); the limit does not depend on delta and the record 0 has vanishing probability at each fixed time; the stationary same-valley probability at times 0 and eps^{-3/2} t tends to 1/6 + (5/6) e^{-12 g t / K}.",
+      "cautions": "Absent as a combined statement; it restates, at V = 0, thm:graph (complete in Lean), thm:mass and thm:markov, whose rows carry the formal coverage. The rate and autocorrelation formula are computed from eq:chain at V = 0.",
+      "statement_digest": "f277b37759e897ddbb11eeaa87649242fbec3dce47c97d67bdb733a9f61daa5a"
+    },
+    {
       "manuscript_label": "thm:graph",
       "coverage": "complete",
       "declarations": [
@@ -74,7 +84,7 @@
       "hypotheses": "z : Fin 10 -> C with |z_k| = 1 for every k (the phase torus); a, b, a', b' in Fin 6; tau, t real; phase factors c with |c| = 1.",
       "conclusion": "E(z) >= -15 on the torus with equality exactly for C z = 3 z; every point c gamma_ab(tau) has unit-modulus coordinates and energy -15; conversely every z with E(z) = -15 is c gamma_ab(tau) for some a != b, |c| = 1, tau (groundState_onCircle), and modulo phase gamma_ab is traced once by tau in R/piZ; circles for different pairs meet only at a shared binary state; gamma_ab(tau) is a binary state modulo phase only at sin 2 tau = 0 (s_a and s_b), so each circle minus its two binary vertices is two open arcs; every coordinate of gamma_ab(tau) is s_a(k) exp(i s_a(k) s_b(k) tau), so the arcs are straight lines in the phase torus; modulo phase the locus {E = -15} is the disjoint union of the six binary states and the thirty open arcs (a, b, eps), each arc continuous, injectively parametrized and joining s_a and s_b, two arcs for every pair (groundStateLocus_decomposition, arcPoint_unique, arcPoint_ne_binary, arcPoint_endpoints, arcIndex_card).",
       "cautions": "Complete for the statement as worded: ground-state locus modulo common phase as the union of the fifteen circles, intersections only at the six binary vertices, each circle minus its binary vertices two open geodesic arcs, the disjoint union of six points and thirty open arcs with the incidence of the doubled K_6, and energy -15. Modulo common phase is expressed through unit complex multiples; the quotient is not built as a topological space. 'Geodesic' is formalized as every coordinate phase being affine in tau (a straight line in the flat phase torus); the identification of straight lines with geodesics of the flat quotient metric is standard and not formalized. The sentence after the proof (the homeomorphism of M with the geometric realization of the doubled K_6 and its first Betti number 25) is proved in the manuscript only.",
-      "statement_digest": "df00d580061b029c8a2d205664fec12eae9dd5c67f3443ef153e65f69721404d",
+      "statement_digest": "5904b6bd342057b4896ba8d1650c02bc497c3cc832373818a6cca005457004c3",
       "terminal_digest": "7cea7414c2e5ad3eb7decea071af593a9299ed120bf23a3c3fde6a2f4180e26b"
     },
     {
@@ -97,8 +107,8 @@
       "objects": "For an ordered pair a != b in Fin 6: the order-ten conference matrix switched by binaryEigenstate a (switchedConference), the agreement set S = {k : s_a k = s_b k} (agrees) and its complement T, the block-diagonal part W_0 = A + B (cutDiagonalPart, cutDiagonalMatrix), the off-diagonal part W_1 with blocks R, R^T (cutOffDiagonalPart, cutOffDiagonalMatrix), G = W_1^2 = diag(R R^T, R^T R) (cutGram), and the coupled matrix W(c) = W_0 + c W_1 (switchedCoupling).",
       "hypotheses": "a, b : Fin 6 with a != b (all thirty ordered pairs); c ranges over an arbitrary commutative ring, tau over the reals.",
       "conclusion": "|S| = 4; W_0 W_1 + W_1 W_0 = 0; W_0^2 + W_1^2 = 9 I; W_1 = W_1^T; W_1^3 = 8 W_1 and G^2 = 8 G; tr G = 48 and the trace of G over S is 24; W(c)^2 = 9 I - (1 - c^2) G; and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G.",
-      "cautions": "Fragment: order-ten instance of the algebraic core only. For every ordered pair a != b of the six binary +3 eigenvectors of the order-ten conference matrix, Lean proves (kernel decide) |S| = 4, W_0 W_1 + W_1 W_0 = 0, W_0^2 + W_1^2 = 9 I, W_1 symmetric, W_1^3 = 8 W_1, tr G = 48 and tr_S G = 24 for G = W_1^2 = diag(R R^T, R^T R), and (Mathlib) W(c)^2 = 9 I - (1 - c^2) G over every commutative ring and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G over the reals, with G^2 = 8 G. Not formalized: the general order-n theorem; the Hessian of E and its identification with 3 I - W(cos 2 tau) after switching; the deduction k = 3, h_j = 8/9 from G^2 = 8 G and the traces; the eigenvalue formula ell(1 +/- sqrt(1 - h_j sin^2(2 tau))) with multiplicities; and the transverse Gaussian volume w(tau). The general statement is proved in the manuscript via Halmos two-projection block reduction.",
-      "statement_digest": "f182b5fc3ffe375c1ce2ac3a180f7e35506da09b8007e77fa06e92a3e52605e6",
+      "cautions": "Fragment: order-ten instance of the algebraic core only. For every ordered pair a != b of the six binary +3 eigenvectors of the order-ten conference matrix, Lean proves (kernel decide) |S| = 4, W_0 W_1 + W_1 W_0 = 0, W_0^2 + W_1^2 = 9 I, W_1 symmetric, W_1^3 = 8 W_1, tr G = 48 and tr_S G = 24 for G = W_1^2 = diag(R R^T, R^T R), and (Mathlib) W(c)^2 = 9 I - (1 - c^2) G over every commutative ring and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G over the reals, with G^2 = 8 G. Not formalized: the Hessian of E and its identification with 3 I - W(cos 2 tau) after switching; the deduction k = 3, h_j = 8/9 from G^2 = 8 G and the traces; the eigenvalue formula 3(1 +/- sqrt(1 - (8/9) sin^2(2 tau))) with multiplicities. The statement is proved in the manuscript via Halmos two-projection block reduction; the extension to general conference matrices is a one-sentence remark after it, not a statement of this paper.",
+      "statement_digest": "0c5fac029e0480a36cbedf6d5dcea628c9b3aae9df896d4d694730f763244014",
       "terminal_digest": "7e94daeb761c3423ce982b87456d4dba53c79291510087a8b474ce293f033c6b"
     },
     {
@@ -118,7 +128,7 @@
       "hypotheses": "i ranges over Fin 6 and labels j, j' over the five labels other than i; for the quartic statements sum_a u_a = 0, and for the expansion v_a = 0 and sum_k v_k = 0.",
       "conclusion": "s_i s_j = 2 M_{.,j} - 1; each coordinate is incident to i and exactly two other labels, with distinct coordinates giving distinct pairs; M^T M = 3 I_5 + J_5; Q(u) = (3/2) sum over ordered pairs a != b of pairDefect(u,a,b)^2; Q(u) >= 0; Q(u) = 0 iff u = t zeroRay a for some a, t; Q(zeroRay a + s v) = 50 s^2 p_2(v) + 10 s^3 p_3(v) + s^4 Q(v), so the normal Hessian at each zero ray is 100 I.",
       "cautions": "Fragment. Lean proves the qualitative content of the first comparison clause (q >= 0 with zero set exactly the five lines L, stated in the u coordinates where x = Mu) and the nondegenerate normal Hessian 100 I used in its proof, together with the K_5 incidence identification. Not formalized: the identification of pairDefect with P_- b, the two-sided bound c ||x||^2 dist(x,L)^2 <= q(x) <= C ||x||^2 dist(x,L)^2 (homogeneity, symmetry, compactness), U_eff(x) = q(x)(1 + O(|x|^2)), the degree-four expansion U_eff(Mu) = Q(u) + O(||u||^6), and the comparison inequality for U(x + y(x) + Y); those are proved in the manuscript.",
-      "statement_digest": "332f297a0003824a6e4d8c62e216e785578287014f46662278ff93bd94f2660e",
+      "statement_digest": "b28420616b0152880bd8aa9a2b4d28f07edc1c5d78067489ce63d9efd5b8d3d3",
       "terminal_digest": "bcc9ed1c6e0149398bf8de7e04dc7f0042dad7d3995c866f7445df272926ecbc"
     },
     {
@@ -129,17 +139,17 @@
       "hypotheses": "V is a fixed smooth real function on T^10/S^1 and eps -> 0+.",
       "conclusion": "Z_{eps,V} ~ K eps^{7/2} sum_{i=1}^6 e^{-V(s_i)}, mu_{eps,V} converges weakly to the weighted sum of point masses at the six binary states, conditional rescaled vertex coordinates converge in law to the product quartic-Gaussian law, and U/eps converges in law to Gamma(7/2, 1).",
       "cautions": "Absent from Lean. Proved analytically in the manuscript from thm:graph and lem:comparison via dominated convergence.",
-      "statement_digest": "ea2b20ee81fb9f2ab93dda9846c812fdc867a82ab75dc6b74db4290aa620037a"
+      "statement_digest": "547f77297f1330b50eb1cc745b8ab02a9e6470f0ca3a6edb647edc31ca34b7a7"
     },
     {
       "manuscript_label": "thm:cap",
       "coverage": "absent",
       "declarations": [],
-      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed boundary values a in R^6 on any family of plateau sets P_i^delta (conditions (P1)-(P2); balls A_i^delta and the sheared cylinders of Section 8 qualify) around the six binary vertices, and the truncated and full arc conductances g_{e,delta,V} and g_{e,V}.",
-      "hypotheses": "0 < delta <= delta_1 fixed, P^delta a family of plateau sets, V smooth, and a in R^6.",
+      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed boundary values a in R^6 on the closed balls A_i^delta around the six binary vertices, and the truncated and full arc conductances g_{e,delta,V} and g_{e,V}.",
+      "hypotheses": "0 < delta <= delta_1 fixed (Section 5), V smooth, and a in R^6.",
       "conclusion": "lim_{eps -> 0+} eps^{-5} C_{eps,V}^delta(a) = sum_{e=ij} g_{e,delta,V}(a_i - a_j)^2, the sequential limit delta -> 0+ replaces g_{e,delta,V} by g_{e,V}, and at V = 0 every full arc has exact conductance g = sqrt(30) pi^4 / 96.",
-      "cautions": "Absent from Lean. Proved analytically in the manuscript via upper test functions and weak H^1 compactness on disjoint tubular charts; the symbolic bundle ten-mode-metastability checks the closed-form evaluation of g.",
-      "statement_digest": "9a542cd12259228ef1f79f147da0740926af501bf133c84876e0627a56ea6bf4"
+      "cautions": "Absent from Lean. The capacity limit is the order-ten case (N = 9, d = 4, f = 5) of thm:general-cap, proved in Appendix A for all plateau sets (the balls are plateau sets); the symbolic bundle ten-mode-metastability checks the closed-form evaluation of g.",
+      "statement_digest": "fd8902bd68cf707a7814d6a174d58b6db1d020d55e608156d96fd16b2b868ae6"
     },
     {
       "manuscript_label": "thm:time",
@@ -160,10 +170,40 @@
       "coverage": "absent",
       "declarations": [],
       "objects": "A smooth nonnegative potential U on a compact flat N-torus whose zero set M is a finite graph of embedded geodesic arcs meeting at quartically singular vertices of common kernel dimension d > 2 and fast dimension f = N - d.",
-      "hypotheses": "Positive normal Hessian along every open arc, incident arcs occupying whole line germs L_i at each vertex, U_{eff,i}(x) = q_i(x) + O(|x|^5) with nonnegative homogeneous quartic q_i vanishing precisely on L_i whose spherical Hessian is positive definite on the tangent space of S^{d-1} at each zero direction, vertex balls of radius delta below the scale at which incident arcs are straight segments, and smooth perturbation V.",
-      "conclusion": "Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), total mass Z_{eps,V} ~ eps^{f/2+d/4} sum_i m_i e^{-V(i)}, capacity (for every family of plateau sets) scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}.",
-      "cautions": "Absent from Lean. Proved analytically in the manuscript by generalizing lem:comparison, thm:mass, thm:cap, and thm:time.",
-      "statement_digest": "1e4f685e9c0a21f3e20ead66f4f1f90314a01a2a6f454711a4da450ae292ce63"
+      "hypotheses": "Positive normal Hessian along every open arc, incident arcs occupying whole line germs L_i at each vertex, U_{eff,i}(x) = q_i(x) + O(|x|^5) with nonnegative homogeneous quartic q_i vanishing precisely on L_i whose spherical Hessian is positive definite on the tangent space of S^{d-1} at each zero direction, a radius delta_1 at most a quarter of the least arc length and of the least distance between distinct vertices, less than half the injectivity radius, below the scale at which incident arcs are straight segments, vertex balls A_i^delta for 0 < delta <= delta_1, and smooth perturbation V.",
+      "conclusion": "(1) Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), total mass Z_{eps,V} ~ eps^{f/2+d/4} sum_i m_i e^{-V(i)}; (2) capacity (for every family of plateau sets) scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}; (3) for 0 < delta <= delta_0, at timescale eps^{-(d+2)/4}: L^2(mu_{eps,V}) resolvent convergence to (lambda - Q)^{-1} v lifted by iota_delta, semigroup convergence, and convergence of all finite-dimensional distributions of the stationary valley-index process to the stationary chain Q; (4) the same finite-dimensional convergence for the start from mu_{eps,V} conditioned on one cylinder (chain started at that vertex) and for starting densities uniformly integrable relative to it.",
+      "cautions": "Absent from Lean. Merged mechanism theorem (formerly thm:general, thm:general-markov and cor:conditioned-start). Items 1-2 are lem:static (with the capacity limit from thm:general-cap); items 3-4 are proved at the end of Appendix A from thm:poincare and the Appendix A lemmas. No path-space, holding-time, rate or eigenvalue statement.",
+      "statement_digest": "7e4ad2aa79acbb0abe90a17209874deb5ada4a0a7e6006f0eb9cea326f99281b"
+    },
+    {
+      "manuscript_label": "lem:static",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "A vertex of the quartic junction graph of thm:general: the effective potential U_eff, the quartic q, the zero set near the vertex; vertex masses, total mass, capacities and capacitary hitting times.",
+      "hypotheses": "Hypotheses of thm:general.",
+      "conclusion": "There are r_1, C' > 0 with |U_eff - q| <= C'|x| q for |x| <= r_1, and M is the star of incident segments near each vertex; items 1 and 2 of thm:general hold (mass law and Gamma(f/2 + d/4) energy law; capacity limit and capacitary hitting time on the timescale eps^{-(d+2)/4}).",
+      "cautions": "Absent from Lean. Proof of items 1-2 of thm:general (Steps 1-5), placed first in Appendix A so that thm:poincare and the Appendix A lemmas depend on it rather than on thm:general; uses thm:general-cap for the capacity limit and the capacitary identity (Bovier) for the hitting time.",
+      "statement_digest": "d1f0c374a613c3dd99ac732f2d1844818e8bddf8c51bbfa5d18edc694ac15820"
+    },
+    {
+      "manuscript_label": "lem:ten-check",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The order-ten energy U = E + 15 on the flat torus T^10/S^1, its six binary vertices and thirty arcs, the fast Hessian, and the radius delta_1 of Section 5.",
+      "hypotheses": "None beyond the order-ten conference matrix.",
+      "conclusion": "U satisfies the hypotheses of thm:general with N = 9, d = 4, f = 5: flat compact torus, zero set the doubled-K_6 graph of geodesic arcs joining distinct vertices, positive normal Hessian on open arcs, hypotheses (a) and (b) with q vanishing on the five incident lines and spherical Hessian 100 I; H_{f,i} = 6 I_5, m_i = K; delta_1 of Section 5 meets the conditions of thm:general.",
+      "cautions": "Absent from Lean (thm:graph, which it uses, is complete in Lean). Hypothesis check only; collects thm:graph, thm:bridge, eq:quartic and lem:comparison.",
+      "statement_digest": "162aa2a5904c936a9954107553fbed908bb027eac25b9c6342fa50f98896d3fa"
+    },
+    {
+      "manuscript_label": "prop:three-torus",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Flat torus (R/2piZ)^3, U(x) = sum_{i<j} sin^2 x_i sin^2 x_j, V = 0; zero set = cube graph on {0,pi}^3 with doubled edges; junction quartic q = x1^2x2^2 + x1^2x3^2 + x2^2x3^2; cube Laplacian Delta.",
+      "hypotheses": "None beyond the stated U and V = 0 (the hypotheses of thm:general are verified in the proof with N = d = 3, f = 0).",
+      "conclusion": "Z_{eps,0} ~ 4 Gamma(1/4)^3 eps^{3/4}, Gibbs limit uniform on the eight vertices, U/eps => Gamma(3/4,1); full-arc conductance 2 and eps^{5/4} E tau_B -> limit tending to Gamma(1/4)^3/24 as delta -> 0; valley-index chain on timescale eps^{-5/4} with generator Q = 8 Gamma(1/4)^{-3} Delta, nonzero rates 16, 32, 48 times Gamma(1/4)^{-3} (multiplicities 3, 3, 1).",
+      "cautions": "Absent from Lean. Illustrative instance of thm:general (items 1-3); the mass m_i = Gamma(1/4)^3/2 is computed in closed form in the proof. Same modes of convergence as thm:general (no path-space statement).",
+      "statement_digest": "6be72f13d2566ebb7fe4b811eaf59ff461136d2595f6310908bed688c2ea0c28"
     },
     {
       "manuscript_label": "thm:poincare",
@@ -189,8 +229,8 @@
       "objects": "The six-state generator (Q a)_i = (1/m_i) sum_j c_ij (a_j - a_i) on R^6 (chainGenerator) with weights m and conductances c; the resolvent map a -> lambda a - Q a; at V = 0 the weights K, conductances 2g between distinct states, and the explicit semigroup (P_t a)_i = mean(a) + e^{-12 g t/K}(a_i - mean(a)).",
       "hypotheses": "m_i nonzero (positive for invertibility), c symmetric (nonnegative for invertibility), lambda > 0.",
       "conclusion": "sum_i m_i b_i (Q a)_i = -(1/2) sum_ij c_ij (a_j - a_i)(b_j - b_i); Q self-adjoint in L^2(m); sum_i m_i (Q a)_i = 0 (pi proportional to m is invariant); lambda - Q is bijective on R^6; at V = 0, P_0 = I and d/dt P_t = Q P_t, and sum_i (1/6)(P_t e_i)_i = 1/6 + (5/6) e^{-12 g t/K}.",
-      "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
-      "statement_digest": "a4d31b645e326a1284d6b33c4b8b9b94c79abf275644062732db397b50bd3a42",
+      "cautions": "Fragment. Lean proves facts about the limit chain only: its reversibility and invariant law, the well-definedness of a = (lambda - Q)^{-1} g, and at V = 0 its semigroup and the stationary autocorrelation stated after the theorem. Not formalized: the diffusion, the conditioned start, the resolvent convergence eq:resolvent in L^2(mu_{eps,V}), the Stone-Weierstrass and spectral-theorem passage to semigroups, the finite-dimensional distribution limit, and the identification of the explicit P_t with e^{tQ} (uniqueness for the linear Kolmogorov equation).",
+      "statement_digest": "5f9e4501e671358f28f791e563b695439bc4c6348c183054483ae03661161d8d",
       "terminal_digest": "ab84f4520514a301588c635a3986432fa817c081024c88078b028de08c2d6078"
     },
     {
@@ -223,6 +263,16 @@
       "cautions": "Fragment. Not formalized: the projective scheme, its zero-dimensionality and Bezout degree 252, the boundary scheme lengths, the 40 three-phase and 120 quartic points, reducedness, the deduction from the finite block facts to the boundary classification, criticality and Morse indices, global minimality of -6, the saddle energies -sqrt(13 + 16 sqrt 2), the invariance of the two-torus and the trapping argument, and the identification of the Lean adjacency with the descending saddle connections (the minima list is generated as the orbit of the representative minimum under the signed automorphisms of C_6; the group action is not formalized). The 20 phase vectors and the isomorphism are witness data from lean/verification/generate_dodecahedron_data.py; every property stated is kernel-checked.",
       "statement_digest": "8de3a0b9749e66d8437afa6c1ce9f643cce1138c075fa4d42aa39e8d3d5e86ff",
       "terminal_digest": "6e677117d955ef535522931485bb742008837186759c0b514c7b7a713c695796"
+    },
+    {
+      "manuscript_label": "prop:six-arrhenius",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "Order-six quotient torus T^6/S^1, generator L_{eps,0} with U = E + 6, Hessians H_m, H_s, dodecahedral graph G on the 20 minima with Laplacian Delta_G = 3I - A_G and eigenvalues mu_k; Michel's interaction matrix Upsilon.",
+      "hypotheses": "The landscape of thm:six-census (Morse, 20 global minima, 30 index-one saddles at one level forming G); V = 0.",
+      "conclusion": "-L_{eps,0} has exactly 20 eigenvalues in [0, eps_0]; lambda_0 = 0 and lambda_k = varkappa mu_k e^{-DeltaE/eps}(1 + O(eps)), varkappa = |lambda_-(H_s)|/(2 pi) sqrt(det H_m/|det H_s|); lambda_1 ~ (3 - sqrt 5) varkappa e^{-DeltaE/eps}, a triple eigenvalue to leading order.",
+      "cautions": "Absent from Lean. Imports Michel 2019 (Thm 7.1 with Thms 2.8, 5.8) through the registry key Michel:witten-laplacian; the root column is retained (type II class), so Upsilon^* Upsilon is varkappa times the full graph Laplacian, not the grounded one.",
+      "statement_digest": "5e0fbcb06a0cd3ddc9e46044c0e9060f371cfd434f667daf828e009e2574bc14"
     },
     {
       "manuscript_label": "lem:neumann",
@@ -309,60 +359,50 @@
       "coverage": "absent",
       "declarations": [],
       "objects": "Rescaled tube functions F_n(s, Yhat) = psi_n(s, sqrt(eps_n) Yhat) on each arc.",
-      "hypotheses": "eps_n -> 0, uniform L^infty bound Lambda_infty and energy bound eps_n^{-5} D(psi_n) <= Lambda_D.",
-      "conclusion": "Along a subsequence, F_n converges weakly in H^1 on every bounded transverse cylinder to a function F_e(s) of arc length alone.",
-      "cautions": "General d > 2. Absent from Lean.",
-      "statement_digest": "7b993f72e5abc704ad851b8dadc4333ae11698c9f3f88142a7686e594bc202d6"
+      "hypotheses": "0 < delta <= delta_1; eps_n -> 0, uniform L^infty bound Lambda_infty and energy bound eps_n^{-(N+1)/2} D(psi_n) <= Lambda_D.",
+      "conclusion": "Along a subsequence, F_n converges weakly in H^1 on every bounded transverse cylinder to a continuous function F_e(s) of arc length alone, |F_e| <= Lambda_infty, and sum_e int w_e e^{-V} |F_e'|^2 ds <= liminf eps_n^{-(N+1)/2} D(psi_n) <= Lambda_D (summed over arcs).",
+      "cautions": "Uses only the arcs (disjoint embedded tubes), not the junction hypotheses. Absent from Lean.",
+      "statement_digest": "78ee424997924d83e5c64a87e41a0dd166ca5cbc970b56a090e9e8978cf4b90a"
+    },
+    {
+      "manuscript_label": "thm:general-cap",
+      "coverage": "absent",
+      "declarations": [],
+      "objects": "The unnormalized Dirichlet-form capacity C_{eps,V}^delta(a) for prescribed values a in R^I on any family of plateau sets P_i^delta (conditions (P1)-(P2)) around the vertices of the graph of thm:general, and the truncated arc conductances g_{e,delta,V}.",
+      "hypotheses": "Hypotheses of thm:general on a compact flat N-torus; 0 < delta <= delta_1 with delta_1 as fixed in thm:general; V smooth; a in R^I.",
+      "conclusion": "lim_{eps -> 0+} eps^{-(N+1)/2} C_{eps,V}^delta(a) = sum_{e=ij} g_{e,delta,V}(a_i - a_j)^2.",
+      "cautions": "Absent from Lean. The single proof of the capacity limit: thm:cap (order ten, N = 9) and lem:general-cyl(iii) (junction cylinders) are its special cases. Upper bound by an explicit Lipschitz test function built from the one-dimensional harmonic profiles on disjoint tubes; lower bound by the summed tube compactness of lem:tube-limit and Cauchy-Schwarz. Uses the junction hypotheses only to show that distinct arcs meet only at common endpoints.",
+      "statement_digest": "3ea66b694a8ba3061b94a7039d1024f0ffe0ee28495a3f1160c2c6ef683a4425"
     },
     {
       "manuscript_label": "lem:trace",
       "coverage": "absent",
       "declarations": [],
       "objects": "Slice averages at radius delta and tube limits F_e.",
-      "hypotheses": "Setting and subsequence of lem:tube-limit.",
+      "hypotheses": "Setting and subsequence of lem:tube-limit; 0 < delta <= delta_0 and eps_n <= c_0 delta^4.",
       "conclusion": "lim_n bar psi_{n,e}(delta) = F_e(delta) for every arc e (horn-to-tube trace matching), handling the curved slice and the chart change by volume averages.",
       "cautions": "General d > 2. Absent from Lean.",
-      "statement_digest": "4116f0b0573ae4a76b7c3c077a4ee8d6e2bc9bd71bcaa7f2f727779482e2acf2"
+      "statement_digest": "9f30795628f0cf84d17a956fafd85bdaef2249b9c9fd85f3ab1bf97e39b0e3f3"
     },
     {
       "manuscript_label": "lem:profile",
       "coverage": "absent",
       "declarations": [],
-      "objects": "One-dimensional capacity-minimizing profile phi_{e,eta} on each arc, extended to the torus; minimizer phi_eps with boundary values b on the valleys.",
-      "hypotheses": "b in R^6, 0 < eta < delta/4.",
+      "objects": "One-dimensional capacity-minimizing profiles phi_{e,eta} and the Lipschitz test function tilde phi_eta constructed in the proof of thm:general-cap for the junction cylinders; the minimizer phi_eps with boundary values b on the cylinders.",
+      "hypotheses": "Hypotheses of thm:general; 0 < delta <= delta_0; b in R^I, 0 < eta < delta/4.",
       "conclusion": "Constant-flux profile realizing the conductance; Dirichlet-principle identity D(phi_eps - tilde phi_eta) = D(tilde phi_eta) - D(phi_eps) with vanishing scaled limit as eta -> 0, and the limit of the scaled Dirichlet pairing with f in terms of g_{e,delta,V} and tube limits.",
-      "cautions": "General d > 2; uses thm:cap on the sheared cylinders. Absent from Lean.",
-      "statement_digest": "cd9da51e56cf41b766f2d5eba3250a65d4862a6e0d1254c72a97b3078c0f7300"
-    },
-    {
-      "manuscript_label": "thm:general-markov",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "Finite quartic-junction graph M of thm:general on a compact flat N-torus with vertex set I, sheared junction cylinders, valley index iota_delta, chain generator Q with masses m_i e^{-V(i)} and full-arc conductances g_{e,V}.",
-      "hypotheses": "Hypotheses of thm:general (common d > 2, f = N - d, (a), (b), positive normal Hessian on open arcs, edges between distinct vertices), V smooth, 0 < delta <= delta_0, lambda > 0.",
-      "conclusion": "At timescale eps^{-(d+2)/4} and every fixed delta: L^2(mu_{eps,V}) resolvent convergence to (lambda - Q)^{-1} v lifted by iota_delta, semigroup convergence, and convergence of all finite-dimensional distributions of the stationary valley-index process to the stationary chain Q.",
-      "cautions": "Absent from Lean. No path-space, holding-time, rate or eigenvalue statement. Specializes to thm:markov at d = 4, f = 5, N = 9.",
-      "statement_digest": "c2bbd65ea11e3775c31d33bd5de9a34752837fbd295dc36c086ec4216beeeafa"
-    },
-    {
-      "manuscript_label": "cor:conditioned-start",
-      "coverage": "absent",
-      "declarations": [],
-      "objects": "Quartic-junction graph of thm:general-markov, vertex i, sheared junction cylinder A_i^delta, the diffusion with generator L_{eps,V} started from mu_{eps,V} conditioned on A_i^delta, valley index iota_delta, chain generator Q.",
-      "hypotheses": "Hypotheses of thm:general-markov; fixed 0 < delta <= delta_0 and vertex i.",
-      "conclusion": "Finite-dimensional distributions of iota_delta(X_{eps^{-(d+2)/4} t}) under the conditioned start converge to those of the chain with generator Q started at i; the same holds for initial laws on A_i^delta whose densities relative to the conditioned law are uniformly integrable as eps -> 0.",
-      "cautions": "Absent from Lean. Follows from thm:general-markov (iii) at t_1 = 0 divided by mu(A_i^delta) -> pi_i > 0; the uniformly integrable extension uses the L^2(mu) convergence of the bounded functions W_1 of Step 8. The start is a law with controlled density relative to the conditioned stationary law, not a point; no path-space or holding-time statement.",
-      "statement_digest": "35660acbf60f2350b9b13a9d30723828462946e8b75760f5b0faf74ac0d3dad3"
+      "cautions": "General d > 2. The test function and the limit of its scaled energy come from the proof of thm:general-cap; the capacity limit of phi_eps is lem:general-cyl(iii). Absent from Lean.",
+      "statement_digest": "4adb432d36f98ff8820d11199491898be93bc4b4a327d029a20168ac0d8d64d3"
     },
     {
       "manuscript_label": "lem:general-cyl",
       "coverage": "absent",
       "declarations": [],
       "objects": "Sheared junction cylinders around the vertices of the graph of thm:general.",
-      "hypotheses": "Hypotheses of thm:general; delta_f small enough that the cylinders are pairwise disjoint; 0 < delta <= delta_0.",
+      "hypotheses": "Hypotheses of thm:general; delta_0, delta_f chosen as in the choice of constants of Appendix A (which makes the cylinders pairwise disjoint); 0 < delta <= delta_0.",
       "conclusion": "(i) cylinders are plateau sets (P1)-(P2); (ii) cylinder and total masses scale as eps^{f/2+d/4} with limits m_i e^{-V(i)} and Z_0; (iii) capacity limit eps^{-(N+1)/2} C -> sum g_{e,delta,V}(b_i - b_j)^2; (iv) conductance bounds and g_{e,delta,V} - g_{e,V} = O(delta^d).",
-      "cautions": "Absent from Lean. Item (iii) transfers the plateau-set proof of thm:cap with N - 1 transverse coordinates by reference.",
-      "statement_digest": "2c427b7b83ae444d64610d7113d1eaaa2c8395af97f34ca21d0b7bc7fc1d5919"
+      "cautions": "Absent from Lean. Item (iii) is thm:general-cap applied to the cylinders, which are plateau sets by item (i).",
+      "statement_digest": "2624e144943553daa93bd2c742bc7b85bf8b224860917860d8966af39a091797"
     }
   ],
   "machinery": [

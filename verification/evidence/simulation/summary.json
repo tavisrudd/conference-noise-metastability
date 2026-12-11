@@ -11,6 +11,7 @@
    "mean_residence_u": 2.514862,
    "mean_residence_u_se": 0.045112,
    "outside_fraction": 0.224442,
+   "outside_fraction_se": 0.000827,
    "crossing_7_12": 1.4857,
    "conditioned_agreement_u1": 0.69809
   },
@@ -20,6 +21,7 @@
    "mean_residence_u": 2.483539,
    "mean_residence_u_se": 0.045251,
    "outside_fraction": 0.156364,
+   "outside_fraction_se": 0.000671,
    "crossing_7_12": 1.4707,
    "conditioned_agreement_u1": 0.692609
   },
@@ -29,6 +31,7 @@
    "mean_residence_u": 2.399246,
    "mean_residence_u_se": 0.042481,
    "outside_fraction": 0.110894,
+   "outside_fraction_se": 0.000783,
    "crossing_7_12": 1.4058,
    "conditioned_agreement_u1": 0.680202
   },
@@ -38,6 +41,7 @@
    "mean_residence_u": 2.387333,
    "mean_residence_u_se": 0.042357,
    "outside_fraction": 0.079075,
+   "outside_fraction_se": 0.000625,
    "crossing_7_12": 1.3832,
    "conditioned_agreement_u1": 0.675169
   },
@@ -47,6 +51,7 @@
    "mean_residence_u": 2.306826,
    "mean_residence_u_se": 0.040204,
    "outside_fraction": 0.057036,
+   "outside_fraction_se": 0.000439,
    "crossing_7_12": 1.3314,
    "conditioned_agreement_u1": 0.664812
   },
@@ -56,6 +61,7 @@
    "mean_residence_u": 2.303183,
    "mean_residence_u_se": 0.040901,
    "outside_fraction": 0.040253,
+   "outside_fraction_se": 0.000482,
    "crossing_7_12": 1.3452,
    "conditioned_agreement_u1": 0.664961
   }
