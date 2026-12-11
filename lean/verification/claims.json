@@ -108,7 +108,7 @@
       "hypotheses": "a, b : Fin 6 with a != b (all thirty ordered pairs); c ranges over an arbitrary commutative ring, tau over the reals.",
       "conclusion": "|S| = 4; W_0 W_1 + W_1 W_0 = 0; W_0^2 + W_1^2 = 9 I; W_1 = W_1^T; W_1^3 = 8 W_1 and G^2 = 8 G; tr G = 48 and the trace of G over S is 24; W(c)^2 = 9 I - (1 - c^2) G; and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G.",
       "cautions": "Fragment: order-ten instance of the algebraic core only. For every ordered pair a != b of the six binary +3 eigenvectors of the order-ten conference matrix, Lean proves (kernel decide) |S| = 4, W_0 W_1 + W_1 W_0 = 0, W_0^2 + W_1^2 = 9 I, W_1 symmetric, W_1^3 = 8 W_1, tr G = 48 and tr_S G = 24 for G = W_1^2 = diag(R R^T, R^T R), and (Mathlib) W(c)^2 = 9 I - (1 - c^2) G over every commutative ring and W(cos 2 tau)^2 = 9 I - sin^2(2 tau) G over the reals, with G^2 = 8 G. Not formalized: the Hessian of E and its identification with 3 I - W(cos 2 tau) after switching; the deduction k = 3, h_j = 8/9 from G^2 = 8 G and the traces; the eigenvalue formula 3(1 +/- sqrt(1 - (8/9) sin^2(2 tau))) with multiplicities. The statement is proved in the manuscript via Halmos two-projection block reduction; the extension to general conference matrices is a one-sentence remark after it, not a statement of this paper.",
-      "statement_digest": "0c5fac029e0480a36cbedf6d5dcea628c9b3aae9df896d4d694730f763244014",
+      "statement_digest": "4125ea36d19370fb0107e7d1bbf071fc42f2e4534e2914d09033908d6042bc86",
       "terminal_digest": "7e94daeb761c3423ce982b87456d4dba53c79291510087a8b474ce293f033c6b"
     },
     {
@@ -173,7 +173,7 @@
       "hypotheses": "Positive normal Hessian along every open arc, incident arcs occupying whole line germs L_i at each vertex, U_{eff,i}(x) = q_i(x) + O(|x|^5) with nonnegative homogeneous quartic q_i vanishing precisely on L_i whose spherical Hessian is positive definite on the tangent space of S^{d-1} at each zero direction, a radius delta_1 at most a quarter of the least arc length and of the least distance between distinct vertices, less than half the injectivity radius, below the scale at which incident arcs are straight segments, vertex balls A_i^delta for 0 < delta <= delta_1, and smooth perturbation V.",
       "conclusion": "(1) Vertex mass scales as eps^{f/2 + d/4} m_i e^{-V(i)} with U/eps -> Gamma(f/2 + d/4, 1), total mass Z_{eps,V} ~ eps^{f/2+d/4} sum_i m_i e^{-V(i)}; (2) capacity (for every family of plateau sets) scales as eps^{(N+1)/2} to the graph electrical network, and capacitary mean hitting times scale as eps^{-(d+2)/4}; (3) for 0 < delta <= delta_0, at timescale eps^{-(d+2)/4}: L^2(mu_{eps,V}) resolvent convergence to (lambda - Q)^{-1} v lifted by iota_delta, semigroup convergence, and convergence of all finite-dimensional distributions of the stationary valley-index process to the stationary chain Q; (4) the same finite-dimensional convergence for the start from mu_{eps,V} conditioned on one cylinder (chain started at that vertex) and for starting densities uniformly integrable relative to it.",
       "cautions": "Absent from Lean. Merged mechanism theorem (formerly thm:general, thm:general-markov and cor:conditioned-start). Items 1-2 are lem:static (with the capacity limit from thm:general-cap); items 3-4 are proved at the end of Appendix A from thm:poincare and the Appendix A lemmas. No path-space, holding-time, rate or eigenvalue statement.",
-      "statement_digest": "7e4ad2aa79acbb0abe90a17209874deb5ada4a0a7e6006f0eb9cea326f99281b"
+      "statement_digest": "c475b9379edf47d3d6b081075ca9acdfc062463c247d98c2eb423b0f83271b7a"
     },
     {
       "manuscript_label": "lem:static",
@@ -191,9 +191,9 @@
       "declarations": [],
       "objects": "The order-ten energy U = E + 15 on the flat torus T^10/S^1, its six binary vertices and thirty arcs, the fast Hessian, and the radius delta_1 of Section 5.",
       "hypotheses": "None beyond the order-ten conference matrix.",
-      "conclusion": "U satisfies the hypotheses of thm:general with N = 9, d = 4, f = 5: flat compact torus, zero set the doubled-K_6 graph of geodesic arcs joining distinct vertices, positive normal Hessian on open arcs, hypotheses (a) and (b) with q vanishing on the five incident lines and spherical Hessian 100 I; H_{f,i} = 6 I_5, m_i = K; delta_1 of Section 5 meets the conditions of thm:general.",
+      "conclusion": "U satisfies the hypotheses of thm:general with N = 9, d = 4, f = 5: flat compact torus, zero set the doubled-K_6 graph of geodesic arcs joining distinct vertices, positive normal Hessian on open arcs, hypotheses (a) and (b) with q vanishing on the five incident lines and spherical Hessian 100 I; H_{f,i} = 6 I_5, m_i = K. The radius delta_1 of Section 5 is the one thm:general adopts, so no separate check is needed.",
       "cautions": "Absent from Lean (thm:graph, which it uses, is complete in Lean). Hypothesis check only; collects thm:graph, thm:bridge, eq:quartic and lem:comparison.",
-      "statement_digest": "162aa2a5904c936a9954107553fbed908bb027eac25b9c6342fa50f98896d3fa"
+      "statement_digest": "476997a98b5097c74ad5491cc99986a242ed586bb23793d04f59675ecc8ed3a8"
     },
     {
       "manuscript_label": "prop:three-torus",
@@ -213,7 +213,7 @@
       "hypotheses": "Hypotheses of thm:general (in particular d > 2), with delta in (0, delta_0] and eps in (0, c_0 delta^4].",
       "conclusion": "Var_{mu_i^{eps,delta}}(f) <= C (delta^2 / eps) D_{eps,V}(f; A_tilde_i^delta) / Z_i^{eps,delta} for all f in H^1(A_tilde_i^delta), giving local Neumann spectral gap at least c eps / delta^2.",
       "cautions": "Absent from Lean. Proved analytically in the manuscript via fast-variable Bakry--Emery conditioning, core/horn/off-horn decomposition, 1D Muckenhoupt Hardy inequalities, and overlap gluing.",
-      "statement_digest": "8a792346a4df440ee2f6bb2e3945129f150d5f669ea067516a5df14524da8488"
+      "statement_digest": "991bd7bdc4539d76e31830733035973d8d3e2778a4ad051fdeb16ec0b9ca67ff"
     },
     {
       "manuscript_label": "thm:markov",
