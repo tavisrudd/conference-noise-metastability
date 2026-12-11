@@ -65,7 +65,7 @@ By the rectangle lemma every ground state is, up to a common phase, such a combi
 Along an arc the oscillators move together at constant energy; page~5 shows one hop.
 
 \end{minipage}
-\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, manuscript v0.16.0, companion v0.16.2,\newline doi:10.5281/zenodo.24986561. Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.\hfill 1 / 5}\newpage
+\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, manuscript and companion v0.17.1,\newline doi:10.5281/zenodo.24986561. Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.\hfill 1 / 5}\newpage
 \heading{02 / LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
 \begin{minipage}[t]{.49\linewidth}
 \kicker[exact rates; scaling]{On a regular arc: a thin tube}
@@ -131,7 +131,7 @@ The shaded region $q\le1$ bulges at the junction and thins along the line, but i
 \node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\varepsilon^{4/4}=\varepsilon^{7/2}$};
 \end{tikzpicture}
 \end{center}
-Along an arc the noise explores eight narrow directions: weight of order $\varepsilon^4$ per piece of arc. A junction carries weight $K\varepsilon^{7/2}$, provided the quartic integral below is finite:
+Along an arc the noise explores eight narrow directions: weight of order $\varepsilon^4$ per piece of arc. A junction carries weight $m_\star\varepsilon^{7/2}$, provided the quartic integral below is finite:
 \[
 \frac{\text{regular-arc mass}}{\text{junction mass}}
 =O(\sqrt\varepsilon)\longrightarrow0.
@@ -157,11 +157,11 @@ Doubling the radius halves each width, so the cross-section shrinks by $2^{-3}$,
 \]
 Here the four soft directions matter: in the slice of page 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{1/4}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
 \[
- K=\left(\frac\pi3\right)^{5/2}\int_{\mathbb R^4}e^{-q(X)}\,dX.
+ m_\star=\left(\frac\pi3\right)^{5/2}\int_{\mathbb R^4}e^{-q(X)}\,dX.
 \]
 The six junctions are equivalent by symmetry, and the ground-state classification of page 1 is exhaustive.
 \end{minipage}
-\result{\large $\displaystyle Z_\varepsilon\sim6K\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}
+\result{\large $\displaystyle Z_\varepsilon\sim6m_\star\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}
 \footer{3}\newpage
 \heading{04 / TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
 \begin{minipage}[t]{.49\linewidth}
@@ -218,11 +218,11 @@ An exact ground-state path between two binary states: rows 1 and 2 turn half a t
 \kicker[from the paper]{Divide stored mass by escape conductance}
 \begin{center}
 \begin{tikzpicture}[>=Latex]
-\fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$K$};
+\fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$m_\star$};
 \foreach \a in {-30,-15,0,15,30} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
 \foreach \a in {150,165,180,195,210} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
 \node[font=\small,below] at (0,-.86){10 escape arcs from each vertex};
-\end{tikzpicture}\qquad$\displaystyle\frac{K\varepsilon^{7/2}}{10g\varepsilon^5}=\boxed{\frac{K}{10g}\,\varepsilon^{-3/2}}$
+\end{tikzpicture}\qquad$\displaystyle\frac{m_\star\varepsilon^{7/2}}{10g\varepsilon^5}=\boxed{\frac{m_\star}{10g}\,\varepsilon^{-3/2}}$
 \end{center}
 With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is, as $\varepsilon\to0$, the mean first-passage time from the capacitary start (Theorem~6.1).
 \end{minipage}\hfill
@@ -248,6 +248,6 @@ Second, valley averages must match the arc profile at the mouth. At a junction t
 \end{center}
 By the weighted Cauchy--Schwarz inequality of page~4, the squared change of the slice averages along the horn is at most the scaled Dirichlet energy, which stays bounded, times this resistance: the averages move by $O(\delta^2)$ between the core and the mouth. A separate step, the local Poincar\'e inequality again, identifies the core average with the valley mean; comparing two radii $\delta$ then removes the $O(\delta^2)$ error.
 \end{minipage}
-\result{\bfseries Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/K$ between each pair.}
-\vfill{\small\color{gray}A visual guide to the proof in \emph{Noise Chooses Six States} (manuscript v0.16.0, companion v0.16.2); full proofs are in the paper.\hfill 5 / 5}
+\result{\bfseries Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/m_\star$ between each pair.}
+\vfill{\small\color{gray}A visual guide to the proof in \emph{Noise Chooses Six States} (manuscript and companion v0.17.1); full proofs are in the paper.\hfill 5 / 5}
 \end{document}
