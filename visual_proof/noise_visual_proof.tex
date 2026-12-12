@@ -34,8 +34,10 @@
  \quietrule\vspace{10pt}
  {\centering\sizeat{13}{16}\bfseries #1\par}
  \vspace{15pt}\footer{#2}\end{minipage}\par}
-\newcommand{\kicker}[2][]{\par\vspace{5pt}
- {\sizeat{16}{18}#2\par}\captionline{#1}\vspace{5pt}}
+\newcommand{\argumentlabel}[1]{\mbox{\color{secondary}\sizeat{9.5}{11.5}\itshape #1}}
+\newcommand{\kicker}[2]{\par\vspace{5pt}
+ \noindent\hbox to \linewidth{\sizeat{16}{18}#1\hskip 6pt\hfil\argumentlabel{#2}}\par
+ \vspace{5pt}}
 \newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}
  \sizeat{10.5}{12.6}\raggedright\setlength{\parskip}{3pt}
  \setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
@@ -72,14 +74,13 @@
 \begin{drawing}
 \groundgraph{2.45}
 \end{drawing}
-\captionline{Six binary states are the vertices. Each pair is joined by two arcs of constant energy, highlighted for $\mathsf{s}_1$ and $\mathsf{s}_2$.}
+\captionline{\argumentlabel{illustration} The six binary states are the vertices. Crossings are schematic. Each pair is joined by two arcs of constant energy, highlighted for $\mathsf{s}_1$ and $\mathsf{s}_2$.}
 \end{minipage}
 \par\vfill
-\captionline{Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.}
 \quietrule\vspace{10pt}\footer{A visual guide in five plates}
 \heading{1}{EXACT GEOMETRY}{A flat energy landscape becomes a graph}{No energy barrier separates the ground states, yet weak noise picks out six and switches among them on the timescale $\varepsilon^{-3/2}$.}
 \begin{panel}\setlength{\drawinggap}{2pt}
-\kicker[exact]{The ten oscillators}
+\kicker{The ten oscillators}{exact example}
 \begin{drawing}
 \begin{tikzpicture}[x=1cm,y=.89cm,>=Latex]
 \foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\coordinate (g\i\j) at (.87*\j,2-.87*\i);}}
@@ -95,7 +96,7 @@ The coupling matrix satisfies $C^2=9I$, and with phasors $z_j=e^{i\theta_j}$ the
  U=15-\tfrac12z^*Cz=3\|P_-z\|^2,\qquad P_-=(I-C/3)/2.
 \]
 So a configuration is a ground state exactly when its phasors lie in the $+3$ eigenspace. There each grid phasor is a row term plus a column term, $f_{ij}=a_i+b_j$, and the apex is three times their mean.
-\kicker[exact]{The key rectangle lemma}
+\kicker{The key rectangle lemma}{local argument}
 \begin{drawing}
 \begin{tikzpicture}[scale=.76,>=Latex]
 \draw[secondary!55] (0,0) circle(1.12);\draw[cobalt,very thick] (-.87,-.705) rectangle(.87,.705);
@@ -109,11 +110,12 @@ Since $|a_i+b_j|^2=1$, when both lists vary mixed differences make the row and c
 
 \end{panel}\hfill
 \begin{panel}
-\kicker[exact]{Six sign states, every pair joined}
+\kicker{Six sign states, every pair joined}{local argument}
 Turning one row of the grid half a turn against the rest gives a binary state $r_i$; turning one column gives $c_j$. Oriented as $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, these are six phase-locked states in which every oscillator is in phase or in antiphase with the others.
 \begin{drawing}
 \groundgraph{1.12}
 \end{drawing}
+\captionline{\argumentlabel{illustration} The arcs cross only in the drawing. Only the six dots are junctions.}
 \[
  z(\tau)=\s_i\cos\tau+\mathrm i\s_j\sin\tau,
  \qquad |z_k(\tau)|=1.
@@ -124,7 +126,7 @@ Along an arc the oscillators move together at constant energy; plate~5 shows one
 \closing{6 junctions \quad 15 circles \quad 30 arcs}{1/5}
 \heading{2}{LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
 \begin{panel}
-\kicker[exact rates; scaling]{On a regular arc: a thin tube}
+\kicker{On a regular arc: a thin tube}{heuristic}
 \begin{drawing}
 \begin{tikzpicture}[x=.86cm,y=.73cm,>=Latex]
 \fill[pale] (-2,-.42) rectangle(2,.42);\draw[cobalt,thick] (-2,-.42)--(2,-.42) (-2,.42)--(2,.42);
@@ -137,16 +139,17 @@ Along an arc the oscillators move together at constant energy; plate~5 shows one
 \end{scope}
 \end{tikzpicture}
 \end{drawing}
+\captionline{\argumentlabel{illustration} The strip represents eight normal directions. The parabola shows one.}
 Inside an arc, eight restoring forces act across it. At a binary state three of them fade away, and the direction along the arc was never restoring:
 \[
 \underbrace{8}_{\text{quadratic normals}}+\underbrace{1}_{\text{tangent}}
 \quad\longrightarrow\quad
 \underbrace{5}_{\text{quadratic}}+\underbrace{4}_{\text{soft}}.
 \]
-This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{2/5}$.
+This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{1/4}$.
 \end{panel}\hfill
 \begin{panel}
-\kicker[exact]{At a junction: a quartic horn}
+\kicker{At a junction: a quartic horn}{local argument}
 In coordinates $x=Mu$ on the four soft directions ($\sum u_i=0$, with $M$ the edge--vertex incidence matrix of $K_5$), the effective energy in the soft directions, after minimizing over the five fast ones, begins at fourth order:
 \[
 q(x)=\frac{13(\sum u_i^2)^2-20\sum u_i^4}{8}.
@@ -171,7 +174,7 @@ The shaded region $q\le1$ bulges at the junction and thins along the line, but i
 \closing{The ground energy never changes. The amount of room around it does.}{2/5}
 \heading{3}{GIBBS MASS}{Count the room, not the ground states}{At low noise, probability goes where the fluctuations have room.}
 \begin{panel}
-\kicker[scaling heuristic]{The regular tube and the junction core}
+\kicker{The regular tube and the junction core}{heuristic}
 \begin{drawing}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
 \node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,2.65){Regular arc, fixed length};
@@ -182,8 +185,8 @@ The shaded region $q\le1$ bulges at the junction and thins along the line, but i
 \node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,.37){Junction core};
 \foreach \i in {0,...,4} {\fill[cobalt!80] (.51*\i,-.34) rectangle ++(.32,.32);}
 \foreach \i in {0,...,3} {\fill[ochre!85] (.92*\i,-1.22) rectangle ++(.58,.58);}
-\node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,-1.55){$5$ fast widths and $4$ soft widths};
-\node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\varepsilon^{5/5}=\varepsilon^{7/2}$};
+\node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,-1.55){$5$ fast widths of $\varepsilon^{1/2}$ and $4$ soft widths of $\varepsilon^{1/4}$};
+\node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\cdot\varepsilon^{4/4}=\varepsilon^{7/2}$};
 \end{tikzpicture}
 \end{drawing}
 Along an arc the noise explores eight narrow directions: weight of order $\varepsilon^4$ per piece of arc. A junction carries weight $m_\star\varepsilon^{7/2}$, provided the quartic integral below is finite:
@@ -194,7 +197,7 @@ Along an arc the noise explores eight narrow directions: weight of order $\varep
 The blocks count independent width factors; they are not rectangles in phase space.
 \end{panel}\hfill
 \begin{panel}
-\kicker[rigorous, local]{The missing step: the horns have finite volume}
+\kicker{The horns have finite volume}{local argument}
 Near each of the ten soft rays $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the distance to the ray, so the horn has width of order $1/r$ in each of its three transverse directions.
 \begin{drawing}
 \begin{tikzpicture}[x=.8cm,y=.65cm,>=Latex]
@@ -206,11 +209,12 @@ Near each of the ten soft rays $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the dis
 \node[align=center,font=\sizeat{10.5}{12.6}] at (3,1.52){One of ten rays;\ 3 transverse dimensions};
 \end{tikzpicture}
 \end{drawing}
+\captionline{\argumentlabel{illustration} The two curves sketch the decay of one of the three transverse widths.}
 Doubling the radius halves each width, so the cross-section shrinks by $2^{-3}$, while a shell twice as far out is only twice as long: its volume falls by $2^{-2}$. The horns have finite volume:
 \[
  \int_1^\infty r^{-3}\,dr<\infty.
 \]
-Here the four soft directions matter: in the slice of plate 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{2/5}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
+Here the four soft directions matter: in the slice of plate 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{1/4}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
 \[
  m_\star=\left(\frac\pi3\right)^{5/2}\int_{\mathbb R^4}e^{-q(X)}\,dX.
 \]
@@ -219,7 +223,7 @@ The six junctions are equivalent by symmetry, and the ground-state classificatio
 \closing{$\displaystyle Z_\varepsilon\sim6m_\star\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}{3/5}
 \heading{4}{TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
 \begin{panel}
-\kicker[exact]{The cut of the coupling matrix sets the width}
+\kicker{How the cut sets the width}{local argument}
 Along an arc the oscillators split $4+6$, and the cut of the coupling matrix between the two groups fixes the restoring rates: $RR^\top/9$ has eigenvalue $8/9$ three times, and the eight rates are $6,6$ and three pairs
 \[
  \lambda^\pm=3\left(1\pm\sqrt{1-\tfrac89\sin^2(2\tau)}\right).
@@ -246,7 +250,7 @@ The tube is widest near the junctions and narrowest mid-arc, and its resistance 
 \]
 \end{panel}\hfill
 \begin{panel}
-\kicker[rigorous, local]{Why resistances add}
+\kicker{Why resistances add}{local argument}
 \begin{drawing}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
 \draw[cobalt,line width=1.5pt] (-.2,.3)--(.3,.3);\draw[cobalt,line width=1.5pt] (3.7,.3)--(4.2,.3);
@@ -256,6 +260,7 @@ The tube is widest near the junctions and narrowest mid-arc, and its resistance 
 \node[below,font=\sizeat{10.5}{12.6}] at (2,-.12){Each infinitesimal resistance is $ds/w(s)$};
 \end{tikzpicture}
 \end{drawing}
+\captionline{\argumentlabel{illustration} The zigzags represent successive pieces of a continuous arc.}
 Hold the ends of an arc at voltages $a_i$ and $a_j$. For any profile $f$ between them, Cauchy--Schwarz gives
 \[
  (a_i-a_j)^2\le\left(\int w|f'|^2 ds\right)\left(\int\frac{ds}{w}\right).
@@ -265,7 +270,7 @@ with equality when $f'\propto1/w$. In the nine-dimensional landscape a voltage t
 \closing{The voltage drops fastest where the tube is narrowest.}{4/5}
 \heading{5}{SWITCHING}{Hops become a random walk}{The waiting time is the stored mass divided by the escape conductance.}
 \begin{panel}
-\kicker[exact]{One hop along an arc}
+\kicker{One hop along an arc}{exact example}
 An exact ground-state path between two binary states: rows 1 and 2 turn half a turn against the apex and row 3 at constant energy. A noisy trajectory does not follow such a path exactly.
 \begin{drawing}\begin{tikzpicture}[x=.77cm,y=.45cm,>=Latex]
 \foreach \t/\a/\b/\lab in {0/180/0/{(a) $\tau=0$},1/90/270/{(b) $\tau=\pi/4$},2/0/180/{(c) $\tau=\pi/2$}}{
@@ -277,7 +282,7 @@ An exact ground-state path between two binary states: rows 1 and 2 turn half a t
 \end{scope}}
 \end{tikzpicture}\end{drawing}
 
-\kicker[from the paper]{Divide stored mass by escape conductance}
+\kicker{Divide stored mass by escape conductance}{from the paper}
 \begin{drawing}
 \begin{tikzpicture}[>=Latex]
 \fill[pale] (0,0) circle(.43);\draw[cobalt,thick] (0,0) circle(.43);\node at (0,0){$m_\star$};
@@ -286,10 +291,11 @@ An exact ground-state path between two binary states: rows 1 and 2 turn half a t
 \node[font=\sizeat{10.5}{12.6},below] at (0,-.86){10 escape arcs from each vertex};
 \end{tikzpicture}\qquad$\displaystyle\frac{m_\star\varepsilon^{7/2}}{10g\varepsilon^5}=\boxed{\frac{m_\star}{10g}\,\varepsilon^{-3/2}}$
 \end{drawing}
+\captionline{\argumentlabel{illustration} The arrows count escape arcs. Their angles are arbitrary.}
 With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is, as $\varepsilon\to0$, the mean first-passage time from the capacitary start (Theorem~6.1).
 \end{panel}\hfill
 \begin{panel}
-\kicker[from the paper]{Two obstacles to a Markov chain}
+\kicker{Two obstacles to a Markov chain}{from the paper}
 First passage is not yet switching: inside a valley the oscillators must forget where they entered before they leave,
 \[
  \underbrace{c\,\varepsilon/\delta^2}_{\text{relaxation in a valley}}\ \gg\ \underbrace{\varepsilon^{3/2}}_{\text{switching}}\qquad(\varepsilon\le c_0\delta^4).
@@ -308,6 +314,7 @@ Second, valley averages must match the arc profile at the mouth. At a junction t
 \node[font=\sizeat{10.5}{12.6},anchor=east,align=right] at (-.04,.32){\color{ochre}horn resistance\\\color{ochre}$\int_0^\delta s^3\,ds\asymp\delta^4$};
 \end{tikzpicture}
 \end{drawing}
+\captionline{\argumentlabel{illustration} The curve shows the cubic scaling near the junction.}
 By the weighted Cauchy--Schwarz inequality of plate~4, the squared change of the slice averages along the horn is at most the scaled Dirichlet energy, which stays bounded, times this resistance: the averages move by $O(\delta^2)$ between the core and the mouth. A separate step, the local Poincar\'e inequality again, identifies the core average with the valley mean; comparing two radii $\delta$ then removes the $O(\delta^2)$ error.
 \end{panel}
 \closing{Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/m_\star$ between each pair.}{5/5}

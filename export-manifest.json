@@ -1,5 +1,5 @@
 {
-  "content_sha256": "08cd8c4dd368876dd8b4974a9291c759359a12a9542be9bb3cf251ab89c1cd86",
+  "content_sha256": "b38aafefe6b854217d57833e1db5d398de05ed81be515fc014bdbca198ca19d9",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -44,7 +44,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "c11affd6d00239751cfc5ffa96498f8046d2caac6a07d82f46ce5f2602faa83b",
+      "sha256": "2e2d3eab774b4d19a815a75883db9fe5631705711f91279336f83c5e0d5ea44f",
       "source_blob": null
     },
     {
@@ -822,76 +822,76 @@
       "source_blob": "fe750abae4fda7f49ce875f75aee2075eac65e54"
     },
     {
-      "bytes": 604969,
+      "bytes": 713697,
       "mode": "100644",
       "path": "visual_proof/noise_visual_proof.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "446e2b2059e46d7ea1deec5ef68a2a6136cd7e6b873923938172724367b40f79",
-      "source_blob": "8609d971d611a0102756e4a399ef4dc6fbafa416"
+      "sha256": "f919cc9961e720a41d1b7e939cd7ce80a10a8de6f36f8ec409d9bd9195243869",
+      "source_blob": "c5fd828d52c3ad99aead848b8e5a029bcbb4d4a8"
     },
     {
-      "bytes": 21199,
+      "bytes": 21957,
       "mode": "100644",
       "path": "visual_proof/noise_visual_proof.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "60b13a433bcc0d0b54813aadc15bff4ec2f0aaf9d0832f9c2532305232f525ff",
-      "source_blob": "9b44d5df831c4e0ec4c36b95204f2825c5597320"
+      "sha256": "b654319a805eefcfd67607b1f3f3dd8bfcc51c7c21ffc02b4ea75b7eb07ba10d",
+      "source_blob": "d1d8626418f1b19e5affbc6fa0018b47b1d4abdb"
     },
     {
-      "bytes": 215966,
+      "bytes": 209369,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "0a44f842e21fbe9d6731313d1a6423defa20915f49c4369639a59cc5d6d02f00",
-      "source_blob": "fc5f5beae86a6419f012522e156a60ffe9630f9c"
+      "sha256": "7d59b2c4255decaf6cc43b14f8ad8cc872ffaad1a439d7904955db410bc7fe91",
+      "source_blob": "bcefcea7587d137544df87d04fdf0c2718c7ff68"
     },
     {
-      "bytes": 392091,
+      "bytes": 416716,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "61feab12a5aae829a0857eca804bf3b1320bb6b8b7d5249909f68ce29300ae7d",
-      "source_blob": "f9d186c25aab4c48e52652684544fea988b3f34c"
+      "sha256": "b9da9439f6ee07ddeb40f831df39ee0c87ce39c75c2e1240a798ed7747bec345",
+      "source_blob": "22bf27c4670fe952a2488fa0d67ce64ce007fa33"
     },
     {
-      "bytes": 300447,
+      "bytes": 313719,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "9314a4c864c02a708d3a4a0f39fe40c7d20b348743d206f6ee047e4e962c8968",
-      "source_blob": "aeb9ee455e3f595fb96e4e6c5dfd02eacbaf3a85"
+      "sha256": "b6f704de39abad823aff27d2e35a8939d29ea209fd70c2594cc4f128e8a88eee",
+      "source_blob": "2864e33c7455cd0a120640e61b6ca3eb8fd31462"
     },
     {
-      "bytes": 297706,
+      "bytes": 312587,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "370195ae6cc8c3260ae0759c4f9ee57c2a58efecc5ab1261b142e2b01045d25f",
-      "source_blob": "a7a17ec29b975dffbdfd42836eff1f6b31cd5346"
+      "sha256": "c9f33deb6038ecd7c54a559758dc60526702b0ff1d1e924222b18b16b0c866cd",
+      "source_blob": "a70f00b9d9613d201c3b0f5f747d355a0bf0ce1b"
     },
     {
-      "bytes": 309373,
+      "bytes": 321994,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "e88820ff44ad64cecf42d5b2ff33c85c9f7628d49cd1673a41f58309ab9b758f",
-      "source_blob": "f6695c40cfbff9e1cce0e70493b81e17cac5274f"
+      "sha256": "c3e8e78d42f8aa40b69fb9b77c69dbe1737deae40797070cbc61bcb8f5cf78e9",
+      "source_blob": "8752eea95c2ba2a0dab73c6753720ba7230e1586"
     },
     {
-      "bytes": 379775,
+      "bytes": 407394,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "d365f108ce2652fc5dddd2594e80d6e04dbe56587ca03ad68f1e2760e5f57b00",
-      "source_blob": "58b6075a96df29153946764542708a5d0739161e"
+      "sha256": "b6bbed770d134cfc91c97368280a00d5eeb1bb95d119a5e5405f56d47d51878c",
+      "source_blob": "4dca4faf78b8f72eecbf135ef4fd2cded18800af"
     }
   ],
   "github": "tavisrudd/conference-noise-metastability",
