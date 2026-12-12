@@ -1,170 +1,224 @@
-\documentclass[11pt]{article}
-\usepackage[paperwidth=11in,paperheight=8.5in,margin=.58in]{geometry}
+\pdftrailerid{}
+\documentclass[10pt]{article}
+\usepackage[a4paper,landscape,left=15mm,right=15mm,top=14mm,bottom=15mm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,amssymb,mathtools,xcolor,tikz,graphicx}
+\usepackage{amsmath,stix2,plex-mono,microtype,tikz}
 \usetikzlibrary{arrows.meta,calc,decorations.pathreplacing,positioning}
-\usepackage[protrusion=true,expansion=true]{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={A Flat Energy Landscape Becomes a Graph},
+ pdfauthor={Tavis Rudd},pdfsubject={A visual guide to Noise Chooses Six States:
+ Barrierless Switching of Ten Kuramoto Oscillators},pdflang={en}}
+\definecolor{ink}{HTML}{282820}
+\definecolor{cobalt}{HTML}{254C87}
+\definecolor{vermilion}{HTML}{AD3D28}
+\definecolor{ochre}{HTML}{94712B}
+\definecolor{secondary}{HTML}{514F45}
+\definecolor{quiet}{HTML}{F0F0EF}
+\colorlet{pale}{cobalt!7}
+\colorlet{warm}{ochre!12}
 \pagestyle{empty}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
-\definecolor{ink}{HTML}{172D38}\definecolor{teal}{HTML}{176C70}\definecolor{gold}{HTML}{B77831}\definecolor{pale}{HTML}{E5F2EF}\definecolor{warm}{HTML}{FAECD9}\definecolor{gray}{HTML}{62737B}
-\color{ink}
-\newcommand{\heading}[3]{\noindent{\small\color{teal}\bfseries VISUAL PROOF \enspace / \enspace #1}\par\vspace{3pt}{\LARGE\bfseries #2}\par\vspace{3pt}{\large #3}\par\vspace{7pt}{\color{teal}\hrule height .65pt}\vspace{12pt}}
-\newcommand{\footer}[1]{\vfill{\color{gray}\small Noise chooses six states \hfill #1 / 5}}
-\newcommand{\kicker}[2][]{\par\vspace{5pt}{\color{teal}\bfseries #2}\hfill{\color{gray}\small\itshape #1}\par}
-\newcommand{\result}[1]{\par\vspace{4pt}\noindent\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering\vspace{5pt}#1\vspace{5pt}}}\par}
+\setlength{\parindent}{0pt}
+\newcommand{\sizeat}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\mono}[1]{{\color{cobalt}\ttfamily\sizeat{9}{11}#1}}
+\newcommand{\captionline}[1]{\par{\color{secondary}\sizeat{9.5}{11.5}#1\par}}
+\newcommand{\quietrule}{\par{\color{quiet}\hrule height .8pt}}
+\newcommand{\repo}{\href{https://github.com/tavisrudd/conference-noise-metastability}
+ {\mono{github.com/tavisrudd/conference-noise-metastability}}}
+\newcommand{\heading}[4]{\newpage
+ \mono{VISUAL PROOF / 0#1 / #2}\par\vspace{8pt}
+ {\sizeat{22}{25}#3\par}\vspace{4pt}
+ {\sizeat{12}{14}#4\par}\vspace{11pt}\quietrule\vspace{13pt}}
+\newcommand{\footer}[1]{\par\noindent\repo\hfill\mono{#1}\par}
+\newcommand{\closing}[2]{\par\vfill\noindent
+ \begin{minipage}{\linewidth}
+ \quietrule\vspace{10pt}
+ {\centering\sizeat{13}{16}\bfseries #1\par}
+ \vspace{15pt}\footer{#2}\end{minipage}\par}
+\newcommand{\kicker}[2][]{\par\vspace{5pt}
+ {\sizeat{16}{18}#2\par}\captionline{#1}\vspace{5pt}}
+\newenvironment{panel}{\begin{minipage}[t]{.483\linewidth}
+ \sizeat{10.5}{12.6}\raggedright\setlength{\parskip}{3pt}
+ \setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+ \setlength{\abovedisplayshortskip}{6pt}\setlength{\belowdisplayshortskip}{6pt}}
+ {\end{minipage}}
+\newlength{\drawinggap}
+\setlength{\drawinggap}{5pt}
+\newenvironment{drawing}{\par\vspace{\drawinggap}\begingroup\centering}
+ {\par\endgroup\vspace{\drawinggap}}
+\tikzset{every picture/.style={line cap=round,line join=round},
+ every node/.style={font=\sizeat{10.5}{12.6}}}
 \newcommand{\s}{\mathsf s}
-\begin{document}
-\heading{01 / EXACT GEOMETRY}{A flat energy landscape becomes a graph}{No energy barrier separates the ground states, yet weak noise picks out six and switches among them on the timescale $\varepsilon^{-3/2}$.}
-\begin{minipage}[t]{.46\linewidth}
+\newcommand{\groundgraph}[1]{%
+\begin{tikzpicture}[scale=#1,>=Latex]
+\foreach \i in {1,...,6} {\coordinate (v\i) at ({90-60*(\i-1)}:1.57);}
+\foreach \i in {1,...,5} {\pgfmathtruncatemacro{\jstart}{\i+1}\foreach \j in {\jstart,...,6} {\ifnum\i=1\ifnum\j=2\else\draw[cobalt!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[cobalt!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi\else\draw[cobalt!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[cobalt!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi}}
+\draw[vermilion,line width=1.8pt] (v1) to[bend left=14] (v2);\draw[vermilion,line width=1.8pt] (v1) to[bend right=14] (v2);
+\foreach \i in {1,...,6} {\fill[ink] (v\i) circle(3.1pt);\node[font=\sizeat{10.5}{12.6},anchor=center] at ({90-60*(\i-1)}:1.9){$\s_\i$};}
+\end{tikzpicture}%
+}
+\begin{document}\color{ink}\sizeat{10.5}{12.6}
+\mono{VISUAL PROOF / KURAMOTO OSCILLATORS}\par
+\vfill
+\begin{minipage}{.466\linewidth}
+{\sizeat{36}{40}A flat energy landscape\\becomes a graph\par}
+\vspace{15pt}
+{\sizeat{15}{19}A visual guide to the proof\par}
+\vspace{32pt}
+{\sizeat{13}{16}Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators\par}
+\vspace{11pt}
+\mono{Tavis Rudd / December 2026}
+\end{minipage}\hfill
+\begin{minipage}{.50\linewidth}
+\begin{drawing}
+\groundgraph{2.45}
+\end{drawing}
+\captionline{Six binary states are the vertices. Each pair is joined by two arcs of constant energy, highlighted for $\mathsf{s}_1$ and $\mathsf{s}_2$.}
+\end{minipage}
+\par\vfill
+\captionline{Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.}
+\quietrule\vspace{10pt}\footer{A visual guide in five plates}
+\heading{1}{EXACT GEOMETRY}{A flat energy landscape becomes a graph}{No energy barrier separates the ground states, yet weak noise picks out six and switches among them on the timescale $\varepsilon^{-3/2}$.}
+\begin{panel}\setlength{\drawinggap}{2pt}
 \kicker[exact]{The ten oscillators}
-\begin{center}
-\begin{tikzpicture}[x=1cm,y=1cm,>=Latex]
+\begin{drawing}
+\begin{tikzpicture}[x=1cm,y=.89cm,>=Latex]
 \foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\coordinate (g\i\j) at (.87*\j,2-.87*\i);}}
-\foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\foreach \k in {0,1,2} {\foreach \l in {0,1,2} {\ifnum\i=\k\ifnum\j<\l\draw[teal!65,line width=.8pt] (g\i\j)--(g\k\l);\fi\else\ifnum\j=\l\ifnum\i<\k\draw[teal!65,line width=.8pt] (g\i\j)--(g\k\l);\fi\fi\fi}}}}
-\coordinate (a) at (-.98,1.13);\foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\draw[teal!35,line width=.5pt] (a)--(g\i\j);}}
-\fill[gold] (a) circle(2.8pt);\node[gray,below=3pt] at (a){\scriptsize apex};
+\foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\foreach \k in {0,1,2} {\foreach \l in {0,1,2} {\ifnum\i=\k\ifnum\j<\l\draw[cobalt!65,line width=.8pt] (g\i\j)--(g\k\l);\fi\else\ifnum\j=\l\ifnum\i<\k\draw[cobalt!65,line width=.8pt] (g\i\j)--(g\k\l);\fi\fi\fi}}}}
+\coordinate (a) at (-.98,1.13);\foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\draw[cobalt!35,line width=.5pt] (a)--(g\i\j);}}
+\fill[ochre] (a) circle(2.8pt);\node[secondary,below=3pt] at (a){apex};
 \foreach \i in {0,1,2} {\foreach \j in {0,1,2} {\fill[ink] (g\i\j) circle(2.6pt);}}
-\node[align=left,font=\small,anchor=west] at (2.05,1.1){$+$ same row/column\\$-$ otherwise\\$+$ from apex};
+\node[align=left,font=\sizeat{10.5}{12.6},anchor=west] at (2.05,1.1){$+$ same row/column\\$-$ otherwise\\$+$ from apex};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 The coupling matrix satisfies $C^2=9I$, and with phasors $z_j=e^{i\theta_j}$ the energy above its minimum is a squared distance:
 \[
  U=15-\tfrac12z^*Cz=3\|P_-z\|^2,\qquad P_-=(I-C/3)/2.
 \]
 So a configuration is a ground state exactly when its phasors lie in the $+3$ eigenspace. There each grid phasor is a row term plus a column term, $f_{ij}=a_i+b_j$, and the apex is three times their mean.
 \kicker[exact]{The key rectangle lemma}
-\begin{center}
-\begin{tikzpicture}[scale=.86,>=Latex]
-\draw[gray!55] (0,0) circle(1.12);\draw[teal,very thick] (-.87,-.705) rectangle(.87,.705);
-\foreach \x in {-.87,.87} {\foreach \y in {-.705,.705} {\fill[teal] (\x,\y) circle(2.6pt);}}
-\draw[->,gold,thick] (-.87,-.705)--(.87,-.705) node[midway,below=3pt,font=\small]{$a-a'$};
-\draw[->,gold,thick] (.87,-.705)--(.87,.705) node[midway,right=3pt,font=\small]{$b-b'$};
-\node[align=left,anchor=west,font=\small] at (2.12,.08){Four sums on the circle\\form a rectangle.\\The difference spans\\are perpendicular.};
+\begin{drawing}
+\begin{tikzpicture}[scale=.76,>=Latex]
+\draw[secondary!55] (0,0) circle(1.12);\draw[cobalt,very thick] (-.87,-.705) rectangle(.87,.705);
+\foreach \x in {-.87,.87} {\foreach \y in {-.705,.705} {\fill[cobalt] (\x,\y) circle(2.6pt);}}
+\draw[->,ochre,thick] (-.87,-.705)--(.87,-.705) node[midway,below=3pt,font=\sizeat{10.5}{12.6}]{$a-a'$};
+\draw[->,ochre,thick] (.87,-.705)--(.87,.705) node[midway,right=3pt,font=\sizeat{10.5}{12.6}]{$b-b'$};
+\node[align=left,anchor=west,font=\sizeat{10.5}{12.6}] at (2.26,.08){Four sums on the circle\\form a rectangle.\\The difference spans\\are perpendicular.};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Since $|a_i+b_j|^2=1$, when both lists vary mixed differences make the row and column increments perpendicular, so each list takes at most two values. If only one list varies, its three values are unit vectors summing to $1$ whose reciprocals also sum to $1$, which forces an opposite pair. Nothing else can happen.
 
-\end{minipage}\hfill
-\begin{minipage}[t]{.50\linewidth}
+\end{panel}\hfill
+\begin{panel}
 \kicker[exact]{Six sign states, every pair joined}
 Turning one row of the grid half a turn against the rest gives a binary state $r_i$; turning one column gives $c_j$. Oriented as $(r_1,r_2,r_3,-c_1,-c_2,-c_3)$, these are six phase-locked states in which every oscillator is in phase or in antiphase with the others.
-\begin{center}
-\begin{tikzpicture}[scale=1.18,>=Latex]
-\foreach \i in {1,...,6} {\coordinate (v\i) at ({90-60*(\i-1)}:1.57);}
-\foreach \i in {1,...,5} {\pgfmathtruncatemacro{\jstart}{\i+1}\foreach \j in {\jstart,...,6} {\ifnum\i=1\ifnum\j=2\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi\else\draw[teal!40,line width=.6pt] (v\i) to[bend left=6] (v\j);\draw[teal!40,line width=.6pt] (v\i) to[bend right=6] (v\j);\fi}}
-\draw[gold,line width=1.8pt] (v1) to[bend left=14] (v2);\draw[gold,line width=1.8pt] (v1) to[bend right=14] (v2);
-\foreach \i in {1,...,6} {\fill[ink] (v\i) circle(3.1pt);\node[font=\small,anchor=center] at ({90-60*(\i-1)}:1.9){$\s_\i$};}
-\end{tikzpicture}
-\end{center}
+\begin{drawing}
+\groundgraph{1.12}
+\end{drawing}
 \[
  z(\tau)=\s_i\cos\tau+\mathrm i\s_j\sin\tau,
  \qquad |z_k(\tau)|=1.
 \]
 By the rectangle lemma every ground state is, up to a common phase, such a combination of two of them. The six states have Gram matrix $12I-2J$, so any five are independent and two such circles meet only at a shared binary state. Each pair of states spans one circle of ground states, cut by its endpoints into two arcs.
-\result{\large\bfseries 6 junctions \quad 15 circles \quad 30 arcs}
-Along an arc the oscillators move together at constant energy; page~5 shows one hop.
-
-\end{minipage}
-\vfill{\color{gray}\small Companion to Tavis Rudd, \emph{Noise Chooses Six States: Barrierless Switching of Ten Kuramoto Oscillators}, manuscript and companion v0.17.1,\newline doi:10.5281/zenodo.24986561. Labels mark each panel as exact, rigorous and local, a scaling heuristic, or a result from the paper.\hfill 1 / 5}\newpage
-\heading{02 / LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
-\begin{minipage}[t]{.49\linewidth}
+Along an arc the oscillators move together at constant energy; plate~5 shows one hop.
+\end{panel}
+\closing{6 junctions \quad 15 circles \quad 30 arcs}{1/5}
+\heading{2}{LOCAL GEOMETRY}{The junction opens up three extra directions}{A quadratic valley becomes quartic where five ground-state lines meet.}
+\begin{panel}
 \kicker[exact rates; scaling]{On a regular arc: a thin tube}
-\begin{center}
-\begin{tikzpicture}[x=.9cm,y=.88cm,>=Latex]
-\fill[pale] (-2,-.42) rectangle(2,.42);\draw[teal,thick] (-2,-.42)--(2,-.42) (-2,.42)--(2,.42);
-\draw[gray,dashed] (-2,0)--(2,0);\draw[<->,gold,thick] (1.65,-.42)--(1.65,.42) node[right,font=\small]{$\sqrt\varepsilon$};
-\node[font=\small] at (0,-.86){one free tangent; eight quadratic normals};
-\begin{scope}[shift={(0,-3.05)}]
-\draw[->,gray] (-2,0)--(2.1,0) node[right,font=\small]{$y$};\draw[->,gray] (0,-.1)--(0,1.55) node[above,font=\small]{$U$};
-\draw[teal,very thick,domain=-1.7:1.7,samples=80] plot(\x,{.45*(\x)^2});
-\draw[gold,dashed] (-2,.3)--(2,.3) node[right,font=\small]{$\varepsilon$};
+\begin{drawing}
+\begin{tikzpicture}[x=.86cm,y=.73cm,>=Latex]
+\fill[pale] (-2,-.42) rectangle(2,.42);\draw[cobalt,thick] (-2,-.42)--(2,-.42) (-2,.42)--(2,.42);
+\draw[secondary,dashed] (-2,0)--(2,0);\draw[<->,ochre,thick] (1.65,-.42)--(1.65,.42) node[right,font=\sizeat{10.5}{12.6}]{$\sqrt\varepsilon$};
+\node[font=\sizeat{10.5}{12.6}] at (0,-.78){one free tangent; eight quadratic normals};
+\begin{scope}[shift={(0,-3.19)}]
+\draw[->,secondary] (-2,0)--(2.1,0) node[right,font=\sizeat{10.5}{12.6}]{$y$};\draw[->,secondary] (0,-.1)--(0,1.55) node[above,font=\sizeat{10.5}{12.6}]{$U$};
+\draw[cobalt,very thick,domain=-1.7:1.7,samples=80] plot(\x,{.45*(\x)^2});
+\draw[ochre,dashed] (-2,.3)--(2,.3) node[right,font=\sizeat{10.5}{12.6}]{$\varepsilon$};
 \end{scope}
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Inside an arc, eight restoring forces act across it. At a binary state three of them fade away, and the direction along the arc was never restoring:
 \[
 \underbrace{8}_{\text{quadratic normals}}+\underbrace{1}_{\text{tangent}}
 \quad\longrightarrow\quad
 \underbrace{5}_{\text{quadratic}}+\underbrace{4}_{\text{soft}}.
 \]
-This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{1/4}$.
-\end{minipage}\hfill
-\begin{minipage}[t]{.47\linewidth}
+This changes what the noise can do. A direction with energy $ay^2$ lets fluctuations spread over a width of order $\varepsilon^{1/2}$; a direction with energy $bx^4$ lets them spread much further, over $\varepsilon^{2/5}$.
+\end{panel}\hfill
+\begin{panel}
 \kicker[exact]{At a junction: a quartic horn}
 In coordinates $x=Mu$ on the four soft directions ($\sum u_i=0$, with $M$ the edge--vertex incidence matrix of $K_5$), the effective energy in the soft directions, after minimizing over the five fast ones, begins at fourth order:
 \[
 q(x)=\frac{13(\sum u_i^2)^2-20\sum u_i^4}{8}.
 \]
 It vanishes exactly on five lines, the permutations of $(4,-1,-1,-1,-1)$: the five ground-state circles through the state.
-\begin{center}
-\begin{tikzpicture}[x=.49cm,y=.55cm,>=Latex]
+\begin{drawing}
+\begin{tikzpicture}[x=.45cm,y=.43cm,>=Latex]
 \fill[pale] plot[domain=-4.7:4.7,samples=100] (\x,{sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))}) -- plot[domain=4.7:-4.7,samples=100] (\x,{-sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))}) -- cycle;
-\draw[teal,thick] plot[domain=-4.7:4.7,samples=100] (\x,{sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))});
-\draw[teal,thick] plot[domain=-4.7:4.7,samples=100] (\x,{-sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))});
-\draw[->,gray] (-5,0)--(5.2,0) node[right,font=\small]{$a$};\draw[->,gray] (0,-2.65)--(0,2.8) node[above,font=\small]{$b$};
-\draw[<->,gold,thick] (3.5,-.53)--(3.5,.53) node[above right,font=\small]{$\sim 1/|a|$};
-\node[font=\small] at (0,-3.12){Actual quartic sublevel in one orthonormal slice};
+\draw[cobalt,thick] plot[domain=-4.7:4.7,samples=100] (\x,{sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))});
+\draw[cobalt,thick] plot[domain=-4.7:4.7,samples=100] (\x,{-sqrt(2/(5*(\x)^2/18+sqrt((5*(\x)^2/18)^2+1/6)))});
+\draw[->,secondary] (-5,0)--(5.2,0) node[right,font=\sizeat{10.5}{12.6}]{$a$};\draw[->,secondary] (0,-2.65)--(0,2.8) node[above,font=\sizeat{10.5}{12.6}]{$b$};
+\draw[<->,ochre,thick] (3.5,-.53)--(3.5,.53) node[above right,font=\sizeat{10.5}{12.6}]{$\sim 1/|a|$};
+\node[font=\sizeat{10.5}{12.6}] at (0,-3.12){Actual quartic sublevel in one orthonormal slice};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Cut through one of these lines, with $u=a(4,-1,-1,-1,-1)/\sqrt{60}+b(0,1,-1,0,0)/\sqrt6$ so that $(a,b)$ are orthonormal in $x$:
 \[
  q(a,b)=\frac5{18}a^2b^2+\frac1{24}b^4.
 \]
-The shaded region $q\le1$ bulges at the junction and thins along the line, but in this slice only like $1/|a|$, so its area is infinite. In four dimensions the picture changes (page 3).
-\end{minipage}
-\result{\large\bfseries The ground energy never changes. The amount of room around it does.}
-\footer{2}\newpage
-\heading{03 / GIBBS MASS}{Count the room, not the ground states}{At low noise, probability goes where the fluctuations have room.}
-\begin{minipage}[t]{.49\linewidth}
+The shaded region $q\le1$ bulges at the junction and thins along the line, but in this slice only like $1/|a|$, so its area is infinite. In four dimensions the picture changes (plate 3).
+\end{panel}
+\closing{The ground energy never changes. The amount of room around it does.}{2/5}
+\heading{3}{GIBBS MASS}{Count the room, not the ground states}{At low noise, probability goes where the fluctuations have room.}
+\begin{panel}
 \kicker[scaling heuristic]{The regular tube and the junction core}
-\begin{center}
+\begin{drawing}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
-\node[font=\small,anchor=west] at (-.2,2.65){Regular arc, fixed length};
-\foreach \i in {0,...,7} {\fill[teal!80] (.51*\i,1.93) rectangle ++(.32,.32);}
-\node[anchor=west,font=\small] at (-.2,1.55){$8$ widths of $\sqrt\varepsilon$};
+\node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,2.65){Regular arc, fixed length};
+\foreach \i in {0,...,7} {\fill[cobalt!80] (.51*\i,1.93) rectangle ++(.32,.32);}
+\node[anchor=west,font=\sizeat{10.5}{12.6}] at (-.2,1.55){$8$ widths of $\sqrt\varepsilon$};
 \node[anchor=west,font=\large] at (-.2,1.02){$\varepsilon^{8/2}=\varepsilon^4$};
-\draw[gray!35] (-.2,.72)--(4.05,.72);
-\node[font=\small,anchor=west] at (-.2,.37){Junction core};
-\foreach \i in {0,...,4} {\fill[teal!80] (.51*\i,-.34) rectangle ++(.32,.32);}
-\foreach \i in {0,...,3} {\fill[gold!85] (.92*\i,-1.22) rectangle ++(.58,.58);}
-\node[font=\small,anchor=west] at (-.2,-1.55){$5$ fast widths and $4$ soft widths};
-\node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\varepsilon^{4/4}=\varepsilon^{7/2}$};
+\draw[secondary!35] (-.2,.72)--(4.05,.72);
+\node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,.37){Junction core};
+\foreach \i in {0,...,4} {\fill[cobalt!80] (.51*\i,-.34) rectangle ++(.32,.32);}
+\foreach \i in {0,...,3} {\fill[ochre!85] (.92*\i,-1.22) rectangle ++(.58,.58);}
+\node[font=\sizeat{10.5}{12.6},anchor=west] at (-.2,-1.55){$5$ fast widths and $4$ soft widths};
+\node[anchor=west,font=\large] at (-.2,-2.08){$\varepsilon^{5/2}\varepsilon^{5/5}=\varepsilon^{7/2}$};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Along an arc the noise explores eight narrow directions: weight of order $\varepsilon^4$ per piece of arc. A junction carries weight $m_\star\varepsilon^{7/2}$, provided the quartic integral below is finite:
 \[
 \frac{\text{regular-arc mass}}{\text{junction mass}}
 =O(\sqrt\varepsilon)\longrightarrow0.
 \]
 The blocks count independent width factors; they are not rectangles in phase space.
-\end{minipage}\hfill
-\begin{minipage}[t]{.47\linewidth}
+\end{panel}\hfill
+\begin{panel}
 \kicker[rigorous, local]{The missing step: the horns have finite volume}
 Near each of the ten soft rays $q(x)\asymp r^2d^2$, with $r=|x|$ and $d$ the distance to the ray, so the horn has width of order $1/r$ in each of its three transverse directions.
-\begin{center}
+\begin{drawing}
 \begin{tikzpicture}[x=.8cm,y=.65cm,>=Latex]
 \fill[pale] (1,.0) -- plot[domain=1:5,samples=70] (\x,{1/\x}) -- (5,-.2) -- plot[domain=5:1,samples=70] (\x,{-1/\x}) -- cycle;
-\draw[teal,thick] plot[domain=1:5,samples=70] (\x,{1/\x});\draw[teal,thick] plot[domain=1:5,samples=70] (\x,{-1/\x});
-\draw[->,gray,dashed] (.8,0)--(5.35,0) node[right,font=\small]{$r$};
-\draw[gold,thick] (2.1,-.476)--(2.1,.476);\draw[gold,thick] (4.2,-.238)--(4.2,.238);
-\node[font=\small] at (2.1,-1.24){$1/r$};\node[font=\small] at (4.2,-1.24){$1/(2r)$};
-\node[align=center,font=\small] at (3,1.52){One of ten rays;\ 3 transverse dimensions};
+\draw[cobalt,thick] plot[domain=1:5,samples=70] (\x,{1/\x});\draw[cobalt,thick] plot[domain=1:5,samples=70] (\x,{-1/\x});
+\draw[->,secondary,dashed] (.8,0)--(5.35,0) node[right,font=\sizeat{10.5}{12.6}]{$r$};
+\draw[ochre,thick] (2.1,-.476)--(2.1,.476);\draw[ochre,thick] (4.2,-.238)--(4.2,.238);
+\node[font=\sizeat{10.5}{12.6}] at (2.1,-1.24){$1/r$};\node[font=\sizeat{10.5}{12.6}] at (4.2,-1.24){$1/(2r)$};
+\node[align=center,font=\sizeat{10.5}{12.6}] at (3,1.52){One of ten rays;\ 3 transverse dimensions};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Doubling the radius halves each width, so the cross-section shrinks by $2^{-3}$, while a shell twice as far out is only twice as long: its volume falls by $2^{-2}$. The horns have finite volume:
 \[
  \int_1^\infty r^{-3}\,dr<\infty.
 \]
-Here the four soft directions matter: in the slice of page 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{1/4}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
+Here the four soft directions matter: in the slice of plate 2 the horn has infinite area. A uniform bound $U\gtrsim q(x)+|Y|^2$, with $Y$ the five stiff directions, turns the rescaling $x=\varepsilon^{2/5}X$, $Y=\varepsilon^{1/2}Z$ into a theorem by dominated convergence:
 \[
  m_\star=\left(\frac\pi3\right)^{5/2}\int_{\mathbb R^4}e^{-q(X)}\,dX.
 \]
-The six junctions are equivalent by symmetry, and the ground-state classification of page 1 is exhaustive.
-\end{minipage}
-\result{\large $\displaystyle Z_\varepsilon\sim6m_\star\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}
-\footer{3}\newpage
-\heading{04 / TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
-\begin{minipage}[t]{.49\linewidth}
+The six junctions are equivalent by symmetry, and the ground-state classification of plate 1 is exhaustive.
+\end{panel}
+\closing{$\displaystyle Z_\varepsilon\sim6m_\star\varepsilon^{7/2},\qquad\mu_\varepsilon\ \rightharpoonup\ \frac16\sum_{i=1}^6\delta_{\s_i}.$}{3/5}
+\heading{4}{TRANSPORT}{The same tube is an electrical resistor}{Equal ground energy does not imply fast travel between junctions.}
+\begin{panel}
 \kicker[exact]{The cut of the coupling matrix sets the width}
 Along an arc the oscillators split $4+6$, and the cut of the coupling matrix between the two groups fixes the restoring rates: $RR^\top/9$ has eigenvalue $8/9$ three times, and the eight rates are $6,6$ and three pairs
 \[
@@ -174,59 +228,67 @@ So the tube around the arc carries Gaussian weight, per unit length,
 \[
  w(\tau)=\frac{(2\pi)^4}{96\sqrt2\,\sin^3(2\tau)}.
 \]
-\begin{center}
+\begin{drawing}
 \begin{tikzpicture}[x=2.25cm,y=.75cm,>=Latex]
-\draw[->,gray] (0,0)--(1.78,0);\draw[->,gray] (0,0)--(0,1.9);
+\draw[->,secondary] (0,0)--(1.78,0);\draw[->,secondary] (0,0)--(0,1.9);
 \fill[warm] plot[domain=0:1.570796,samples=100] (\x,{1.5*(sin(2*\x r))^3}) -- (1.570796,0)--cycle;
-\draw[gold,very thick] plot[domain=0:1.570796,samples=100] (\x,{1.5*(sin(2*\x r))^3});
-\draw[teal,very thick] plot[domain=.145:1.425796,samples=100] (\x,{-3*ln(sin(2*\x r))/ln(10)});
-\node[font=\small,below] at (0,0){$0$};\node[font=\small,below] at (.785398,0){$\pi/4$};\node[font=\small,below] at (1.570796,0){$\pi/2$};
-\node[font=\small,teal,anchor=west] at (.08,2.60){Log relative mass $-3\log_{10}\sin(2\tau)$};
-\node[font=\small,gold,anchor=west] at (.08,2.14){Resistance $\propto\sin^3(2\tau)$};
+\draw[ochre,very thick] plot[domain=0:1.570796,samples=100] (\x,{1.5*(sin(2*\x r))^3});
+\draw[cobalt,very thick,dash pattern=on 4pt off 2pt] plot[domain=.145:1.425796,samples=100] (\x,{-3*ln(sin(2*\x r))/ln(10)});
+\node[font=\sizeat{10.5}{12.6},below] at (0,0){$0$};\node[font=\sizeat{10.5}{12.6},below] at (.785398,0){$\pi/4$};\node[font=\sizeat{10.5}{12.6},below] at (1.570796,0){$\pi/2$};
+\node[font=\sizeat{10.5}{12.6},cobalt,anchor=west] at (.08,2.60){Log relative mass (dashed) $-3\log_{10}\sin(2\tau)$};
+\node[font=\sizeat{10.5}{12.6},ochre,anchor=west] at (.08,2.14){Resistance $\propto\sin^3(2\tau)$};
 \end{tikzpicture}
-\end{center}
-The tube is widest near the junctions and narrowest mid-arc, and its resistance per unit length is the reciprocal (exact regular-arc limits, not widths at the junctions; teal on a log scale). The total resistance is
+\end{drawing}
+The tube is widest near the junctions and narrowest mid-arc, and its resistance per unit length is the reciprocal (exact regular-arc limits, not widths at the junctions; cobalt on a log scale). The total resistance is
 \[
  R=\int_{0}^{L}\frac{ds}{w(s)},\qquad
  g=R^{-1}=\frac{\sqrt{30}\pi^4}{96},\quad ds=\sqrt{48/5}\,d\tau.
 \]
-\end{minipage}\hfill
-\begin{minipage}[t]{.47\linewidth}
+\end{panel}\hfill
+\begin{panel}
 \kicker[rigorous, local]{Why resistances add}
-\begin{center}
+\begin{drawing}
 \begin{tikzpicture}[x=.9cm,y=.85cm,>=Latex]
-\draw[teal,line width=1.5pt] (-.2,.3)--(.3,.3);\draw[teal,line width=1.5pt] (3.7,.3)--(4.2,.3);
-\foreach \a in {.3,1.15,2,2.85} {\draw[gold,line width=1.2pt] (\a,.3)--++(.13,.22)--++(.17,-.44)--++(.17,.44)--++(.17,-.44)--++(.14,.22)--++(.07,0);}
-\fill[teal] (-.2,.3) circle(3pt);\fill[teal] (4.2,.3) circle(3pt);
-\node[above,font=\small] at (-.2,.3){$a_i$};\node[above,font=\small] at (4.2,.3){$a_j$};
-\node[below,font=\small] at (2,-.12){Each infinitesimal resistance is $ds/w(s)$};
+\draw[cobalt,line width=1.5pt] (-.2,.3)--(.3,.3);\draw[cobalt,line width=1.5pt] (3.7,.3)--(4.2,.3);
+\foreach \a in {.3,1.15,2,2.85} {\draw[ochre,line width=1.2pt] (\a,.3)--++(.13,.22)--++(.17,-.44)--++(.17,.44)--++(.17,-.44)--++(.14,.22)--++(.07,0);}
+\fill[cobalt] (-.2,.3) circle(3pt);\fill[cobalt] (4.2,.3) circle(3pt);
+\node[above,font=\sizeat{10.5}{12.6}] at (-.2,.3){$a_i$};\node[above,font=\sizeat{10.5}{12.6}] at (4.2,.3){$a_j$};
+\node[below,font=\sizeat{10.5}{12.6}] at (2,-.12){Each infinitesimal resistance is $ds/w(s)$};
 \end{tikzpicture}
-\end{center}
+\end{drawing}
 Hold the ends of an arc at voltages $a_i$ and $a_j$. For any profile $f$ between them, Cauchy--Schwarz gives
 \[
  (a_i-a_j)^2\le\left(\int w|f'|^2 ds\right)\left(\int\frac{ds}{w}\right).
 \]
-with equality when $f'\propto1/w$: the voltage drops fastest where the tube is narrowest. In the nine-dimensional landscape a voltage that varied across the tube would cost an extra factor $\varepsilon^{-1}$, so at low noise the best profile is one-dimensional, and at fixed junction radius $\delta$ each arc conducts like a resistor of conductance $\varepsilon^5g_\delta$, with $g_\delta\to g$ as $\delta\to0$.
-\end{minipage}
-\footer{4}\newpage
-\heading{05 / SWITCHING}{Hops become a random walk}{The waiting time is the stored mass divided by the escape conductance.}
-\begin{minipage}[t]{.49\linewidth}
+with equality when $f'\propto1/w$. In the nine-dimensional landscape a voltage that varied across the tube would cost an extra factor $\varepsilon^{-1}$, so at low noise the best profile is one-dimensional, and at fixed junction radius $\delta$ each arc conducts like a resistor of conductance $\varepsilon^5g_\delta$, with $g_\delta\to g$ as $\delta\to0$.
+\end{panel}
+\closing{The voltage drops fastest where the tube is narrowest.}{4/5}
+\heading{5}{SWITCHING}{Hops become a random walk}{The waiting time is the stored mass divided by the escape conductance.}
+\begin{panel}
 \kicker[exact]{One hop along an arc}
 An exact ground-state path between two binary states: rows 1 and 2 turn half a turn against the apex and row 3 at constant energy. A noisy trajectory does not follow such a path exactly.
-\begin{center}\includegraphics[width=.85\linewidth]{../figures/model-hop.pdf}\end{center}
+\begin{drawing}\begin{tikzpicture}[x=.77cm,y=.45cm,>=Latex]
+\foreach \t/\a/\b/\lab in {0/180/0/{(a) $\tau=0$},1/90/270/{(b) $\tau=\pi/4$},2/0/180/{(c) $\tau=\pi/2$}}{
+\begin{scope}[shift={(4.4*\t,0)}]
+\node[font=\sizeat{10.5}{12.6}] at (1,4.6){\lab};
+\draw[cobalt] (1,3.6) circle(.34);\draw[cobalt,->] (.79,3.6)--(1.22,3.6);
+\foreach \j in {0,1,2}{\foreach \r/\ang/\col in {0/\a/ochre,1/\b/vermilion,2/0/cobalt}{
+\coordinate (n) at (\j,2.1-\r);\draw[\col] (n) circle(.34);\draw[\col,->] ($(n)+(\ang:-.22)$)--($(n)+(\ang:.22)$);}}
+\end{scope}}
+\end{tikzpicture}\end{drawing}
 
 \kicker[from the paper]{Divide stored mass by escape conductance}
-\begin{center}
+\begin{drawing}
 \begin{tikzpicture}[>=Latex]
-\fill[pale] (0,0) circle(.43);\draw[teal,thick] (0,0) circle(.43);\node at (0,0){$m_\star$};
-\foreach \a in {-30,-15,0,15,30} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
-\foreach \a in {150,165,180,195,210} {\draw[->,gold,thick] (\a:.46)--(\a:1.6);}
-\node[font=\small,below] at (0,-.86){10 escape arcs from each vertex};
+\fill[pale] (0,0) circle(.43);\draw[cobalt,thick] (0,0) circle(.43);\node at (0,0){$m_\star$};
+\foreach \a in {-30,-15,0,15,30} {\draw[->,ochre,thick] (\a:.46)--(\a:1.6);}
+\foreach \a in {150,165,180,195,210} {\draw[->,ochre,thick] (\a:.46)--(\a:1.6);}
+\node[font=\sizeat{10.5}{12.6},below] at (0,-.86){10 escape arcs from each vertex};
 \end{tikzpicture}\qquad$\displaystyle\frac{m_\star\varepsilon^{7/2}}{10g\varepsilon^5}=\boxed{\frac{m_\star}{10g}\,\varepsilon^{-3/2}}$
-\end{center}
+\end{drawing}
 With $g_\delta$ in place of $g$ and then $\delta\to0$, this ratio is, as $\varepsilon\to0$, the mean first-passage time from the capacitary start (Theorem~6.1).
-\end{minipage}\hfill
-\begin{minipage}[t]{.47\linewidth}
+\end{panel}\hfill
+\begin{panel}
 \kicker[from the paper]{Two obstacles to a Markov chain}
 First passage is not yet switching: inside a valley the oscillators must forget where they entered before they leave,
 \[
@@ -235,19 +297,18 @@ First passage is not yet switching: inside a valley the oscillators must forget 
 The relaxation rate is a local Poincar\'e inequality, and it needs $d>2$ a second time: the horns must carry little mass.
 
 \smallskip
-Second, valley averages must match the arc profile at the mouth. At a junction the resistance per unit length vanishes like $s^3$ (page~4), so the horn is a short resistor:
-\begin{center}
+Second, valley averages must match the arc profile at the mouth. At a junction the resistance per unit length vanishes like $s^3$ (plate~4), so the horn is a short resistor:
+\begin{drawing}
 \begin{tikzpicture}[x=2.6cm,y=1.35cm,>=Latex]
-\draw[->,gray] (0,0)--(1.25,0) node[right,font=\small]{$s$};\draw[->,gray] (0,0)--(0,1.15);
-\fill[gold!35] plot[domain=0:.72,samples=60] (\x,{\x*\x*\x}) -- (.72,0) -- cycle;
-\draw[gold,very thick] plot[domain=0:1.0,samples=80] (\x,{\x*\x*\x});
-\draw[gray] (.72,0)--(.72,-.05) node[below,font=\small]{$\delta$};
-\node[font=\small,anchor=south west] at (0,1.15){resistance per unit length $\asymp s^3$};
-\node[font=\small,anchor=east,align=right] at (-.04,.32){\color{gold}horn resistance\\\color{gold}$\int_0^\delta s^3\,ds\asymp\delta^4$};
+\draw[->,secondary] (0,0)--(1.25,0) node[right,font=\sizeat{10.5}{12.6}]{$s$};\draw[->,secondary] (0,0)--(0,1.15);
+\fill[ochre!35] plot[domain=0:.72,samples=60] (\x,{\x*\x*\x}) -- (.72,0) -- cycle;
+\draw[ochre,very thick] plot[domain=0:1.0,samples=80] (\x,{\x*\x*\x});
+\draw[secondary] (.72,0)--(.72,-.05) node[below,font=\sizeat{10.5}{12.6}]{$\delta$};
+\node[font=\sizeat{10.5}{12.6},anchor=south west] at (0,1.15){resistance per unit length $\asymp s^3$};
+\node[font=\sizeat{10.5}{12.6},anchor=east,align=right] at (-.04,.32){\color{ochre}horn resistance\\\color{ochre}$\int_0^\delta s^3\,ds\asymp\delta^4$};
 \end{tikzpicture}
-\end{center}
-By the weighted Cauchy--Schwarz inequality of page~4, the squared change of the slice averages along the horn is at most the scaled Dirichlet energy, which stays bounded, times this resistance: the averages move by $O(\delta^2)$ between the core and the mouth. A separate step, the local Poincar\'e inequality again, identifies the core average with the valley mean; comparing two radii $\delta$ then removes the $O(\delta^2)$ error.
-\end{minipage}
-\result{\bfseries Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/m_\star$ between each pair.}
-\vfill{\small\color{gray}A visual guide to the proof in \emph{Noise Chooses Six States} (manuscript and companion v0.17.1); full proofs are in the paper.\hfill 5 / 5}
+\end{drawing}
+By the weighted Cauchy--Schwarz inequality of plate~4, the squared change of the slice averages along the horn is at most the scaled Dirichlet energy, which stays bounded, times this resistance: the averages move by $O(\delta^2)$ between the core and the mouth. A separate step, the local Poincar\'e inequality again, identifies the core average with the valley mean; comparing two radii $\delta$ then removes the $O(\delta^2)$ error.
+\end{panel}
+\closing{Started at equilibrium in a valley and observed at finitely many times $\varepsilon^{-3/2}t$, the valley record converges as $\varepsilon\to0$ to the random walk on the six states with jump rate $2g/m_\star$ between each pair.}{5/5}
 \end{document}

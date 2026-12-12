@@ -12,17 +12,19 @@ We prove that weak noise of diffusivity ε nevertheless selects the six binary s
 
 ## Visual companion
 
-A visual guide to the proof, in five pages: the ground-state graph, the quartic junction, the comparison of volumes that selects six states, the arcs as resistors, and the two obstacles that turn switching into a random walk. Each panel is marked as an exact construction, a rigorous local argument, a scaling heuristic, or a result taken from the paper; the theorems and their full proofs are in the manuscript. The same pages as a [PDF](visual_proof/noise_visual_proof.pdf).
+Why does weak noise select six states when the ground energy is constant along every connecting arc? Five plates follow the ground-state graph, quartic junctions, Gibbs mass, arc resistance, and the six-state switching limit. [Read the visual guide (PDF)](visual_proof/noise_visual_proof.pdf).
 
-![Page 1: the ten oscillators on a 3×3 grid with an apex, the rectangle lemma, and the six binary states joined by fifteen circles as a doubled K6](visual_proof/pages/page-1.png)
+[![Cover. The doubled complete graph on six binary ground states highlights the two arcs between one pair.](visual_proof/pages/page-1.png)](visual_proof/noise_visual_proof.pdf)
 
-![Page 2: at a junction the quadratic valley becomes quartic where five ground-state lines meet](visual_proof/pages/page-2.png)
+[![Plate 1. Ten oscillators on a 3×3 grid with an apex give six binary states joined by fifteen circles.](visual_proof/pages/page-2.png)](visual_proof/noise_visual_proof.pdf)
 
-![Page 3: the Gibbs mass of a junction against that of a regular tube, and the finite volume of the horns](visual_proof/pages/page-3.png)
+[![Plate 2. At a binary state, five quadratic directions remain and four soft directions form a quartic junction.](visual_proof/pages/page-3.png)](visual_proof/noise_visual_proof.pdf)
 
-![Page 4: the tube along an arc as an electrical resistor, and why resistances add](visual_proof/pages/page-4.png)
+[![Plate 3. Three transverse widths shrink along each horn, giving finite junction volume and concentration at the six states.](visual_proof/pages/page-4.png)](visual_proof/noise_visual_proof.pdf)
 
-![Page 5: one hop along an arc as phasors, the waiting time as stored mass divided by escape conductance, and the six-state random walk](visual_proof/pages/page-5.png)
+[![Plate 4. Gaussian tube weight sets the reciprocal resistance density, which peaks at mid-arc.](visual_proof/pages/page-5.png)](visual_proof/noise_visual_proof.pdf)
+
+[![Plate 5. Fast valley relaxation and small horn resistance give a six-state random walk at finitely many rescaled times from valley equilibrium.](visual_proof/pages/page-6.png)](visual_proof/noise_visual_proof.pdf)
 
 ## The idea in brief
 
