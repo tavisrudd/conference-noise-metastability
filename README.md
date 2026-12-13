@@ -16,15 +16,39 @@ Why does weak noise select six states when the ground energy is constant along e
 
 [![Cover. The doubled complete graph on six binary ground states highlights the two arcs between one pair.](visual_proof/pages/page-1.png)](visual_proof/noise_visual_proof.pdf)
 
+<p>
+<a id="proof-thumbnails" name="proof-thumbnails"></a><a name="user-content-proof-thumbnails"></a>
+<a href="#user-content-proof-plate-1"><img src="visual_proof/pages/page-2.png" width="150" alt="Go to proof plate 1"></a>
+<a href="#user-content-proof-plate-2"><img src="visual_proof/pages/page-3.png" width="150" alt="Go to proof plate 2"></a>
+<a href="#user-content-proof-plate-3"><img src="visual_proof/pages/page-4.png" width="150" alt="Go to proof plate 3"></a>
+<a href="#user-content-proof-plate-4"><img src="visual_proof/pages/page-5.png" width="150" alt="Go to proof plate 4"></a>
+<a href="#user-content-proof-plate-5"><img src="visual_proof/pages/page-6.png" width="150" alt="Go to proof plate 5"></a>
+</p>
+
+<details>
+<summary><strong>Show or hide all 5 plates</strong></summary>
+
+<a id="proof-plate-1" name="proof-plate-1"></a><a name="user-content-proof-plate-1"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 1. Ten oscillators on a 3×3 grid with an apex give six binary states joined by fifteen circles.](visual_proof/pages/page-2.png)](visual_proof/noise_visual_proof.pdf)
+
+<a id="proof-plate-2" name="proof-plate-2"></a><a name="user-content-proof-plate-2"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
 [![Plate 2. At a binary state, five quadratic directions remain and four soft directions form a quartic junction.](visual_proof/pages/page-3.png)](visual_proof/noise_visual_proof.pdf)
 
+<a id="proof-plate-3" name="proof-plate-3"></a><a name="user-content-proof-plate-3"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 3. Three transverse widths shrink along each horn, giving finite junction volume and concentration at the six states.](visual_proof/pages/page-4.png)](visual_proof/noise_visual_proof.pdf)
+
+<a id="proof-plate-4" name="proof-plate-4"></a><a name="user-content-proof-plate-4"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
 
 [![Plate 4. Gaussian tube weight sets the reciprocal resistance density, which peaks at mid-arc.](visual_proof/pages/page-5.png)](visual_proof/noise_visual_proof.pdf)
 
+<a id="proof-plate-5" name="proof-plate-5"></a><a name="user-content-proof-plate-5"></a>[↑ Thumbnails](#user-content-proof-thumbnails)
+
 [![Plate 5. Fast valley relaxation and small horn resistance give a six-state random walk at finitely many rescaled times from valley equilibrium.](visual_proof/pages/page-6.png)](visual_proof/noise_visual_proof.pdf)
+
+</details>
 
 ## The idea in brief
 
