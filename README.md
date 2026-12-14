@@ -78,7 +78,7 @@ Why does weak noise select six states when the ground energy is constant along e
 
 ## Acknowledgments
 
-This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). Rather than treating a paper as a fixed, timestamped artifact, we treat it as an open-ended exploration: looking back at our earlier work on [balanced cuts of conference matrices](https://doi.org/10.5281/zenodo.21766747), we asked how that structure might evolve into a dynamical result Steven would appreciate.
+This investigation was prompted by Steven Strogatz's reflections on the steady state of human mathematics ([December 7, 2026](https://x.com/stevenstrogatz/status/2130004376160743450)). Rather than treating a paper as a fixed, timestamped artifact, we treat it as an open-ended exploration: looking back at our earlier work on [balanced cuts of conference matrices](https://github.com/tavisrudd/conference-cut-spectra), we asked how that structure might evolve into a dynamical result Steven would appreciate.
 
 ## AI assistance
 
