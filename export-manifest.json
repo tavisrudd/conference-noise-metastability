@@ -1,5 +1,5 @@
 {
-  "content_sha256": "4316d415c7d3818f398f77dac743467dbb87d1b0efa0ca19f3131f4a39541708",
+  "content_sha256": "417dfcf4651cdddb6c4b12436be2b60efa8d90989160bd738312545c2bbfe313",
   "excluded_path_count": 1,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -52,7 +52,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "522332baceec5c295098057e9a14d60d94db74ebf53aafabcf0d5d6cac5d3e4b",
+      "sha256": "8d6d5f74a9b9fb7242cf8c5c6f1ca32c9f4f77175960676426c8a078384b16cb",
       "source_blob": null
     },
     {
@@ -470,6 +470,15 @@
       "source_blob": "ec15ebb29c9e2fd950e348353bd7c05e4d664a5e"
     },
     {
+      "bytes": 67152,
+      "mode": "100644",
+      "path": "notation/symbols.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "1cf60d1bc84ea0256bee36f1003b5a8afbd0e2e7225ff5ce1f8c3d3cf3302e20",
+      "source_blob": "1c5e86d5ee06d6853e3b9ce3811017d12e29a9a8"
+    },
+    {
       "bytes": 212,
       "mode": "100644",
       "path": "pyproject.toml",
@@ -846,6 +855,15 @@
       "role": "manuscript-source",
       "sha256": "b654319a805eefcfd67607b1f3f3dd8bfcc51c7c21ffc02b4ea75b7eb07ba10d",
       "source_blob": "d1d8626418f1b19e5affbc6fa0018b47b1d4abdb"
+    },
+    {
+      "bytes": 2168,
+      "mode": "100644",
+      "path": "visual_proof/notation.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "876cb556a2acf941349df6e9a32792e4da512b58a9fbb27ba4803031fd723919",
+      "source_blob": "00f1a8bbcac9d0bf33f11c60db63e2cc62e7ca20"
     },
     {
       "bytes": 209369,

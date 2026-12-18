@@ -1,0 +1,64 @@
+{
+  "slug": "noise-chooses-six-states-barrierless-switching-of-ten-kuramoto-oscillators",
+  "titles": [
+    "A flat energy landscape becomes a graph",
+    "The junction opens up three extra directions",
+    "Count the room, not the ground states",
+    "The same tube is an electrical resistor",
+    "Hops become a random walk"
+  ],
+  "plates": {
+    "1": {
+      "\\varepsilon^{-3/2}": ["paper-start", "\\varepsilon^{-3/2}"],
+      "C": ["sec:intro", "C"],
+      "z_j": ["sec:geometry", "z_j"],
+      "\\theta_j": ["sec:intro", "\\theta_j"],
+      "U": ["sec:intro", "U"],
+      "z": ["sec:intro", "z"],
+      "P_-": ["sec:geometry", "P_-"],
+      "f_{ij}": ["sec:geometry", "f_{ij}"],
+      "r_i": ["sec:geometry", "r_i"],
+      "c_j": ["sec:geometry", "c_j"],
+      "r_1": ["sec:geometry", "r_i"],
+      "r_2": ["sec:geometry", "r_i"],
+      "r_3": ["sec:geometry", "r_i"],
+      "c_1": ["sec:geometry", "c_j"],
+      "c_2": ["sec:geometry", "c_j"],
+      "c_3": ["sec:geometry", "c_j"],
+      "\\tau": ["thm:graph", "\\tau"],
+      "\\s_i": ["sec:intro", "s_i"],
+      "\\s_j": ["sec:intro", "s_j"],
+      "z_k": ["sec:geometry", "z_j"]
+    },
+    "2": {
+      "\\varepsilon": ["paper-start", "\\varepsilon"],
+      "M": ["sec:junction", "M"],
+      "q": ["sec:junction", "q"]
+    },
+    "3": {
+      "\\varepsilon": ["paper-start", "\\varepsilon"],
+      "m_\\star": ["sec:intro", "m_\\star"],
+      "q": ["sec:intro", "q"],
+      "U": ["sec:intro", "U"],
+      "\\mu_\\varepsilon": ["sec:intro", "\\mu_\\varepsilon"],
+      "\\s_i": ["sec:intro", "s_i"]
+    },
+    "4": {
+      "\\lambda^\\pm": ["sec:bridge", "\\lambda^\\pm"],
+      "\\tau": ["thm:bridge", "\\tau"],
+      "w": ["sec:bridge", "w"],
+      "L": ["sec:bridge", "L"],
+      "g": ["sec:intro", "g"],
+      "\\varepsilon": ["paper-start", "\\varepsilon"],
+      "\\delta": ["sec:intro", "\\delta"]
+    },
+    "5": {
+      "g": ["sec:intro", "g"],
+      "\\delta": ["sec:intro", "\\delta"],
+      "\\varepsilon": ["paper-start", "\\varepsilon"],
+      "d": ["sec:intro", "d"],
+      "\\varepsilon^{-3/2}": ["paper-start", "\\varepsilon^{-3/2}"],
+      "m_\\star": ["sec:intro", "m_\\star"]
+    }
+  }
+}
