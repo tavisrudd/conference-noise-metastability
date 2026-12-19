@@ -8,6 +8,7 @@ No theorem of conference-noise-metastability uses anything here.
 import json
 import math
 import sys
+from itertools import combinations
 from pathlib import Path
 
 import numpy as np
@@ -21,6 +22,41 @@ K_OVER_10G = 2.211
 RATE = 0.543  # 12 g / K
 CROSS_PRED = math.log(2) / RATE  # agreement 1/6 + (5/6) e^{-RATE u} = 7/12
 K_QMC = 122.88  # numerical value of the vertex-mass constant K (not certified)
+
+BLUE, RED, INK, MUTED = "#254c87", "#ad3d28", "#282820", "#514f45"
+BAND = 0.17  # weight of an uncertainty band, light enough to leave every line visible
+
+
+def tint(colour: str, share: float) -> str:
+    """The given share of a colour on white."""
+    rgb = (int(colour[i : i + 2], 16) for i in (1, 3, 5))
+    return "#" + "".join(f"{round(255 - share * (255 - c)):02x}" for c in rgb)
+
+
+def draw_bands(ax, u, bands, shares) -> None:
+    """Fill the bands (low, high), each at BAND of its share of blue.
+
+    Every overlap gets its own explicit tint, so that all bands stay visible
+    without transparency. The bounds are linear between lags, so adding their
+    crossings to the grid makes the overlaps exact.
+    """
+    bounds = [b for band in bands for b in band]
+    grid = set(u)
+    for f, g in combinations(bounds, 2):
+        d = f - g
+        for k in np.flatnonzero(d[:-1] * d[1:] < 0):
+            grid.add(u[k] + (u[k + 1] - u[k]) * d[k] / (d[k] - d[k + 1]))
+    fine = np.array(sorted(grid))
+    bands = [(np.interp(fine, u, lo), np.interp(fine, u, hi)) for lo, hi in bands]
+    for size in range(1, len(bands) + 1):
+        for group in combinations(range(len(bands)), size):
+            low = np.max([bands[i][0] for i in group], axis=0)
+            high = np.min([bands[i][1] for i in group], axis=0)
+            share = 0.0
+            for i in group:
+                share = (1 - BAND) * share + BAND * shares[i]
+            if np.any(high > low):
+                ax.fill_between(fine, low, high, where=high >= low - 1e-12, color=tint(BLUE, share), lw=0)
 
 
 def outside_constant() -> float:
@@ -85,19 +121,23 @@ def main() -> None:
             "axes.spines.top": False,
             "axes.spines.right": False,
             "pdf.fonttype": 42,
+            "axes.edgecolor": INK,
+            "axes.labelcolor": INK,
+            "text.color": INK,
+            "xtick.color": INK,
+            "ytick.color": INK,
         }
     )
     fig, (ax_t, ax_a, ax_r) = plt.subplots(
         1, 3, figsize=(9.2, 2.9), constrained_layout=True, gridspec_kw={"width_ratios": [1.25, 1, 1]}
     )
-    ink = "#1f2a36"
 
     # (a) valley-index trace at eps = 0.0025: nearest valley, grey when outside the cores
     tr = np.loadtxt(data / "trace" / "eps-0.0025-replica0.tsv")
     u, idx, m = tr[:, 0], tr[:, 1], tr[:, 2]
     core = m > 0.95
-    ax_t.scatter(u[core], idx[core], s=2.0, color=ink, lw=0, label="in an overlap set ($m>0.95$)")
-    ax_t.scatter(u[~core], idx[~core], s=2.0, color="#b8c0c8", lw=0, label="outside")
+    ax_t.scatter(u[core], idx[core], s=2.0, color=INK, lw=0, label="in an overlap set ($m>0.95$)")
+    ax_t.scatter(u[~core], idx[~core], s=2.0, color=tint(MUTED, 0.4), lw=0, label="outside")
     ax_t.set_yticks(range(1, 7))
     ax_t.set_ylim(0.5, 7.4)
     ax_t.set_xlim(0, u.max())
@@ -108,15 +148,17 @@ def main() -> None:
 
     # (b) conditioned agreement against the chain curve; inset: agreement minus the chain limit
     shown = [r for r in runs if r["eps"] in (0.01, 0.0025, 0.000625, 0.0003125)]
-    blues = ["#9ec5e8", "#5b9bd5", "#2e6aa8", "#0b3a6e"]
+    shares = [0.45, 0.63, 0.81, 1.0]  # of blue, darker for smaller epsilon
     styles = [":", "-.", "--", "-"]
     markers = ["^", "s", "D", "o"]
     uu = np.linspace(0, 6, 200)
-    ax_a.plot(uu, 1 / 6 + 5 / 6 * np.exp(-RATE * uu), color="#c0392b", lw=1.6, label="chain limit", zorder=3)
-    ax_a.axhline(1 / 6, color="#c0392b", lw=0.8, ls=(0, (2, 2)))
+    ax_a.plot(uu, 1 / 6 + 5 / 6 * np.exp(-RATE * uu), color=RED, lw=1.6, label="chain limit", zorder=3)
+    ax_a.axhline(1 / 6, color=RED, lw=0.8, ls=(0, (2, 2)))
     ax_in = ax_a.inset_axes([0.42, 0.42, 0.55, 0.42])
-    ax_in.axhline(0, color="#c0392b", lw=1.0)
-    for r, c, ls, mk in zip(shown, blues, styles, markers):
+    ax_in.axhline(0, color=RED, lw=1.0)
+    bands = []
+    for r, share, ls, mk in zip(shown, shares, styles, markers):
+        c = tint(BLUE, share)
         ag = np.array(r["agreement"])
         ax_a.plot(
             ag[:, 0], ag[:, 2], color=c, ls="none", marker=mk, ms=2.6, markevery=3,
@@ -124,8 +166,9 @@ def main() -> None:
         )
         diff = ag[:, 2] - (1 / 6 + 5 / 6 * np.exp(-RATE * ag[:, 0]))
         # band: +-2 standard errors across replicas
-        ax_in.fill_between(ag[:, 0], diff - 2 * ag[:, 3], diff + 2 * ag[:, 3], color=c, alpha=0.25, lw=0)
+        bands.append((diff - 2 * ag[:, 3], diff + 2 * ag[:, 3]))
         ax_in.plot(ag[:, 0], diff, color=c, ls=ls, lw=1.0)
+    draw_bands(ax_in, ag[:, 0], bands, shares)
     ax_a.set_xlim(0, 6)
     ax_a.set_ylim(0, 1.02)
     ax_a.set_xlabel(r"lag $u$")
@@ -141,8 +184,8 @@ def main() -> None:
     out = np.array([r["outside_fraction"] for r in runs])
     out_se = np.array([r["outside_fraction_se"] for r in runs])
     ee = np.geomspace(eps.min() / 1.3, eps.max() * 1.3, 50)
-    ax_r.plot(ee, c_out * np.sqrt(ee), color="#c0392b", lw=1.4, label=rf"$c\,\varepsilon^{{1/2}}$, $c\approx{c_out:.2f}$")
-    ax_r.errorbar(eps, out, yerr=2 * out_se, fmt="o", ms=4, color=ink, capsize=2, lw=1, label=r"simulation ($\pm2$ s.e.)")
+    ax_r.plot(ee, c_out * np.sqrt(ee), color=RED, lw=1.4, label=rf"$c\,\varepsilon^{{1/2}}$, $c\approx{c_out:.2f}$")
+    ax_r.errorbar(eps, out, yerr=2 * out_se, fmt="o", ms=4, color=INK, capsize=2, lw=1, label=r"simulation ($\pm2$ s.e.)")
     ax_r.set_xscale("log")
     ax_r.set_yscale("log")
     ax_r.set_xlabel(r"$\varepsilon$")

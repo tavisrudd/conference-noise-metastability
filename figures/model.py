@@ -14,9 +14,9 @@ from matplotlib.patches import Circle, FancyArrowPatch, PathPatch
 from matplotlib.path import Path as MPath
 
 out = Path(__file__).parent
-plt.rcParams.update({"font.size": 9.5, "font.family": "DejaVu Sans", "pdf.fonttype": 42})
-
-TEAL, ORANGE, PURPLE, INK, GRID = "#0f766e", "#b45309", "#6d28d9", "#1f2a36", "#cbd5e1"
+BLUE, RED, OCHRE, INK = "#254c87", "#ad3d28", "#94712b", "#282820"
+GRID, PALE = "#d0cfcd", "#e9edf3"  # tints on white: 27% of 514f45, 10% of BLUE
+plt.rcParams.update({"font.size": 9.5, "font.family": "DejaVu Sans", "pdf.fonttype": 42, "text.color": INK})
 
 
 def row_state(i: int) -> dict:
@@ -36,10 +36,10 @@ def arc_point(sa: dict, sb: dict, tau: float) -> dict:
 
 def colour(k, tau_is_mid: bool) -> str:
     if k == "apex" or k[0] == 2:
-        return TEAL  # the four oscillators on which s_a and s_b agree
+        return BLUE  # the four oscillators on which s_a and s_b agree
     if k[0] == 0:
-        return ORANGE
-    return PURPLE
+        return RED
+    return OCHRE
 
 
 def draw_state(ax, z: dict, title: str) -> None:
@@ -73,17 +73,17 @@ def draw_volume(ax) -> None:
     t = np.linspace(0, 2 * np.pi, 800)
     for sgn in (-1, 1):
         x, y = sgn * cx + R * np.cos(t), R * np.sin(t)
-        ax.fill(x, y, color="#e6f2f1", zorder=0, lw=0)
+        ax.fill(x, y, color=PALE, zorder=0, lw=0)
         keep = ~((np.abs(y) < h) & (sgn * x < 0))  # leave the mouth of the arc open
         xs, ys = np.where(keep, x, np.nan), np.where(keep, y, np.nan)
-        ax.plot(xs, ys, color=TEAL, lw=1.3, zorder=1)
+        ax.plot(xs, ys, color=BLUE, lw=1.3, zorder=1)
     x0 = cx - np.sqrt(R**2 - h**2)
-    ax.fill_between([-x0, x0], [-h, -h], [h, h], color="#e6f2f1", lw=0, zorder=0)
-    ax.plot([-x0, x0], [h, h], color=TEAL, lw=1.3)
-    ax.plot([-x0, x0], [-h, -h], color=TEAL, lw=1.3)
-    ax.plot([-cx, cx], [0, 0], color=TEAL, lw=1.0, ls=(0, (3, 2)))
+    ax.fill_between([-x0, x0], [-h, -h], [h, h], color=PALE, lw=0, zorder=0)
+    ax.plot([-x0, x0], [h, h], color=BLUE, lw=1.3)
+    ax.plot([-x0, x0], [-h, -h], color=BLUE, lw=1.3)
+    ax.plot([-cx, cx], [0, 0], color=BLUE, lw=1.0, ls=(0, (3, 2)))
     for x in (-cx, cx):
-        ax.plot(x, 0, "o", color=TEAL, ms=5)
+        ax.plot(x, 0, "o", color=BLUE, ms=5)
         ax.text(x, 0.9, "binary state", ha="center", fontsize=8.5, color=INK)
         ax.text(x, -1.02, r"weight $\asymp\varepsilon^{7/2}$", ha="center", fontsize=8.5, color=INK)
     ax.text(0, 0.3, "arc", ha="center", fontsize=8.5, color=INK)

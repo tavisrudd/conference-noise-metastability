@@ -38,7 +38,7 @@
     },
     "verification/evidence/simulation/SHA256SUMS": {
       "bytes": 1580,
-      "sha256": "5b670bae58c1c44da09f42b2869567c6a95b1f33691f28d406f5564ac1671fee"
+      "sha256": "5caa35b821dfa4f2f347aa551182761f0bd23ec507756c67e85fcfa79db34a76"
     },
     "verification/evidence/simulation/data/eps-0.0003125.json": {
       "bytes": 2326,
@@ -85,8 +85,8 @@
       "sha256": "b74d85f9cebae31db92e077e7db8bb3253b3c5db43d228cb1d8de1b0c8d5de90"
     },
     "verification/evidence/simulation/figure.py": {
-      "bytes": 6766,
-      "sha256": "da6646fee9339634a54c0797c101f641adf891c9069f84b3b15cb53f9af666e3"
+      "bytes": 8580,
+      "sha256": "c4683f5df15a890543e7b9111929e42479bd656b1c21c14b5c5b09f99c1bb795"
     },
     "verification/evidence/simulation/run.sh": {
       "bytes": 1046,

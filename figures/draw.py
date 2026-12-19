@@ -6,6 +6,9 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyArrowPatch
 
 out = Path(__file__).parent
+BLUE, OCHRE, INK, MUTED = "#254c87", "#94712b", "#282820", "#514f45"
+# Tints on white: 72%, 30% and 12% of MUTED, 12% of OCHRE.
+EDGE, FAINT, GRID, PALE_OCHRE = "#828079", "#cbcac7", "#eaeae9", "#f2eee6"
 plt.rcParams.update(
     {
         "font.size": 10.5,
@@ -13,6 +16,11 @@ plt.rcParams.update(
         "axes.spines.top": False,
         "axes.spines.right": False,
         "pdf.fonttype": 42,
+        "axes.edgecolor": INK,
+        "axes.labelcolor": INK,
+        "text.color": INK,
+        "xtick.color": INK,
+        "ytick.color": INK,
     }
 )
 
@@ -38,16 +46,15 @@ def draw_landscapes() -> None:
         ax6.plot(
             [pts[u, 0], pts[v, 0]],
             [pts[u, 1], pts[v, 1]],
-            color="#626e77",
+            color=EDGE,
             lw=1.35,
-            alpha=0.85,
             zorder=1,
         )
     ax6.scatter(
         pts[:, 0],
         pts[:, 1],
         s=52,
-        facecolor="#193c52",
+        facecolor=BLUE,
         edgecolor="white",
         linewidth=0.9,
         zorder=3,
@@ -57,7 +64,7 @@ def draw_landscapes() -> None:
     ax6.set_title(
         "Order 6: dodecahedral Morse wells\nEnergy barriers: escape time exponential in $1/\\varepsilon$",
         fontsize=10.2,
-        color="#193c52",
+        color=INK,
         pad=8,
     )
     ax6.text(
@@ -67,7 +74,7 @@ def draw_landscapes() -> None:
         ha="center",
         va="center",
         fontsize=8.8,
-        color="#475569",
+        color=MUTED,
     )
 
     # --- Right panel: Order 10 doubled K_6 ---
@@ -89,16 +96,15 @@ def draw_landscapes() -> None:
                     q,
                     connectionstyle=f"arc3,rad={rad}",
                     arrowstyle="-",
-                    color="#94a3b8",
+                    color=FAINT,
                     lw=0.85,
-                    alpha=0.38,
                     zorder=1,
                 )
                 ax10.add_patch(arc)
 
     # Highlight one doubled circle (pair (0, 1)) = 2 flat arcs
     p0, p1 = verts[0], verts[1]
-    for rad, col in ((0.22, "#156b70"), (-0.22, "#b16c2e")):
+    for rad, col in ((0.22, BLUE), (-0.22, OCHRE)):
         arc = FancyArrowPatch(
             p0,
             p1,
@@ -106,7 +112,6 @@ def draw_landscapes() -> None:
             arrowstyle="-",
             color=col,
             lw=2.5,
-            alpha=0.95,
             zorder=2,
         )
         ax10.add_patch(arc)
@@ -117,10 +122,10 @@ def draw_landscapes() -> None:
         xy=(-0.62, 0.86),
         xytext=(-1.23, 1.05),
         fontsize=8.4,
-        color="#156b70",
+        color=BLUE,
         ha="left",
         va="center",
-        arrowprops=dict(arrowstyle="->", color="#156b70", lw=1.0),
+        arrowprops=dict(arrowstyle="->", color=BLUE, lw=1.0),
     )
 
     # Six prominent junction nodes carrying 1/6 mass each
@@ -128,8 +133,8 @@ def draw_landscapes() -> None:
         verts[:, 0],
         verts[:, 1],
         s=340,
-        facecolor="#156b70",
-        edgecolor="#193c52",
+        facecolor=BLUE,
+        edgecolor=INK,
         linewidth=1.8,
         zorder=4,
     )
@@ -151,7 +156,7 @@ def draw_landscapes() -> None:
     ax10.set_title(
         "Order 10: doubled $K_6$ minimum-energy graph\nNo barrier: escape time of order $\\varepsilon^{-3/2}$",
         fontsize=10.2,
-        color="#193c52",
+        color=INK,
         pad=8,
     )
     ax10.text(
@@ -161,7 +166,7 @@ def draw_landscapes() -> None:
         ha="center",
         va="center",
         fontsize=8.8,
-        color="#475569",
+        color=MUTED,
     )
 
     fig.savefig(out / "landscapes.pdf")
@@ -171,19 +176,19 @@ def draw_landscapes() -> None:
 def draw_tube() -> None:
     t = np.linspace(0.035, np.pi / 2 - 0.035, 600)
     fig, ax = plt.subplots(1, 2, figsize=(8.4, 2.8), constrained_layout=True)
-    ax[0].plot(t, 1 / np.sin(2 * t) ** 3, color="#176b70", lw=2.4)
+    ax[0].plot(t, 1 / np.sin(2 * t) ** 3, color=BLUE, lw=2.4)
     ax[0].set_yscale("log")
     ax[0].set_ylabel(r"Relative tube mass $\sin^{-3}(2\tau)$")
     ax[0].set_title("Fluctuations favor the junctions", fontsize=11)
-    ax[1].plot(t, np.sin(2 * t) ** 3, color="#b16c2e", lw=2.4)
-    ax[1].fill_between(t, np.sin(2 * t) ** 3, color="#b16c2e", alpha=0.12)
+    ax[1].plot(t, np.sin(2 * t) ** 3, color=OCHRE, lw=2.4)
+    ax[1].fill_between(t, np.sin(2 * t) ** 3, color=PALE_OCHRE)
     ax[1].set_ylabel(r"Relative resistance $\sin^3(2\tau)$")
     ax[1].set_title("Resistance lies along the arc", fontsize=11)
     for a in ax:
         a.set_xlabel(r"Circle coordinate $\tau$")
         a.set_xlim(0, np.pi / 2)
         a.set_xticks([0, np.pi / 4, np.pi / 2], ["0", r"$\pi/4$", r"$\pi/2$"])
-        a.grid(alpha=0.15)
+        a.grid(color=GRID)
     fig.savefig(out / "tube.pdf")
     plt.close(fig)
 
