@@ -33,6 +33,7 @@ verify-diagnostics:
 manuscript:
 	$(PDFLATEX) $(SOURCE)
 	$(PDFLATEX) $(SOURCE)
+	$(PDFLATEX) $(SOURCE)
 
 illustrated:
 	$(PDFLATEX) main_illustrated.tex

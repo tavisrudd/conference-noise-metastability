@@ -1,0 +1,31 @@
+<main id="reader" class="noise-guide">
+<div class="trail"><a href="@paper">← Noise Chooses Six States</a><span>Proof explorer</span></div>
+<div class="chapters">
+  <a href="@route#thm:graph" data-step="graph"><small>Theorem 2.1</small>Ground-state graph</a>
+  <a href="@route#thm:bridge" data-step="bridge"><small>Theorem 3.1</small>Restoring rates</a>
+  <a href="@route#connections" id="indexLink">Theorem index ↓</a>
+</div>
+<span id="guideTitle" hidden></span>
+<div class="spread">
+<figure>
+<div class="legend"><span id="figtitle">Choose two states</span><i id="kind">exact example</i></div>
+<div id="model" class="picture"><svg id="scene" viewBox="0 0 600 310" aria-label="Six states with two arcs per pair and the ten oscillator phases"></svg></div>
+<div class="measure"><span id="pair"></span><output id="energy"></output></div>
+<label class="track"><span id="start"></span><input id="travel" type="range" min="0" max="180" value="64" aria-label="Position along the chosen arc"><span id="end"></span></label>
+<div class="controls"><button id="flip">Other arc</button><button id="middle">Midpoint</button><button id="reset">Reset</button></div>
+<figcaption id="caption"></figcaption>
+</figure>
+<div id="argument">
+<div class="legend"><span id="number"></span><a id="page"></a></div>
+<div id="title-graph">
+<h3>Thirty paths at minimum energy</h3>
+<p>Ten oscillators have six binary ground states. Two arcs join each pair. <strong>The energy stays at its minimum along both.</strong></p>
+</div>
+<div id="title-bridge" hidden>
+<h3>Three restoring rates vanish at each endpoint</h3>
+<p>Along the same path the energy stays flat. Approach either end and <strong>three more directions lose their linear restoring force.</strong></p>
+</div>
+<div id="text"></div>
+<div class="more"><a id="seeLean" href="@route#formal"></a><a id="plate" aria-haspopup="dialog"></a></div>
+</div>
+</div>

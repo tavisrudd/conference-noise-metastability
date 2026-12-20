@@ -18,7 +18,6 @@ Weak noise nevertheless picks out the six binary states, and the oscillators hop
 
 \begin{theorem}[Main Theorem]\label{thm:main}%
 \coverage{absent}%
-\uses{thm:graph, thm:mass, thm:markov}%
 For ten oscillators coupled by the conference matrix of order ten and driven by noise of strength $\varepsilon$:
 \begin{enumerate}
  \item \emph{Ground states.} The zero set of $U$ is the network of thirty arcs joining the six binary states, two arcs joining each pair, in the pattern of a doubled complete graph $K_6$.
@@ -99,7 +98,7 @@ Modulo common phase, the ground-state locus of \eqref{eq:model} at $n=10$ is the
  \M=\bigcup_{a<b}\{[s_a\cos\tau+i s_b\sin\tau]:\tau\in\R/\pi\Z\}.
 \]
 These circles meet only at the six binary vertices, and each circle minus its two binary vertices is two open geodesic arcs. Thus $\M$ is the disjoint union of six binary points and thirty open arcs, with the incidence of the doubled complete graph $K_6$: two arcs join every pair of vertices. The energy is $-15$ throughout.
-\end{theorem}
+\end{theorem}\ReaderPlate{1}\ReaderInteractive{graph}
 \begin{proof}
 Each sign vector saturates \eqref{eq:defect}. For any two, a quadrature combination remains in the positive eigenspace and has unit-modulus coordinates, proving inclusion and saturation. Conversely every ground state is a unit-modulus vector of \eqref{eq:additive}. If $f_{ij}$ depends only on $i$ (or only on $j$), normalize $z_0=1$. The three unit values $u,v,w$ then sum to $z_0=1$; since $|u|=1$ gives $1/u=\bar u$, their reciprocals also sum to $1$, so
 \[
@@ -133,23 +132,25 @@ Along the arc $z=s_a\cos\tau+i s_b\sin\tau$ of the order-ten network, $0<\tau<\p
  \lambda^\pm(\tau)=3\bigl(1\pm\sqrt{1-\tfrac89\sin^2(2\tau)}\bigr),\qquad\text{each with multiplicity }3,
 \end{equation}
 and $0$ and $6$, each with multiplicity $2$. On the quotient by common rotation, one zero eigenvalue remains, along the arc, and the normal Hessian $H_\perp(\tau)$ has the eight positive eigenvalues $6$ (twice) and $\lambda^\pm(\tau)$ (three times each).
-\end{theorem}
+\end{theorem}\ReaderPlate{2}\ReaderInteractive{bridge}
 \begin{proof}
 Because $\widehat C\one=3\one$ and $\widehat C(\one_S,-\one_T)^\top=3(\one_S,-\one_T)^\top$, we have $A\one_S=3\one_S$, $B\one_T=3\one_T$, $R\one_T=0$ and $R^\top\one_S=0$. Hence the diagonal of the switched Hessian is $3I$, and the switched Hessian is $3I-W$ with $W=\left(\begin{smallmatrix}A&cR\\cR^\top&B\end{smallmatrix}\right)$ and $c=\cos2\tau$. The identity $\widehat C^2=9I$ gives $A^2+RR^\top=9I$, $B^2+R^\top R=9I$ and $AR=-RB$. So $RR^\top=9I-A^2$ has eigenvalue $0$ on $\one_S$ and $8$ on its complement, three times, and it commutes with $A$. If $Au=au$ and $RR^\top u=8u$, then $v=R^\top u/\sqrt8$ satisfies $Bv=-av$, and $W$ acts on $\operatorname{span}\{u,v\}$ with eigenvalues $\pm\sqrt{a^2+8c^2}=\pm3\sqrt{1-\tfrac89\sin^2(2\tau)}$, using $a=-1$. On the orthogonal complement $\ker R^\top\oplus\ker R$, $W$ acts as $A\oplus B$ with $A^2=9I$ and $B^2=9I$, so its remaining eigenvalues are $\pm3$; since $\tr W=0$, each occurs twice. This gives \eqref{eq:rates} and the eigenvalues $0$ and $6$. The common rotation is one of the two zero modes, and the tangent of the arc is the other. The block reduction is classical two-projection algebra~\cite{halmos}.
 \uses{thm:graph}%
-\imports{Halmos:two-subspaces}%
+\imports{Halmos:two-subspaces}\ReaderCites{halmos}%
 \end{proof}
 
 The other arc of the same circle, $\pi/2<\tau<\pi$, has the same restoring rates: $z(\pi-\tau)=-\overline{z(\tau)}$, and $E$ is invariant under complex conjugation and common rotation.
 
 The same argument applies to any conference matrix and any two binary eigenvectors of it. The role of $\tfrac89$ is then played by the eigenvalues of $RR^\top/\ell^2$, the squared singular values of the normalized cut block, which are the intensity transmission eigenvalues of the linear-optical networks of the companion paper \emph{Balanced Cuts of Conference Matrices}~\cite{rudd}.
 
+\ReaderScope{par:arc-speed}{Quotient arc speed}%
 At a binary state ($\tau\to0$) three restoring rates vanish, $\lambda^-(\tau)\sim\tfrac43\sin^2(2\tau)$: these are the three extra soft directions that, with the arc itself, make the four soft directions of the key idea. The speed along the arc in the quotient metric is $v=2\sqrt{|S||T|/10}=\sqrt{48/5}$, since the lifted phase derivatives are $\pm1$ and the mean is subtracted, and the arc length is $L=v\pi/2=2\sqrt{15}\pi/5$. Since $\lambda^+\lambda^-=8\sin^2(2\tau)$, the determinant of the normal Hessian and the Gaussian volume of the tube per unit arc length are
 \begin{equation}\label{eq:weight}
  \sqrt{\det H_\perp(\tau)}=96\sqrt2\,\sin^3(2\tau),\qquad
  w(\tau)=\frac{(2\pi)^4}{96\sqrt2\,\sin^3(2\tau)}\qquad(0<\tau<\pi/2).
 \end{equation}
 At noise $\varepsilon$ the tube around a piece of arc of length $\dd s$ carries weight $\varepsilon^4w\,\dd s$. Every open arc is normally attracting, but $w$ diverges like the inverse cube of the distance to a binary endpoint (Figure~\ref{fig:tube}), so the tube picture cannot describe the junctions: there the quartic growth of the energy governs the mass (Section~\ref{sec:junction}).
+\ReaderScopeEnd %
 
 \begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figures/tube.pdf}\caption{Complementary roles of the cut spectrum on a regular arc. Transverse volume scales as $\sin^{-3}(2\tau)$, whereas resistance per unit length scales as $\sin^3(2\tau)$. These are regular-arc limiting expressions, not finite-temperature densities at the junctions.}\label{fig:tube}\end{figure}
 
@@ -252,7 +253,7 @@ with equality exactly when $f'$ is proportional to $1/\sigma_e$: the voltage cha
 
 \begin{theorem}[Two-sided capacity asymptotic]\label{thm:cap}%
 \coverage{absent}%
-\uses{thm:bridge}%
+%
 For every fixed $\delta\in(0,\delta_1]$ and every $a\in\R^6$,
 \begin{equation}\label{eq:cap}
  \lim_{\varepsilon\downarrow0}\varepsilon^{-5}\mathcal C_{\varepsilon,V}^{\delta}(a)=\sum_{e=ij} g_{e,\delta,V}(a_i-a_j)^2.
@@ -285,7 +286,7 @@ where $\D_{\varepsilon,V}(h,f)$ is the polarized form. By the maximum principle 
 \begin{theorem}[Barrierless mean transition time]\label{thm:time}%
 \coverage{fragment}%
 \lean{firstPassage_limit, firstPassage_limit_symmetric}%
-\uses{thm:cap}%
+%
 For the diffusion \eqref{eq:generator}, with $T_B$ the hitting time of $B$,
 \begin{equation}\label{eq:time}
  \lim_{\varepsilon\downarrow0}\varepsilon^{3/2}\mathbb E_{\nu_{A,B}}T_B
@@ -300,7 +301,7 @@ The mean hitting time $u(x)=\mathbb E_xT_B$ solves $-L_{\varepsilon,V}u=1$ on $B
 \]
 Since $0\le h\le1$, $h=1$ on $A$, $h=0$ on $B$, and Theorem~\ref{thm:mass} shows that mass outside the six balls is $o(\varepsilon^{7/2})$, the right-hand side is asymptotic to $m_\star\varepsilon^{7/2}e^{-V(s_i)}$. The capacity is $\mathcal C_{\varepsilon,V}^\delta(a)$ for $a_i=1$ and $a_j=0$ ($j\ne i$), which by Theorem~\ref{thm:cap} is asymptotic to $\varepsilon^5\sum_{e\ni i}g_{e,\delta,V}$. Dividing yields \eqref{eq:time}; at $V=0$, each vertex has $10$ incident arcs of conductance $g$.
 \uses{thm:mass, thm:cap}%
-\imports{Bovier:capacitary-identity}%
+\imports{Bovier:capacitary-identity}\ReaderCites{bovier}%
 \end{proof}
 
 In physical units, with coupling strength $J$ and noise diffusivity $D$ (Section~\ref{sec:geometry}), $\varepsilon=D/J$ and the time unit is $1/J$, so at $V=0$ the mean transition time of Theorem~\ref{thm:time} is about $(m_\star/(10g))\,J^{1/2}D^{-3/2}\approx2.2\,J^{1/2}D^{-3/2}$. Halving the noise diffusivity multiplies it by $2^{3/2}\approx2.8$; an Arrhenius time $e^{\Delta E/\varepsilon}$ would be squared.
@@ -342,7 +343,6 @@ Overlap set & overlap $|s_i^\top z|/10>0.95$ & simulation (Figure~\ref{fig:switc
 
 \begin{theorem}[Local Poincar\'e inequality at a quartic junction]\label{thm:poincare}%
 \coverage{absent}%
-\uses{lem:static}%
 At each binary state $s_i$ ($d=4$), and more generally at each vertex of a landscape satisfying the hypotheses of Theorem~\ref{thm:general}, there exist constants $\delta_0,c_0,c,C>0$ independent of $\varepsilon$ and $\delta$ such that for all $\delta\in(0,\delta_0]$ and all $\varepsilon\in(0,c_0\delta^4]$, every $\psi\in H^1(\widetilde A_i^\delta)$ satisfies
 \begin{equation}\label{eq:poincare}
  \operatorname{Var}_{\mu_i^{\varepsilon,\delta}}(\psi)
@@ -366,6 +366,7 @@ where the sum runs over the arcs $e$ incident to $i$, parallel arcs counted sepa
 \begin{theorem}[Resolvent and finite-dimensional Markov-chain convergence]\label{thm:markov}%
 \coverage{fragment}%
 \lean{chainGenerator_dirichlet, chainGenerator_selfAdjoint, chainGenerator_stationary, chainResolvent_bijective, symmetricSemigroup_kolmogorov, symmetricSemigroup_autocorrelation}%
+\uses{thm:poincare} %
 For the diffusion \eqref{eq:generator} of ten oscillators, fix any $\lambda>0$, any $\delta\in(0,\delta_0]$ with $\delta_0$ as in Theorem~\ref{thm:poincare}, and $\mathsf v=(\mathsf v_1,\ldots,\mathsf v_6)\in\R^6$, extended to $\mathsf v_\delta(x)=\mathsf v_i$ on $\widetilde A_i^\delta$ and $0$ on $\mathcal E_\delta^c$. Let $f_{\varepsilon,\delta}=(\lambda-\varepsilon^{-3/2}L_{\varepsilon,V})^{-1}\mathsf v_\delta$ and $a=(\lambda-Q)^{-1}\mathsf v\in\R^6$. Then
 \begin{equation}\label{eq:resolvent}
  \lim_{\varepsilon\downarrow0}\bigl\|f_{\varepsilon,\delta}-a_{\iota_\delta}\bigr\|_{L^2(\mu_{\varepsilon,V})}=0,
@@ -396,7 +397,7 @@ It vanishes exactly when two coordinates lie in $\{0,\pi\}$, that is, on the edg
 
 \begin{theorem}[Quartic junction graph principle]\label{thm:general}%
 \coverage{absent}%
-\uses{thm:time, thm:poincare}%
+%
 Let $U\ge0$ be a smooth potential on a compact flat $N$-torus whose zero set $\M=\{U=0\}$ is a nonempty finite graph of embedded geodesic arcs, with vertex set $\mathcal I$ and positive normal Hessian $H_\perp(s)$ along each open arc. Assume every vertex $i$ is incident to at least one edge, and edges join distinct vertices (parallel edges are allowed). Suppose that at each vertex $i$, the Hessian $D^2 U(i)$ has kernel of common dimension $d>2$ and a positive fast block $H_{f,i}$ of dimension $f=N-d$. Minimize the fast variables locally in orthogonal vertex coordinates to obtain $U_{{\rm eff},i}(x)$. Assume:
 \begin{itemize}
  \item[(a)] the incident geodesic arcs occupy whole line germs at each vertex $i$, forming a finite union $\mathcal L_i$ of lines through the origin in $\ker D^2 U(i)$;
@@ -431,6 +432,7 @@ The graph need not be connected, and nothing is assumed about critical points of
 
 \begin{lemma}[The order-ten landscape satisfies the hypotheses]\label{lem:ten-check}%
 \coverage{absent}%
+\uses{thm:graph} %
 The energy $U=E+15$ of ten oscillators on $\mathbb T^{10}/S^1$ satisfies the hypotheses of Theorem~\ref{thm:general} with $N=9$, $d=4$ and $f=5$. The vertices are the six binary states, the arcs are the thirty arcs of Theorem~\ref{thm:graph}, the fast Hessian is $H_{f,i}=6I_5$, and $m_i=m_\star$ for every $i$.
 \end{lemma}
 \begin{proof}
@@ -440,8 +442,8 @@ The quotient $\mathbb T^{10}/S^1$ with the metric of the horizontal subspace $\o
 
 \begin{proof}[Proof of Theorem~\ref{thm:markov}]
 By Lemma~\ref{lem:ten-check}, Theorem~\ref{thm:general} applies with $\mathcal I$ the six binary states, $\widetilde m_i=m_\star e^{-V(s_i)}$ and timescale $\varepsilon^{-(d+2)/4}=\varepsilon^{-3/2}$. Its item~3 is \eqref{eq:resolvent} and the stationary statement, and its item~4 is the statement for the conditioned start.
-\uses{thm:general, lem:ten-check}%
 \proves{thm:markov}%
+\uses{thm:general, lem:ten-check}%
 \end{proof}
 
 The case $d=2$ is the borderline case of the counting of~\cite{moessner}: the quartic integral diverges logarithmically (giving vertex mass of order $\varepsilon^{(f+1)/2}\log(1/\varepsilon)$ against arc mass $\varepsilon^{(f+1)/2}$, so vertices win only logarithmically) and Theorem~\ref{thm:general} does not apply. In the language of real log canonical thresholds this is multiplicity two. The XY four-spin cluster of Moessner and Chalker, whose harmonic weight is $|\sin\theta|^{-1}$~\cite[Sec.~IV.A]{moessner}, has this marginal behaviour. By contrast, the graph regime does not persist at the next admissible order $n=26$ ($\ell=5$) for the Paley(25) conference matrix, which by an exhaustive certified computation admits $130$ binary $+5$ eigenstates whose ground-state locus contains higher-dimensional strata outside the graph hypotheses of Theorem~\ref{thm:general}.
@@ -478,6 +480,7 @@ In particular the spectral gap satisfies
 \end{equation}
 and $\lambda_1=\lambda_2=\lambda_3$ to leading order.
 \end{proposition}
+\ReaderCites{michel}%
 
 The rate $\varkappa e^{-\Delta E/\varepsilon}$ is the Eyring--Kramers rate across a single saddle, so Proposition~\ref{prop:six-arrhenius} says that, to leading order, the slow spectrum is that of the symmetric random walk on the dodecahedron that jumps along each edge at this rate. Here $\varkappa\approx0.0308782$; Appendix~\ref{app:six} gives it in closed form.
 
@@ -526,9 +529,9 @@ Dominated convergence gives $\mu$-mass $\varepsilon^{f/2+d/4}m_ie^{-V(i)}(1+o(1)
 \emph{Step 5: time.} Green's identity for the capacitary measure, as in Theorem~\ref{thm:time}, expresses the mean hitting time as vertex mass divided by capacity, and $(N+1)/2-(f/2+d/4)=(d+2)/4$ gives the timescale $\varepsilon^{-(d+2)/4}$.
 
 Hypothesis~(a) is used in Step~1 (whole lines in the zero set, hence the comparison and the straight entry of the arcs), hypothesis~(b) in Steps~1--2 (quartic scaling and finiteness of $m_i$), $d>2$ in Steps~2--3 (and, for items~3 and~4, through Theorem~\ref{thm:poincare}), the common value of $d$ in Steps~2 and~5, positivity of $H_\perp$ in Steps~3--4, and the requirement that edges join distinct vertices in Step~5, where it makes the sum over arcs at $i$ in the hitting-time limit a sum over arcs that leave $P_i^\delta$ (a loop at $i$ would carry no flux).
-\uses{thm:general-cap}%
-\imports{Bovier:capacitary-identity}%
 \proves{lem:static}%
+\uses{thm:general-cap, thm:time}%
+\imports{Bovier:capacitary-identity}\ReaderCites{bovier}%
 \end{proof}
 
 \paragraph{Standing conventions.}
@@ -556,6 +559,7 @@ Each condition survives a further decrease of $\delta_0$. The remaining constant
 
 Three classical inputs are used. The first is the curvature criterion of Bakry and \'Emery~\cite{bakryemery} in the form valid on a convex domain with Neumann boundary condition; we state the version used and recall its proof, because the boundary term is the point at which convexity enters.
 
+\ReaderScope{par:neumann}{Neumann Poincaré inequality}%
 \begin{lemma}[Neumann Poincar\'e inequality on a convex domain]\label{lem:neumann}%
 \coverage{absent}%
 Let $(N^m,\mathsf g)$ be a Riemannian manifold and $\Omega\subset N^m$ a connected, relatively compact open set with smooth boundary whose second fundamental form $\mathrm{II}(X,X)=\langle\nabla_X\nu,X\rangle$ with respect to the outward unit normal $\nu$ is nonnegative. Let $W$ be smooth on a neighbourhood of $\overline\Omega$ and suppose that
@@ -579,6 +583,7 @@ Integrate over $\Omega$ against $e^{-W}\dvol_{\mathsf g}$. The left side becomes
 \]
 With $-L_W\phi=\lambda_1\phi$ and $\int|\nabla\phi|^2e^{-W}=\lambda_1\int\phi^2e^{-W}$ this reads $\lambda_1^2\ge\varrho\lambda_1$, so $\lambda_1\ge\varrho$.
 \end{proof}
+\ReaderScopeEnd %
 
 The second input is the bounded-perturbation principle of Holley and Stroock~\cite{holleystroock}, used only in the following elementary form. If $\mu_1,\mu_2$ are finite measures on the same space with $a\,\mu_1\le\mu_2\le b\,\mu_1$ for constants $0<a\le b$, and $\int|\phi-m|^2\dd\mu_1\le P\int|\nabla\phi|^2\dd\mu_1$ where $m$ is the $\mu_1$-mean of $\phi$, then
 \begin{equation}\label{eq:junction-hs}
@@ -821,8 +826,8 @@ where the last step uses $\varepsilon^{1/2}\le\delta^2$ and the fact that each p
 \end{equation}
 
 \emph{Step 3: the full inequality.} Apply \eqref{eq:junction-reduction} with $P=\kappa\delta^2$. Since $\varepsilon\le\delta^2\le1$, the maximum there is at most $\kappa\delta^2$, and $\int_{\widetilde A^\delta}|\nabla\psi|^2\dd\mu^{\varepsilon,\delta}=\D_{\varepsilon,V}(\psi;\widetilde A^\delta)/(\varepsilon Z^{\varepsilon,\delta})$. This is \eqref{eq:poincare}.
-\uses{lem:static}%
 \proves{thm:poincare}%
+\uses{lem:static, lem:fibre, lem:core, lem:horn, lem:exterior}%
 \end{proof}
 
 The proof uses the constraint $\varepsilon\le c_0\delta^4$ in exactly three places: $4r_0\le\delta$ places the collars inside the ball; $\varepsilon\le\delta^2$ absorbs the fibre term of \eqref{eq:junction-reduction}; and $\varepsilon^{1/2}\le\delta^2$ absorbs the core and exterior constants. Every constant is a $\kappa$ in the sense fixed above, hence independent of $\delta\in(0,\delta_0]$ and of $\varepsilon\in(0,c_0\delta^4]$. For later use we record the uniform two-sided mass bound
@@ -843,7 +848,7 @@ the last bound because $y$ vanishes on the line through $\omega_e$ and $|Dy|\le1
 
 \begin{lemma}[Cylinders: plateau property, masses, capacities]\label{lem:general-cyl}%
 \coverage{absent}%
-\uses{lem:static}%
+%
 The cylinders $\widetilde A_i^{\delta_0}$, $i\in\mathcal I$, are pairwise disjoint by the choice of constants. Then for every $\delta\in(0,\delta_0]$:
 \begin{enumerate}
  \item[(i)] the cylinders $\widetilde A_i^\delta$ are plateau sets, that is, they satisfy (P1) and (P2);
@@ -985,6 +990,7 @@ The capacity limit is proved once, in this generality; Theorem~\ref{thm:cap} is 
 
 \begin{theorem}[Capacity limit on a graph of arcs]\label{thm:general-cap}%
 \coverage{absent}%
+ %
 Assume the hypotheses of Theorem~\ref{thm:general}, let $\delta\in(0,\delta_1]$, and let $P_i^\delta$, $i\in\mathcal I$, be plateau sets. Then for every $a\in\R^{\mathcal I}$
 \begin{equation}\label{eq:general-cap}
  \lim_{\varepsilon\downarrow0}\varepsilon^{-(N+1)/2}\mathcal C^\delta_{\varepsilon,V}(a)=\sum_{e=ij}g_{e,\delta,V}(a_i-a_j)^2 .
@@ -992,6 +998,7 @@ Assume the hypotheses of Theorem~\ref{thm:general}, let $\delta\in(0,\delta_1]$,
 \end{theorem}
 The junction hypotheses enter only through the paragraph on arcs and tubes; the quartic normal form (b) is not used, and condition (P2) is used only in the lower bound.
 
+\uses{lem:tube-limit}%
 \begin{proof}
 Write $\mathcal C_\varepsilon=\mathcal C^\delta_{\varepsilon,V}(a)$. For an arc $e$ from $i$ to $j$, $S_e$ is its segment $s\in[\delta/2,L_e-\delta/2]$. Since $H_\perp$ is bounded, $1/w_e$ is bounded on the arc, so by \eqref{eq:conductances} $g_{e,\delta',V}\to g_{e,\delta,V}$ as $\delta'\to\delta$.
 
@@ -1024,7 +1031,6 @@ Fix $\eta\in(0,\delta/2)$. By (P2) there is $\rho>0$ such that the tube points o
  (a_i-a_j)^2=\Bigl(\int_{\delta-\eta}^{L_e-\delta+\eta}F_e'\dd s\Bigr)^2\le g_{e,\delta-\eta,V}^{-1}\int_{\delta-\eta}^{L_e-\delta+\eta}w_ee^{-V\circ e}|F_e'|^2\dd s,
 \]
 so the term of $e$ on the left of the display above is at least $g_{e,\delta-\eta,V}(a_i-a_j)^2$. Summing over the arcs and letting $\eta\downarrow0$ gives $\liminf_\varepsilon\varepsilon^{-(N+1)/2}\mathcal C_\varepsilon\ge\sum_eg_{e,\delta,V}(a_i-a_j)^2$, which with the upper bound proves \eqref{eq:general-cap}.
-\uses{lem:tube-limit}%
 \end{proof}
 
 \begin{lemma}[Horn-to-tube trace matching]\label{lem:trace}%
@@ -1083,6 +1089,7 @@ The same statement holds at the far end of the arc, with $\delta$ replaced by $L
 
 \begin{lemma}[Harmonic profile and the Dirichlet pairing]\label{lem:profile}%
 \coverage{absent}%
+\uses{thm:general-cap, lem:general-cyl, lem:tube-limit} %
 Let $b\in\R^{\mathcal I}$ and $0<\eta<\delta/4$. Let $\varphi_{e,\eta}$ and $\tilde\phi_\eta$ be the profiles \eqref{eq:junction-profile} and the test function constructed in the proof of Theorem~\ref{thm:general-cap}, for the plateau sets $P_i^\delta=\widetilde A_i^\delta$ of Lemma~\ref{lem:general-cyl}(i) and the values $a=b$. Thus $w_ee^{-V\circ e}\varphi_{e,\eta}'=(b_j-b_i)\,g_{e,\delta+\eta,V}$ on $(\delta+\eta,L_e-\delta-\eta)$ and $\varphi_{e,\eta}'=0$ outside; $\tilde\phi_\eta$ is Lipschitz, independent of $\varepsilon$, with values in $[\min b,\max b]$; it equals $b_i$ on each $\widetilde A_i^\delta$ and $\varphi_{e,\eta}(s)$ on the closed tube $\mathsf T_e=\{s\in[\delta/2,L_e-\delta/2],\ |y_\perp|\le\varrho_{\mathsf T}\}$ about each arc, where $U\ge c_{\mathsf T}|y_\perp|^2$. Its gradient vanishes almost everywhere on the closed neighbourhoods $\mathsf N_k\supset\widetilde A_k^\delta$ of that proof, equals $\varphi_{e,\eta}'(s)\partial_s$ on $\mathsf T_e$, and is bounded off $\mathsf S=\bigcup_k\mathsf N_k\cup\bigcup_e\mathsf T_e$, where $U\ge u_{\mathsf S}>0$. Let $\phi_\varepsilon$ be the minimizer of $\D_{\varepsilon,V}$ among $H^1$ functions equal to $b_i$ almost everywhere on $\widetilde A_i^\delta$ for each $i\in\mathcal I$. Then:
 \begin{enumerate}
  \item[(i)] $\D_{\varepsilon,V}(\phi_\varepsilon-\tilde\phi_\eta)=\D_{\varepsilon,V}(\tilde\phi_\eta)-\D_{\varepsilon,V}(\phi_\varepsilon)$ for every $\varepsilon>0$;
@@ -1235,15 +1242,14 @@ For general $\nu_\varepsilon$, use the functions $W_1$ and $w_1$ of Step~8, with
  \Bigl|\int h_\varepsilon D_\varepsilon\dd\mu_i^{\varepsilon,\delta}\Bigr|\le2B\sup_{\varepsilon'}\int_{\{h_{\varepsilon'}>M\}}h_{\varepsilon'}\dd\mu_i^{\varepsilon',\delta}+M\,\frac{\|D_\varepsilon\|_{L^2(\mu_{\varepsilon,V})}}{\mu_{\varepsilon,V}(\widetilde A_i^\delta)^{1/2}}.
 \]
 The last term tends to $0$ by Step~8, and the first is small for large $M$ by uniform integrability. Indicator vectors $\upsilon^{(r)}$ give the claim as before, and the all-ones vector on $\mathcal I$ shows that events on which some index equals $0$ have vanishing probability.
-\uses{lem:static, thm:poincare, lem:general-cyl, lem:slice, lem:tube-limit, lem:trace, lem:profile}%
 \proves{thm:general}%
+\uses{lem:static, thm:poincare, lem:general-cyl, lem:slice, lem:tube-limit, lem:trace, lem:profile}%
 \end{proof}
 
 \paragraph{The cube example.} We verify the constants of the example in Section~\ref{sec:general}.
 
 \begin{proposition}[A cube of quartic junctions]\label{prop:three-torus}%
 \coverage{absent}%
-\uses{thm:general}%
 On the flat torus $(\R/2\pi\Z)^3$ let $U(x)=\sum_{i<j}\sin^2x_i\sin^2x_j$ and $V=0$. The zero set $\M$ is the cube graph on the eight points of $\{0,\pi\}^3$ with every edge doubled, and the hypotheses of Theorem~\ref{thm:general} hold with $N=d=3$ and $f=0$. As $\varepsilon\downarrow0$:
 \begin{enumerate}
  \item $Z_{\varepsilon,0}\sim4\,\Gamma(\tfrac14)^3\,\varepsilon^{3/4}$, the Gibbs measure converges to the uniform law on the eight vertices, and $U/\varepsilon$ converges in law to $\operatorname{Gamma}(3/4,1)$;
@@ -1286,6 +1292,7 @@ The omitted $i=0$ field equation is redundant: summing $z_i(C_6w)_i-w_i(C_6z)_i$
 \begin{theorem}[Order-six degree saturation and dodecahedral network]\label{thm:six-census}%
 \coverage{fragment}%
 \lean{orderSixConference_diag, orderSixConference_symm, orderSixConference_sq, binaryEnergy_census, twoByTwo_singular_count, twoByTwo_singular_per_pair, twoByThree_injective, threeByThree_nonsingular, binaryConfiguration_sixPhaseEnergy, sixPhaseEnergy_thirds, minimumPhaseTable_shape, minimumPhase_energy, minimumPhase_sixPhaseEnergy, minimumPhase_distinct, petersenAdjacent_degree, petersenLabel_injective, minimumAdjacent_iff_petersen, representative_minima_adjacent, sixPhaseEnergy_torusSlice}%
+ %
 The scheme defined by \eqref{eq:six-prod}--\eqref{eq:six-field} in $\mathbb P^5_z\times\mathbb P^5_w$ is zero-dimensional of degree $252$. Its boundary consists of $30$ isolated length-two points, and its interior consists of $192$ reduced points: $32$ binary points, $40$ three-phase points, and $120$ quartic points. Exactly $132$ satisfy $|z_j|=1$ in the chart $z_0=w_0=1$, all Morse modulo rotation: $20$ global minima at $E=-6$, $30$ index-one saddles at $E=-\sqrt{13+16\sqrt2}$, $32$ binary equilibria ($6$ at $-5$, $10$ at $-3$, $10$ at $+3$, $6$ at $+5$), $20$ maxima at $E=+6$, and $30$ index-four saddles at $E=+\sqrt{13+16\sqrt2}$. The descending saddle connections between the $20$ minima form the dodecahedral graph $G(10,2)$.
 \end{theorem}
 \begin{proof}
@@ -1335,9 +1342,9 @@ where $B\in\R^{20\times30}$ is the incidence matrix of $G$ oriented by $s\mapsto
 The root column is part of $\Upsilon^\alpha$: the type~II quasimodes of the class combine the non-root wells with the root well, so the full Laplacian $\Delta_G$ appears, not the Laplacian grounded at $\underline m$. Since $G$ is connected, the kernel of $\Delta_G$ is spanned by the constants and the nonzero singular values of $\Upsilon^\alpha$ are $\sqrt{\varkappa\mu_k}$, $k=1,\ldots,19$, which is the number $\#\mathcal U^{(0)}_\alpha=19$ required by the theorem.
 
 \emph{From singular values to eigenvalues.} By~\cite[Theorem~7.1]{michel} the interaction matrix $\mathbf L^\alpha$ has exactly $19$ singular values $\rho_{\alpha,k}(h)=h^{1/2}\zeta_{\alpha,k}(h)e^{-\Delta E/(2h)}$, where $\zeta_{\alpha,k}$ has a classical expansion in $h$ with leading term $\sqrt{\varkappa\mu_k}$; this expansion is the source of the relative error $O(h)$ below. By~\cite[Theorems~5.8 and~2.8]{michel} the nonzero small eigenvalues of $\Delta_\phi$ are the eigenvalues $\rho_{\alpha,k}(h)^2$ of $\mathbf M^\alpha=\mathbf L^{\alpha,*}\mathbf L^\alpha$, up to a factor $1+O(e^{-c/h})$, and the excluded root class contributes the eigenvalue $0$. Thus the eigenvalues of $\Delta_\phi$ are $h\,\varkappa\mu_k\,e^{-\Delta E/h}(1+O(h))$, both lists taken in increasing order; since the symmetric matrix $h^{-1}e^{\Delta E/h}\mathbf M^\alpha$ has a classical expansion in $h$, Weyl's inequality gives the error $O(h)$ for each eigenvalue, also within the multiplicity clusters of $\Delta_G$, and dividing by $h=\varepsilon$ gives the formula for $\lambda_k$. The smallest nonzero root of the characteristic polynomial $\lambda(\lambda-5)^4(\lambda-3)^4(\lambda-2)^5(\lambda^2-6\lambda+4)^3$ of $\Delta_G$ is $\mu_1=3-\sqrt5$, a triple root, which gives \eqref{eq:sixgap}.
+\proves{prop:six-arrhenius}%
 \uses{thm:six-census}%
 \imports{Michel:witten-laplacian}%
-\proves{prop:six-arrhenius}%
 \end{proof}
 
 \paragraph{The constant $\varkappa$.} With the saddle coordinates $a=\tfrac12(\sqrt{2\sqrt2-1}+\sqrt2-1)$ and $b=\tfrac12(\sqrt{2\sqrt2-1}-\sqrt2+1)$ of Appendix~\ref{app:six}, the Hessian factorization gives $\det H_m=9$, $|\lambda_-(H_s)|=2-2a$ and

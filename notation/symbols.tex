@@ -2,141 +2,141 @@
 \ReaderSymbol{paper-start}{\varepsilon}
   {Noise diffusivity}{Positive real parameter}
   {Each oscillator receives independent noise with amplitude $\sqrt{2\varepsilon}$ in the rescaled time unit.}
-  {The weak-noise limit takes $\varepsilon$ down to zero.}
+  {}
   {eq:sde}
 \ReaderSymbol{paper-start}{\varepsilon^{-3/2}}
   {Switching time scale}{Positive time factor}
   {To observe the limiting six-state walk at time $t$, sample the ten oscillators at time $\varepsilon^{-3/2}t$.}
-  {The convergence concerns any finite set of observation times, from stationarity or equilibrium in a valley.}
+  {}
   {thm:main}
 \ReaderSymbol{paper-start}{d}
   {Soft dimension}{Integer}
-  {The number of independent directions in which the quadratic energy vanishes at each junction.}
-  {The general switching result assumes the same $d>2$ at every junction. Ten oscillators give $d=4$.}
+  {The common dimension of the Hessian kernel at the junctions. The general switching theorem assumes $d>2$.}
+  {}
   {sec:general}
 \ReaderSymbol{paper-start}{\varepsilon^{-(d+2)/4}}
   {General switching time scale}{Positive time factor}
-  {The ratio of junction weight to arc conductance determines how much to accelerate time.}
-  {For the quartic junction graphs of the theorem, $d>2$. Substituting $d=4$ gives $\varepsilon^{-3/2}$.}
+  {The factor that accelerates the diffusion clock to observe the limiting vertex chain when the common soft dimension satisfies $d>2$.}
+  {}
   {thm:general}
 
 % Introduction. Matrix and energy conventions also cover the comparison of orders.
 \ReaderSymbol{sec:intro}{\varepsilon}
   {Noise diffusivity}{Positive real parameter}
   {With pair strength $J$ and original diffusivity $D$, the time change gives $\varepsilon=D/J$. The noise amplitude becomes $\sqrt{2\varepsilon}$.}
-  {Couplings have unit magnitude after rescaling.}
+  {}
   {eq:sde}
 \ReaderSymbol{sec:intro}{J}
   {Pair strength}{Positive real number}
   {The common magnitude of the pair couplings before rescaling time.}
-  {The model uses no division by the oscillator count.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{D}
   {Original noise diffusivity}{Positive real number}
   {Before the time change, the noise amplitude is $\sqrt{2D}$.}
-  {The dimensionless diffusivity is $D/J$.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{\theta_j}
   {Oscillator phase}{Angle modulo $2\pi$}
   {The phase of oscillator $j$. The interaction with oscillator $k$ depends on $\theta_k-\theta_j$.}
-  {There are ten oscillators in the opening equation.}
+  {}
   {eq:sde}
 \ReaderAlias{sec:intro}{\theta_j}{\theta_k}
 \ReaderSymbol{sec:intro}{C}
   {Conference matrix}{Real symmetric matrix of order $n$}
-  {The diagonal is zero. An off-diagonal entry $+1$ means attraction and $-1$ means repulsion.}
-  {$C^2=(n-1)I$. For the ten oscillators this gives $C^2=9I$.}
+  {A real symmetric matrix with zero diagonal, off-diagonal entries $\pm1$, and $C^2=(n-1)I$. The entries $+1$ and $-1$ encode attraction and repulsion, respectively.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{C_{jk}}
   {Pair coupling}{Real matrix entry}
   {The signed strength of the interaction between oscillators $j$ and $k$.}
-  {For distinct oscillators it is $+1$ or $-1$. Self-coupling is zero.}
+  {}
   {eq:model}
 \ReaderSymbol{sec:intro}{n}
   {Network order}{Positive integer}
   {The number of oscillators and the size of the square coupling matrix.}
-  {The introduction compares the cases $n=10$ and $n=6$.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{\ell}
   {Spectral scale}{Positive real number}
   {$\ell=\sqrt{n-1}$ is the common magnitude of the eigenvalues of $C$.}
-  {At order ten the eigenvalues are $3$ and $-3$.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{z}
   {Phasor vector}{Complex vector with $n$ entries}
   {Each entry $z_j=e^{i\theta_j}$ records one oscillator on the unit circle.}
-  {A common rotation multiplies every entry by the same unit complex number.}
+  {}
   {eq:model}
 \ReaderSymbol{sec:intro}{E}
   {Kuramoto energy}{Real function of the phases}
   {$E(\theta)=-\tfrac12 z^*Cz$. Without noise the phases follow its negative gradient.}
-  {The lower bound is $-n\ell/2$. At order ten the minimum is $-15$.}
+  {}
   {eq:model}
 \ReaderSymbol{sec:intro}{U}
   {Energy above the minimum}{Nonnegative real function}
   {$U=E+15$ shifts the ten-oscillator energy so its minimum is zero.}
-  {It vanishes on the thirty ground-state arcs and their endpoints.}
+  {}
   {thm:main}
 \ReaderSymbol{sec:intro}{\mathbb T^{10}/S^1}
   {Phase space modulo rotation}{Nine-dimensional flat torus}
   {Configurations that differ by a common phase represent the same point.}
-  {Removing the common rotation leaves nine independent phase directions.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:intro}{s_i}
   {Binary state}{Ten signs modulo common rotation}
   {Each of the six vertices is represented by a vector of signs giving two opposite phases.}
-  {Each pair of vertices is joined by two ground-state arcs.}
+  {}
   {thm:graph}
 \ReaderAlias{sec:intro}{s_i}{s_j}
 \ReaderSymbol{sec:intro}{K_6}
   {Complete graph}{Graph on six vertices}
   {Every pair of binary states is adjacent. The energy landscape doubles each of the fifteen edges.}
-  {The doubled graph has thirty arcs.}
+  {}
   {thm:main}
 \ReaderSymbol{sec:intro}{\mu_\varepsilon}
   {Stationary law}{Probability measure on the phase quotient}
   {Its density relative to volume is proportional to $e^{-U/\varepsilon}$.}
-  {As the noise vanishes, each of the six binary states receives limiting mass $1/6$.}
+  {}
   {thm:main}
 \ReaderSymbol{sec:intro}{\delta}
   {Valley radius}{Positive real parameter}
-  {This bounds displacement in the four soft directions around a binary state.}
-  {The switching theorem fixes $0<\delta\le\delta_0$ before taking the weak-noise limit.}
+  {The soft radius of a valley, fixed with $0<\delta\le\delta_0$ before taking the weak-noise limit.}
+  {}
   {thm:main}
 \ReaderSymbol{sec:intro}{\widetilde A_i^\delta}
   {Valley of a binary state}{Cylindrical neighbourhood}
-  {The soft coordinates lie within radius $\delta$ of $s_i$. The five remaining coordinates stay near their energy minimiser for those soft coordinates.}
-  {The transverse radius is fixed separately.}
+  {The neighbourhood of $s_i$ with soft displacement at most $\delta$ and fast displacement at most the fixed radius $\delta_f$ from the fast minimizer for that soft displacement.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:intro}{g}
   {Conductance coefficient}{Positive real constant}
-  {A single arc has leading conductance $g\varepsilon^5$, with $g=\sqrt{30}\pi^4/96$.}
-  {Two arcs connect each pair of states, giving jump rate $2g/m_\star$ on the rescaled clock.}
+  {The common leading conductance coefficient at $V=0$. A single full arc has conductance asymptotic to $g\varepsilon^5$, with $g=\sqrt{30}\pi^4/96$.}
+  {}
   {sec:intro}
 \ReaderSymbol{sec:intro}{m_\star}
   {Junction mass coefficient}{Positive real constant}
   {The leading unnormalised weight of one valley is $m_\star\varepsilon^{7/2}$. The coefficient integrates the quartic weight and the five Gaussian directions.}
-  {The six states have the same coefficient, approximately $122.9$, in the unperturbed model.}
+  {}
   {eq:K}
 \ReaderSymbol{sec:intro}{q}
   {Junction quartic}{Homogeneous polynomial of degree four}
   {It gives the leading energy in the four soft directions near a binary state.}
-  {The integral of $e^{-q}$ over these directions is finite.}
+  {}
   {sec:junction}
 \ReaderSymbol{sec:intro}{\varepsilon^{-3/2}}
   {Switching time scale}{Positive time factor}
   {The powers in the valley weight and arc conductance give $\varepsilon^{7/2}/\varepsilon^5=\varepsilon^{-3/2}$.}
-  {This scale applies to the ten-oscillator network.}
+  {}
   {thm:main}
 \ReaderSymbol{sec:intro}{d}
   {Soft dimension}{Integer}
   {The number of directions with vanishing quadratic energy at a junction.}
-  {Here $d=4$. The general switching theorem treats a common dimension $d>2$.}
+  {}
   {sec:general}
 \ReaderSymbol{sec:intro}{V}
   {Perturbing potential}{Fixed smooth real function on the phase quotient}
   {The perturbation adds $\varepsilon V$ to $U$ and weights the stationary density by $e^{-V}$.}
-  {The Main Theorem uses $V=0$.}
+  {}
   {eq:generator}
 
 % Reader metadata only. Each entry names its scope, literal TeX spelling,
@@ -144,158 +144,158 @@
 % A more local label overrides a surrounding label for the same spelling.
 \ReaderSymbol{sec:six}{C_6}
   {Coupling matrix}{Real symmetric matrix of order six}
-  {The five outer oscillators attract along a pentagon. All five attract the apex. The remaining pairs repel.}
-  {Zero diagonal, off-diagonal entries $\pm 1$, and $C_6^2=5I_6$.}
+  {The order-six symmetric conference matrix with zero diagonal and $C_6^2=5I_6$. The five outer oscillators attract along the pentagon, all five attract the apex, and the remaining pairs repel.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{E}
   {Phase energy}{Real function on $\mathbb T^6/S^1$}
   {$E(\theta)=-\tfrac12 z^*C_6z$, where $z_j=e^{i\theta_j}$.}
-  {Common rotation leaves the energy unchanged. Its minimum is $-6$.}
+  {}
   {eq:model}
 \ReaderSymbol{sec:six}{E_{\min}}
   {Minimum energy}{Real scalar}
   {The lowest value of the six-oscillator phase energy is $-6$.}
-  {Exactly twenty minima remain after removing common rotation.}
+  {}
   {thm:six-census}
 \ReaderSymbol{sec:six}{\Delta E}
   {Energy barrier}{Positive energy difference}
-  {Subtract the minimum energy from the energy at an index-one saddle.}
-  {For this network $\Delta E=6-\sqrt{13+16\sqrt 2}\approx 0.0311293$.}
+  {The common energy barrier from a minimum to an index-one saddle, $6-\sqrt{13+16\sqrt2}$.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{\mathbb T^6/S^1}
   {Phase space}{Flat five-dimensional torus}
   {A point represents six phases up to simultaneous rotation.}
-  {The metric comes from the subspace perpendicular to the common rotation direction.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:six}{\varepsilon}
   {Noise diffusivity}{Positive real parameter}
   {Each oscillator receives independent noise with amplitude $\sqrt{2\varepsilon}$.}
-  {The Arrhenius approximation concerns the small-noise limit, with $\varepsilon$ small compared with the barrier.}
+  {}
   {eq:sde}
 \ReaderSymbol{sec:six}{L_{\varepsilon,0}}
   {Diffusion generator}{Differential operator on the quotient torus}
   {$L_{\varepsilon,0}f=\varepsilon\Delta f-\nabla E\cdot\nabla f$.}
-  {The six-oscillator model uses $U=E+6$ and $V=0$. The spectral statement concerns $-L_{\varepsilon,0}$.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:six}{\Delta}
   {Flat Laplacian}{Second-order differential operator}
   {The diffusion term acts on functions of the five independent phase coordinates.}
-  {The generator uses $+\varepsilon\Delta$. The discrete graph Laplacian has a separate symbol $\Delta_G$.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:six}{U}
   {Shifted energy}{Nonnegative real function}
   {Subtract the lowest energy, giving $U=E+6$.}
-  {Its zero set consists of the twenty minima on the quotient.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{V}
   {Perturbation potential}{Smooth real function}
   {The general generator uses the potential $U+\varepsilon V$.}
-  {This section takes $V=0$.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:six}{H_m}
   {Hessian at a minimum}{Symmetric form on a five-dimensional tangent space}
   {The second derivative of the phase energy at one of the twenty minima.}
-  {Common rotation has been removed. All five eigenvalues are positive and $\det H_m=9$.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{H_s}
   {Hessian at a saddle}{Symmetric form on a five-dimensional tangent space}
   {The second derivative of the phase energy at one of the thirty index-one saddles.}
-  {On the quotient one eigenvalue is negative and four are positive.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{\lambda_-}
   {Unstable eigenvalue}{Negative real scalar}
   {The unique negative eigenvalue of the saddle Hessian $H_s$.}
-  {Its absolute value enters the Eyring–Kramers prefactor.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{G}
   {Dodecahedral graph}{Undirected graph}
   {A vertex is a minimum. An edge joins the two minima reached by descending from one saddle.}
-  {Twenty vertices, thirty edges and degree three at every vertex.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{A_G}
   {Adjacency matrix}{Symmetric $20\times20$ matrix}
   {Entry $ij$ is one when minima $i$ and $j$ share an edge of the dodecahedral graph, and zero otherwise.}
-  {Each row sums to three.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{\Delta_G}
   {Graph Laplacian}{Symmetric $20\times20$ matrix}
   {$\Delta_G=3I-A_G$ acts on functions of the twenty minima.}
-  {Its eigenvalues are nonnegative. Constants span the kernel.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{\mu_k}
   {Graph eigenvalue}{Real scalar}
   {The eigenvalues of $\Delta_G$ in increasing order, with multiplicity.}
-  {$0=\mu_0<\mu_1\le\cdots\le\mu_{19}$.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{\varkappa}
   {Eyring–Kramers prefactor}{Positive real scalar}
-  {The factor multiplying $e^{-\Delta E/\varepsilon}$ in the leading rate across one saddle.}
-  {It depends on the minimum and saddle Hessians. Here $\varkappa\approx0.0308782$.}
+  {The coefficient multiplying $e^{-\Delta E/\varepsilon}$ for a single saddle, $|\lambda_-(H_s)|/(2\pi)$ times $\sqrt{\det H_m/|\det H_s|}$.}
+  {}
   {prop:six-arrhenius}
 \ReaderSymbol{prop:six-arrhenius}{\lambda_k}
   {Low eigenvalue}{Real scalar}
   {One of the twenty lowest eigenvalues of $-L_{\varepsilon,0}$, counted with multiplicity.}
-  {For sufficiently small positive noise, $0=\lambda_0<\lambda_1\le\cdots\le\lambda_{19}$.}
+  {}
   {prop:six-arrhenius}
 \ReaderSymbol{prop:six-arrhenius}{\varepsilon_0}
   {Small-noise threshold}{Positive real constant}
   {The proposition asserts existence of a threshold for isolating the twenty low eigenvalues.}
-  {The assertion holds for $0<\varepsilon\le\varepsilon_0$.}
+  {}
   {prop:six-arrhenius}
 \ReaderSymbol{sec:geometry}{E}
   {Phase energy}{Real function of the phases}
   {$E(\theta)=-\tfrac12 z^*Cz$ with $z_j=e^{i\theta_j}$.}
-  {Couplings are unscaled. The ten-oscillator network has minimum energy $-15$.}
+  {}
   {eq:model}
 \ReaderSymbol{sec:geometry}{C}
   {Conference matrix}{Real symmetric matrix of order $n$}
-  {The signs of the off-diagonal entries give the attractive and repulsive couplings.}
-  {Zero diagonal, off-diagonal entries $\pm1$, and $C^2=(n-1)I$.}
+  {The diagonal is zero, the off-diagonal entries are $\pm1$, and $C^2=(n-1)I$. The signs give the attractive and repulsive couplings.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:geometry}{U}
   {Shifted energy}{Nonnegative real function}
   {For ten oscillators $U=E+15$.}
-  {The six binary states and thirty open arcs form its zero set modulo common rotation.}
+  {}
   {thm:graph}
 \ReaderSymbol{eq:additive}{\mu}
   {Grid average}{Complex scalar}
   {The arithmetic mean of the nine cell entries $f_{ij}$.}
-  {In the positive eigenspace the apex entry satisfies $z_0=3\mu$.}
+  {}
   {eq:additive}
 \ReaderSymbol{thm:graph}{\M}
   {Ground-state locus}{Subset of the phase quotient}
   {The union of fifteen circles, one for every unordered pair of binary states.}
-  {Energy is $-15$ throughout. Distinct circles intersect only at shared binary vertices.}
+  {}
   {thm:graph}
 \ReaderSymbol{thm:graph}{\tau}
   {Circle coordinate}{Angle modulo $\pi$}
   {The parameter in $s_a\cos\tau+i s_b\sin\tau$.}
-  {Adding $\pi$ changes every sign together, leaving the quotient point unchanged.}
+  {}
   {thm:graph}
 \ReaderSymbol{sec:bridge}{\tau}
   {Circle coordinate}{Real angle}
   {The parameter giving a position on the circle through a chosen pair of binary states.}
-  {The second arc has the same rates by conjugation and common rotation.}
+  {}
   {sec:bridge}
 \ReaderSymbol{thm:bridge}{\tau}
   {Position on the open arc}{Real angle}
-  {The parameter of $s_a\cos\tau+i s_b\sin\tau$ in the restoring-rate theorem.}
-  {Here $0<\tau<\pi/2$. The binary endpoints are excluded.}
+  {The angle in $s_a\cos\tau+i s_b\sin\tau$ on the open arc $0<\tau<\pi/2$.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{H_\perp}
   {Normal Hessian}{Symmetric form on eight normal directions}
   {The second derivative of energy transverse to the arc after removing common rotation.}
-  {On an open arc its eigenvalues are $6$ twice and each of $\lambda^\pm$ three times.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{\lambda^\pm}
   {Restoring rates}{Two positive real eigenvalues}
   {The two varying rates of the normal Hessian, each with multiplicity three.}
-  {The smaller rate tends to zero at both ends of the open arc.}
+  {}
   {eq:rates}
 \ReaderSymbol{sec:bridge}{w}
   {Tube weight}{Positive function of the arc coordinate}
-  {The Gaussian volume factor per unit of arc length, $w=(2\pi)^4/\sqrt{\det H_\perp}$.}
-  {Valid on the open arc. It diverges near a junction, where the quartic analysis takes over.}
+  {The Gaussian volume factor per unit arc length, $w=(2\pi)^4/\sqrt{\det H_\perp}$, evaluated at an interior point of the arc.}
+  {}
   {eq:weight}
 
 % Explicit aliases for the indexed values that occur in the prose.
@@ -306,126 +306,126 @@
 \ReaderSymbol{fig:switching}{u}
   {Rescaled time}{Time or time lag}
   {The horizontal coordinate is $u=\varepsilon^{3/2}t$. The same clock measures the lag between two observations in panel (b).}
-  {One unit on this axis spans $\varepsilon^{-3/2}$ units of the original time.}
+  {}
   {fig:switching}
 \ReaderSymbol{fig:switching}{t}
   {Elapsed time}{Nonnegative real number}
   {Time along the simulated trajectory before the rescaling $u=\varepsilon^{3/2}t$.}
-  {Panel (a) plots the trajectory against $u$.}
+  {}
   {fig:switching}
 \ReaderSymbol{fig:switching}{c}
   {Leading coefficient}{Positive constant}
   {The red curve in panel (c) predicts the fraction of time spent outside all overlap sets as $c\sqrt{\varepsilon}$.}
-  {The plotted coefficient is approximately $2.37$.}
+  {}
   {fig:switching}
 \ReaderSymbol{fig:quartic}{a}
   {Coordinate along the null line}{Real coordinate in the planar slice}
-  {Moving along the horizontal axis changes the component of $u$ in the direction $(4,-1,-1,-1,-1)/\sqrt{60}$.}
-  {At $b=0$ the quartic vanishes for every $a$.}
+  {The orthonormal phase coordinate along the null line in the plotted slice. It multiplies $(4,-1,-1,-1,-1)/\sqrt{60}$ in the incidence coordinates $u$.}
+  {}
   {fig:quartic}
 \ReaderSymbol{fig:quartic}{b}
   {Transverse coordinate}{Real coordinate in the planar slice}
-  {Moving vertically changes the component of $u$ in the direction $(0,1,-1,0,0)/\sqrt{6}$.}
-  {The shaded region satisfies $q(a,b)\leq 1$.}
+  {The orthonormal transverse phase coordinate in the plotted slice. It multiplies $(0,1,-1,0,0)/\sqrt6$ in the incidence coordinates $u$.}
+  {}
   {fig:quartic}
 \ReaderSymbol{fig:quartic}{r}
   {Radius in the soft space}{Positive distance from the junction}
   {At large radius $r$, each of the three widths transverse to a null line is of order $1/r$.}
-  {The cross-section is of order $r^{-3}$. Panel (b) is schematic.}
+  {}
   {fig:quartic}
 
 % Junctions, capacities and transitions
 \ReaderSymbol{sec:junction}{M}
   {Incidence matrix}{Unsigned $10\times 5$ matrix of the complete graph on five vertices}
   {The row for the pair $ab$ adds two coordinates, so $(Mu)_{ab}=u_a+u_b$.}
-  {After switching at a binary vertex, $x=Mu$ with $\sum_a u_a=0$ gives the four soft coordinates.}
+  {}
   {sec:junction}
 \ReaderSymbol{sec:junction}{\Q}
   {Junction quartic}{Nonnegative homogeneous polynomial of degree four}
-  {The leading energy after minimizing the fast variables is $\Q(u)=(13(\sum_a u_a^2)^2-20\sum_a u_a^4)/8$.}
-  {On $\sum_a u_a=0$ its zero set consists of the five lines generated by permutations of $(4,-1,-1,-1,-1)$.}
+  {For $u\in\mathbb R^5$ with $\sum_a u_a=0$, the degree-four part of $U_{\rm eff}(Mu)$ is $(13(\sum_a u_a^2)^2-20\sum_a u_a^4)/8$. Its zeros are the five lines generated by permutations of $(4,-1,-1,-1,-1)$.}
+  {}
   {eq:quartic}
 \ReaderSymbol{sec:junction}{q}
   {Quartic in phase coordinates}{Function on the four-dimensional soft space}
-  {For $x=Mu$ with $\sum_a u_a=0$, set $q(x)=\Q(u)$.}
-  {Squared lengths change by a factor of three under this map, $\|Mu\|^2=3\|u\|^2$.}
+  {The leading quartic in the soft phase displacement: $q(x)=\Q(u)$ for $x=Mu$ and $\sum_a u_a=0$. The phase metric satisfies $\|x\|^2=3\|u\|^2$.}
+  {}
   {lem:comparison}
 \ReaderSymbol{sec:capacity}{A_i^\delta}
   {Vertex ball}{Closed subset of the phase quotient}
-  {The ball of radius $\delta$ about the binary state $s_i$ carries the prescribed value $a_i$ in the capacity problem.}
-  {The radius satisfies $0<\delta\le\delta_1$ so that the six balls are disjoint.}
+  {The closed ambient ball of radius $0<\delta\le\delta_1$ about $s_i$, on which each capacity test function is held at the prescribed value $a_i$. The cutoff $\delta_1$ is chosen for disjoint balls in straight local arc charts.}
+  {}
   {sec:capacity}
 \ReaderSymbol{sec:capacity}{g_{e,V}}
   {Full arc conductance}{Positive real number}
   {The resistance of the entire arc is $\int_0^L e^{V(e(s))}/w_e(s)\,ds$. Its reciprocal is the conductance.}
-  {The variable $s$ measures arc length. With $V=0$ every full arc has the same conductance.}
+  {}
   {eq:conductances}
 \ReaderSymbol{sec:capacity}{g_{e,\delta,V}}
   {Truncated conductance}{Positive real number}
   {Integrate the resistance density $e^{V(e(s))}/w_e(s)$ from $\delta$ to $L-\delta$ and take the reciprocal.}
-  {As $\delta$ decreases to zero this converges to the full arc conductance $g_{e,V}$.}
+  {}
   {eq:conductances}
 \ReaderSymbol{sec:times}{h}
   {Equilibrium potential}{Real function on the phase quotient}
   {It equals one on the starting ball $A$ and zero on the union $B$ of the other five balls.}
-  {Outside $A\cup B$ it satisfies $L_{\varepsilon,V}h=0$.}
+  {}
   {sec:times}
 \ReaderSymbol{sec:times}{e_{A,B}}
   {Equilibrium measure}{Nonnegative measure on $\partial A$}
   {Pairing the equilibrium potential with a test function vanishing on $B$ in the Dirichlet form gives the integral of that function against this measure.}
-  {Its total mass is the capacity $\operatorname{cap}(A,B)$.}
+  {}
   {sec:times}
 \ReaderSymbol{sec:times}{\nu_{A,B}}
   {Boundary starting law}{Probability measure on $\partial A$}
   {Normalize the equilibrium measure by its mass, $\nu_{A,B}=e_{A,B}/\operatorname{cap}(A,B)$.}
-  {The mean transition time uses this law. A start at the centre of $A$ is a different initial condition.}
+  {}
   {sec:times}
 \ReaderSymbol{sec:poincare}{\widetilde A_i^\delta}
   {Junction cylinder}{Valley in four soft and five fast coordinates}
   {The cylinder follows the fast minimizer $y_i(x)$, with $|x|\le\delta$ and $|y-y_i(x)|\le\delta_f$.}
-  {The fast radius $\delta_f$ stays fixed and small enough for a uniform positive lower bound on the fast Hessian.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:general}{d}
   {Soft dimension}{Common dimension of the vertex Hessian kernels}
-  {At each vertex $i$, $d=\dim\ker D^2U(i)$. The remaining $N-d$ directions have a positive Hessian.}
-  {The principle assumes $d>2$. The cube has $d=3$ and the ten oscillators have $d=4$.}
+  {The common dimension $d=\dim\ker D^2U(i)>2$ of the vertex Hessian kernels.}
+  {}
   {thm:general}
 \ReaderSymbol{thm:general}{\mathcal L_i}
   {Incident lines}{Finite union of lines in $\ker D^2U(i)$}
-  {Near vertex $i$ the incident geodesic arcs occupy whole lines through the origin in the soft space.}
-  {Their union must coincide with the zero set of the local quartic $q_i$.}
+  {The union of whole line germs occupied by the incident geodesic arcs at vertex $i$, continued to lines through the origin in the Hessian kernel. This union is the zero set of $q_i$.}
+  {}
   {thm:general}
 \ReaderSymbol{thm:general}{q_i}
   {Local quartic}{Nonnegative homogeneous polynomial of degree four}
-  {The leading term of the effective potential after local minimization in the fast variables at vertex $i$.}
-  {Its restriction to the unit sphere has positive definite Hessian at every zero direction.}
+  {The homogeneous quartic leading term of the locally minimized potential at vertex $i$. Its zero set consists of the incident lines, and its spherical Hessian is positive definite at each zero direction.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:open}{E}
   {Phase energy}{Real function of the phases modulo common rotation}
   {For $z_j=e^{i\theta_j}$ the energy is $E(\theta)=-\tfrac12 z^*Cz$.}
-  {At order ten the existence of local minima outside the ground-state network remains open in the paper.}
+  {}
   {eq:model}
 
 % Appendices
 \ReaderSymbol{app:poincare}{\kappa}
   {Estimate constant}{Real number at least one}
-  {This constant may change between estimates. It depends only on the junction data and the fixed geometric constants.}
-  {It is independent of $\varepsilon$, $\delta$, the point and the function being estimated. The six-oscillator edge rate uses a different symbol, $\varkappa$.}
+  {A constant that may change from one occurrence to the next. It depends only on the junction data and the constants fixed at the start of the appendix, never on $\varepsilon$, $\delta$ or the function being estimated. Subscripts such as those in $\kappa_\delta$ and $\kappa_{\delta,R}$ mark any further dependence.}
+  {}
   {app:poincare}
 \ReaderSymbol{app:six}{C_6}
   {Order-six coupling}{Real symmetric conference matrix}
   {One apex attracts all five other oscillators. The other five attract their pentagon neighbours and repel their non-neighbours.}
-  {The diagonal is zero and $C_6^2=5I_6$.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{w_j}
   {Reciprocal phase coordinate}{Complex coordinate}
-  {On the torus the substitution $w_j=1/z_j$ allows the stationarity equations to be written in two groups of variables.}
-  {In projective coordinates the products $z_iw_i$ agree with $z_0w_0$, which can vanish on the boundary.}
+  {A homogeneous coordinate of the second projective factor, equal to $1/z_j$ in the normalized interior chart. It can vanish on the boundary.}
+  {}
   {eq:six-prod}
 \ReaderSymbol{app:verification}{g}
   {Order-ten conductance}{Positive real number}
-  {The exact conductance of one full arc is $g=\sqrt{30}\pi^4/96$.}
-  {This common value applies when the bias $V$ vanishes.}
+  {The full-arc conductance at zero bias, $g=\sqrt{30}\pi^4/96$.}
+  {}
   {eq:g}
 
 % ReaderUse takes the destination, the original scope and its canonical spelling.
@@ -446,91 +446,91 @@
 \ReaderSymbol{sec:geometry}{z_j}
   {Phase coordinate}{Unit complex number}
   {The $j$th oscillator has phase $\theta_j$ and complex coordinate $z_j=e^{i\theta_j}$.}
-  {The coordinate $z_0$ belongs to the apex. Common rotation can set it to $1$.}
+  {}
   {eq:model}
 \ReaderAlias{sec:geometry}{z_j}{z_0}
 \ReaderSymbol{sec:geometry}{\mathbb T^n/S^1}
   {Phase space}{Flat torus of dimension $n-1$}
-  {Adding the same angle to every oscillator leaves all phase differences unchanged. Each point represents a whole orbit of this rotation.}
-  {The metric measures tangent vectors after subtracting their mean component.}
+  {The phase torus modulo simultaneous rotation of every oscillator, with the metric on the horizontal space of mean-zero tangent vectors.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:geometry}{\one^\perp}
   {Horizontal subspace}{Mean-zero vectors in $\mathbb R^n$}
   {These velocities have no component along the common rotation.}
-  {Their ordinary Euclidean lengths give the quotient metric.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:geometry}{\dvol}
   {Volume element}{Riemannian measure}
-  {Volume is computed with the flat metric on the phase quotient.}
-  {No factor divides by the total volume of the torus.}
+  {The Riemannian volume element of the flat quotient metric, with no normalization by total volume.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:geometry}{P_\pm}
   {Spectral projections}{Two orthogonal projections}
   {$P_\pm=(I\pm C/\ell)/2$ project onto the eigenspaces with eigenvalues $\pm\ell$.}
-  {The energy defect is $\ell\|P_-z\|^2$. It vanishes precisely when $z$ lies in the positive eigenspace.}
+  {}
   {eq:defect}
 \ReaderAlias{sec:geometry}{P_\pm}{P_-,P_+}
 \ReaderSymbol{sec:geometry}{E_{\min}}
   {Minimum phase energy}{Real number}
   {For the ten oscillators the spectral bound $-n\ell/2=-15$ is attained.}
-  {The shifted energy $U=E+15$ vanishes on the ground states.}
+  {}
   {eq:defect}
 \ReaderSymbol{sec:geometry}{L_{\varepsilon,V}}
   {Diffusion generator}{Second-order differential operator}
   {The generator adds diffusion $\varepsilon\Delta$ to drift down the gradient of $U+\varepsilon V$.}
-  {Time is measured in units of $1/J$ for the model with pair strength $J$.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:geometry}{\Delta}
   {Laplacian}{Differential operator on the quotient}
   {The diffusion term is $\varepsilon\Delta$. The Laplacian uses the flat metric inherited from the horizontal subspace.}
-  {With this sign convention its spectrum is nonpositive.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:geometry}{\mu_{\varepsilon,V}}
   {Reversible law}{Probability measure}
   {Its density relative to volume is proportional to $e^{-U/\varepsilon-V}$.}
-  {The normalizing factor makes the total mass one. The Dirichlet form below uses the unnormalized weight.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:geometry}{\D_{\varepsilon,V}}
   {Dirichlet form}{Nonnegative quadratic form}
   {It measures the cost of changing $f$ across the landscape by integrating $\varepsilon|\nabla f|^2$ against $e^{-U/\varepsilon-V}\,\mathrm{dvol}$.}
-  {There is no division by the partition function here.}
+  {}
   {eq:dirichlet}
 \ReaderSymbol{sec:geometry}{A_{\rm rook}}
   {Rook graph adjacency}{Symmetric $9\times9$ matrix}
   {Two distinct cells of the square are adjacent exactly when they share a row or a column.}
-  {The apex is separate. Each cell has four neighbours in the square.}
+  {}
   {sec:geometry}
 \ReaderSymbol{sec:geometry}{f_{ij}}
   {Cell coordinate}{Complex entry of a $3\times3$ array}
   {In the positive eigenspace each cell is the sum $a_i+b_j$ of a row term and a column term.}
-  {The apex coordinate is three times the mean of the nine cells.}
+  {}
   {eq:additive}
 \ReaderSymbol{sec:geometry}{r_i}
   {Row reversal}{Sign vector with ten entries}
   {Reverse the three cells of row $i$ and leave the other cells and the apex positive.}
-  {There are three such vectors. Each is a $+3$ eigenvector.}
+  {}
   {eq:simplex}
 \ReaderAlias{sec:geometry}{r_i}{r_1,r_2,r_3}
 \ReaderSymbol{sec:geometry}{c_j}
   {Column reversal}{Sign vector with ten entries}
   {Reverse column $j$ and keep all other signs positive.}
-  {The simplex uses $-c_j$ so that the six oriented vectors sum to zero.}
+  {}
   {eq:simplex}
 \ReaderAlias{sec:geometry}{c_j}{c_1,c_2,c_3}
 \ReaderSymbol{sec:geometry}{B}
   {Simplex matrix}{Real $10\times6$ matrix}
   {The columns are the three row reversals followed by the negatives of the three column reversals.}
-  {The six columns span the five-dimensional positive eigenspace. In particular $BB^\top=12P_+$.}
+  {}
   {eq:simplex}
 \ReaderSymbol{sec:geometry}{S_6}
   {Permutations of the states}{Symmetric group on six labels}
   {Permuting the six columns of $B$ induces a permutation of the rows with possible sign changes.}
-  {The resulting signed permutation preserves $C$.}
+  {}
   {eq:simplex}
 \ReaderSymbol{sec:geometry}{r}
   {Order parameter}{Magnitude of the mean phase vector}
   {The apex equation forces $r=|\sum_j z_j|/10=2/5$ throughout the ground-state graph.}
-  {Switching signs can change this observable.}
+  {}
   {sec:geometry}
 
 \ReaderUse{sec:bridge}{sec:geometry}{E}
@@ -542,192 +542,192 @@
 \ReaderSymbol{sec:bridge}{S}
   {Agreement set}{Four oscillator indices}
   {The two chosen sign vectors agree at these coordinates. After switching, both vectors are positive here.}
-  {Two distinct row reversals agree on the apex and the remaining row.}
+  {}
   {sec:bridge}
 \ReaderSymbol{sec:bridge}{T}
   {Disagreement set}{Six oscillator indices}
   {The two sign vectors are opposite at these coordinates.}
-  {This is the complement of $S$ in the ten oscillators.}
+  {}
   {sec:bridge}
 \ReaderSymbol{sec:bridge}{\widehat C}
   {Switched coupling}{Real symmetric $10\times10$ matrix}
   {Conjugating $C$ by the diagonal signs of $s_a$ sends the first binary state to the all-ones vector.}
-  {In agreement-first order the diagonal blocks are $A,B$ and the upper right block is $R$. The square remains $9I$.}
+  {}
   {sec:bridge}
 \ReaderSymbol{sec:bridge}{A}
   {Agreement block}{Symmetric $4\times4$ matrix}
   {The restriction of the switched coupling to $S$ has all off-diagonal entries equal to one.}
-  {Its eigenvalues are $3$ on constants and $-1$ on their orthogonal complement.}
+  {}
   {sec:bridge}
 \ReaderSymbol{sec:bridge}{B}
   {Disagreement block}{Symmetric $6\times6$ matrix}
   {This is the restriction of the switched coupling to $T$.}
-  {Its row sums are $3$, and the cut block satisfies $AR=-RB$.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{R}
   {Cut block}{Real $4\times6$ matrix}
   {Rows lie in $S$ and columns in $T$. This block couples the two groups.}
-  {$RR^\top=9I-A^2$ has three eigenvalues equal to $8$ and one zero.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{W}
   {Coupling along the arc}{Symmetric $10\times10$ matrix}
   {Keep $A$ and $B$ fixed and multiply both cut blocks by $\cos(2\tau)$.}
-  {The switched Hessian in the full phase space is $3I-W$.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{c}
   {Cut multiplier}{Real scalar in $[-1,1]$}
   {Along the arc $c=\cos(2\tau)$ scales the interaction between agreement and disagreement coordinates.}
-  {It vanishes at the midpoint $\tau=\pi/4$.}
+  {}
   {thm:bridge}
 \ReaderSymbol{sec:bridge}{L}
   {Length of one arc}{Positive real length}
-  {The quotient speed is constant at $\sqrt{48/5}$. Multiplying by the angle interval $\pi/2$ gives $L=2\sqrt{15}\pi/5$.}
-  {Each circle contains two arcs of this length.}
+  {The length of a single open arc in the quotient metric. Its speed $\sqrt{48/5}$ times its angle span $\pi/2$ gives $L=2\sqrt{15}\pi/5$.}
+  {}
   {sec:bridge}
 
 % Ten-oscillator junctions
 \ReaderSymbol{sec:junction}{U_{\rm eff}}
   {Effective energy}{Real analytic function near the junction}
   {For fixed soft displacement $x$, minimize in the fast directions to obtain $U_{\rm eff}(x)=U(x+y(x))$.}
-  {The local minimizer satisfies $y(x)=O(|x|^3)$. The quartic gives the first nonzero term of the effective energy.}
+  {}
   {eq:quartic}
 \ReaderSymbol{sec:junction}{P_-}
   {Negative spectral projection}{Orthogonal projection of rank five}
   {After switching at the binary state, this projects onto the orthogonal complement of the columns of $M$.}
-  {The fast displacement $y$ belongs to this space. The Hessian there is $6I$.}
+  {}
   {sec:junction}
 \ReaderSymbol{sec:junction}{m_\star}
   {Vertex mass coefficient}{Finite positive real number}
   {Multiply the integral of $e^{-q(x)}$ over the four soft directions by the Gaussian factor $(\pi/3)^{5/2}$ from the five fast directions.}
-  {The same coefficient applies at all six junctions before weighting by the bias.}
+  {}
   {eq:K}
 \ReaderSymbol{sec:junction}{Z_{\varepsilon,V}}
   {Partition function}{Positive real number}
   {Integrate the weight $e^{-U/\varepsilon-V}$ over the phase quotient using its Riemannian volume.}
-  {At fixed smooth $V$ the leading term is $m_\star\varepsilon^{7/2}\sum_{i=1}^6 e^{-V(s_i)}$.}
+  {}
   {eq:Z}
 \ReaderSymbol{sec:junction}{\mu_{\varepsilon,V}}
   {Gibbs law}{Probability measure on the phase quotient}
   {Divide $e^{-U/\varepsilon-V}$ by $Z_{\varepsilon,V}$ to obtain the density with respect to volume.}
-  {At vanishing noise the limiting probability at $s_i$ is proportional to $e^{-V(s_i)}$.}
+  {}
   {eq:weaklimit}
 
 % Conductance and first passage
 \ReaderSymbol{sec:capacity}{\mathcal C_{\varepsilon,V}^{\delta}}
   {Capacity for prescribed values}{Nonnegative function of six voltages}
-  {Minimize the Dirichlet energy over functions equal to $a_i$ almost everywhere on each ball $A_i^\delta$.}
-  {At fixed radius the limiting network after scaling by $\varepsilon^{-5}$ uses the truncated arc conductances.}
+  {The infimum of the unnormalized Dirichlet energy over $H^1$ functions equal almost everywhere to $a_i$ on each ball $A_i^\delta$.}
+  {}
   {eq:variational}
 \ReaderSymbol{sec:capacity}{\sigma_e}
   {Arc conductivity}{Positive function on the open arc}
   {The limiting wire has conductivity $\sigma_e(s)=w_e(s)e^{-V(e(s))}$ at arc length $s$.}
-  {Integrating its reciprocal gives the resistance of a segment.}
+  {}
   {sec:capacity}
 \ReaderSymbol{sec:capacity}{w_e}
   {Arc weight}{Positive function of arc length}
   {Evaluate the transverse Gaussian volume factor at the arc parameter $\tau=s/v$.}
-  {Its reciprocal is bounded and positive in the interior, giving finite total resistance for smooth bias.}
+  {}
   {eq:weight}
 \ReaderSymbol{eq:g}{g}
   {Conductance of one full arc}{Positive real number}
   {Each entire arc has conductance $\sqrt{30}\pi^4/96$ when $V=0$.}
-  {Parallel arcs count separately. This value uses the full interval between the two junctions.}
+  {}
   {eq:g}
 \ReaderSymbol{sec:times}{T_B}
   {First hitting time}{Nonnegative random time}
   {The first time the diffusion reaches the union $B$ of the five other vertex balls.}
-  {The mean in the transition theorem uses the law $\nu_{A,B}$ on the starting boundary.}
+  {}
   {thm:time}
 \ReaderSymbol{sec:times}{\operatorname{cap}(A,B)}
   {Capacity between two sets}{Positive real number}
   {The Dirichlet energy of the equilibrium potential $h$ equals the total mass of the equilibrium measure $e_{A,B}$.}
-  {The starting ball is held at one and the other five balls at zero.}
+  {}
   {sec:times}
 \ReaderSymbol{thm:time}{g_{e,\delta,V}}
   {Conductance away from the endpoints}{Positive real number}
   {The reciprocal of the arc resistance integrated from $\delta$ to $L-\delta$.}
-  {The mean hitting time uses the sum over arcs incident to $i$. The full conductances enter after the radius goes to zero.}
+  {}
   {eq:conductances}
 
 % Valley mixing and the limiting walk
 \ReaderSymbol{sec:poincare}{\mu_i^{\varepsilon,\delta}}
   {Conditional valley law}{Probability measure on a junction cylinder}
   {Condition $\mu_{\varepsilon,V}$ on the sheared cylinder $\widetilde A_i^\delta$ around the chosen state.}
-  {This law supplies the variance in the local Poincaré inequality.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{Z_i^{\varepsilon,\delta}}
   {Valley mass}{Positive real number}
   {Integrate $e^{-U/\varepsilon-V}$ over $\widetilde A_i^\delta$ with respect to volume.}
-  {Dividing the restricted weight by this integral gives the conditional valley density.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{\mathcal E_\delta}
   {Union of valleys}{Subset of the phase quotient}
   {The union of the six sheared junction cylinders.}
-  {The valley index takes the value zero on the complement.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{\iota_\delta}
   {Valley index}{Function with values in $\{0,1,\ldots,6\}$}
   {It returns $i$ inside the cylinder of binary state $s_i$ and zero outside all six cylinders.}
-  {Zero records an excursion. The limiting chain has only six states.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{\widetilde m_i}
   {Biased vertex mass}{Positive weight}
   {The local mass coefficient adjusted for the bias is $m_\star e^{-V(s_i)}$.}
-  {Dividing by the sum $Z_0$ gives the stationary probability $\pi_i$.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{Z_0}
   {Total vertex weight}{Positive real number}
   {Sum the six biased vertex masses $\widetilde m_j$.}
-  {This normalizes the limiting stationary law after the common noise factor has been removed.}
+  {}
   {sec:poincare}
 \ReaderSymbol{sec:poincare}{\pi_i}
   {Stationary vertex probability}{Real number between zero and one}
   {The fraction $\widetilde m_i/Z_0$ gives the probability of vertex $i$ in the stationary chain.}
-  {All six probabilities are equal when the bias vanishes.}
+  {}
   {sec:poincare}
 \ReaderSymbol{thm:markov}{f_{\varepsilon,\delta}}
   {Diffusion resolvent solution}{Function on the phase quotient}
   {Apply the resolvent of the accelerated diffusion to the lifted input $\mathsf v_\delta$.}
-  {For $\lambda>0$ and fixed admissible $\delta$ it approaches the lifted chain solution in $L^2(\mu_{\varepsilon,V})$.}
+  {}
   {thm:markov}
 
 % General theorem and open problems
 \ReaderSymbol{thm:general}{H_{f,i}}
   {Fast Hessian block}{Positive definite form in $f=N-d$ directions}
   {Restrict the Hessian at vertex $i$ to the orthogonal complement of its kernel.}
-  {The factor $(2\pi)^{f/2}/\sqrt{\det H_{f,i}}$ supplies the Gaussian part of the vertex mass.}
+  {}
   {thm:general}
 \ReaderSymbol{thm:general}{m_i}
   {Local mass coefficient}{Finite positive real number}
-  {Multiply the fast Gaussian integral by the integral of $e^{-q_i(x)}$ over the $d$ soft directions.}
-  {The limiting vertex probabilities are proportional to $m_i e^{-V(i)}$. Different vertices may have different coefficients.}
+  {The integral of $e^{-q_i(x)}$ over the $d$ soft directions times $(2\pi)^{f/2}/\sqrt{\det H_{f,i}}$, with the Gaussian factor equal to one if $f=0$.}
+  {}
   {thm:general}
 \ReaderSymbol{thm:general}{\varepsilon^{-(d+2)/4}}
   {General switching time scale}{Positive time factor}
-  {Multiply the observation time by this factor to see the limiting chain on the vertex set.}
-  {The common soft dimension satisfies $d>2$. For $d=4$ this factor becomes $\varepsilon^{-3/2}$.}
+  {The factor multiplying the original generator to observe the limiting chain on the vertex set, with common soft dimension $d>2$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:open}{\varepsilon V}
   {Perturbation on the noise scale}{Smooth function added to the potential}
   {The drift comes from $U+\varepsilon V$ with the bias $V$ held fixed as the diffusivity goes to zero.}
-  {The crossover for perturbations of fixed size is an open question in the paper.}
+  {}
   {eq:generator}
 \ReaderSymbol{sec:open}{\mu_{\varepsilon,V}}
   {Stationary diffusion law}{Probability measure on the phase quotient}
   {Its density with respect to volume is proportional to $e^{-U/\varepsilon-V}$.}
-  {The paper asks for a smoothing estimate that would allow a start from one point inside a junction.}
+  {}
   {sec:open}
 
 % The order-ten walk and the weights shared by successive sections
 \ReaderSymbol{sec:poincare}{Q}
   {Chain generator}{Linear map on six vertex values}
   {At vertex $i$ sum the differences $a_j-a_i$ weighted by the full arc conductances and divide by $\widetilde m_i$.}
-  {Parallel arcs count separately. The generator is self-adjoint and nonpositive in the stationary inner product.}
+  {}
   {eq:chain}
 \ReaderSymbol{sec:poincare}{\mathcal G_0}
   {Conductance Laplacian}{Symmetric matrix of order six}
   {The graph Laplacian uses the full conductances $g_{e,V}$ on the arcs.}
-  {Negating it and dividing each row by the corresponding biased vertex mass gives the generator $Q$.}
+  {}
   {eq:chain}
 \ReaderUse{sec:times}{sec:junction}{m_\star}
 \ReaderUse{sec:poincare}{sec:junction}{m_\star}
@@ -740,212 +740,212 @@
 \ReaderSymbol{sec:six}{G(10,2)}
   {Generalized Petersen graph}{Cubic graph on twenty vertices}
   {This is the dodecahedral graph of the twenty energy minima. Each index-one saddle gives one of its thirty edges.}
-  {An edge records the two minima reached by descending from a saddle.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{I_6}
   {Identity at order six}{Real six-by-six matrix}
   {The square of the coupling matrix is five times this identity.}
-  {Its diagonal entries are one and all other entries vanish.}
+  {}
   {app:six}
 \ReaderSymbol{sec:six}{\nabla E}
   {Energy gradient}{Vector field on the phase quotient}
   {The deterministic drift is the negative gradient of the phase energy.}
-  {Taking the quotient removes the direction of common rotation.}
+  {}
   {sec:six}
 \ReaderSymbol{sec:six}{e^{-\Delta E/\varepsilon}}
   {Arrhenius factor}{Positive dimensionless number}
   {The barrier height divided by the noise diffusivity sets the exponential suppression of transitions.}
-  {Multiplying by $\varkappa$ gives the leading rate for one edge.}
+  {}
   {prop:six-arrhenius}
 
 % Appendix B. Avoid bare G, phi, alpha and w, which change meaning mid-proof.
 \ReaderSymbol{app:six}{X}
   {Compactified phase space}{Product of projective spaces}
   {$X=\mathbb P^5_z\times\mathbb P^5_w$ holds the two sets of homogeneous coordinates used to count complex equilibria.}
-  {Only the open stratum with nonzero coordinate products represents the complexified quotient torus.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{z_j}
   {Complex phase coordinate}{Complex number}
-  {On a physical configuration $z_j=e^{i\theta_j}$. The algebraic census also allows complex solutions away from the unit circle.}
-  {In the chart $z_0=w_0=1$, all six coordinates must have modulus one for a physical state.}
+  {A homogeneous coordinate of the first projective factor. In the normalized interior chart $z_0=w_0=1$, a physical state has all $|z_j|=1$ and $z_j=e^{i\theta_j}$.}
+  {}
   {thm:six-census}
 \ReaderSymbol{app:six}{z_iw_i}
   {Common coordinate product}{Bihomogeneous expression}
   {The five product equations force every $z_iw_i$ to equal $z_0w_0$.}
-  {They all vanish on the boundary. In the open chart one can set their common value to one.}
+  {}
   {eq:six-prod}
 \ReaderAlias{app:six}{z_iw_i}{z_0w_0}
 \ReaderSymbol{app:six}{C_6[T,S]}
   {Boundary coupling block}{Rectangular submatrix}
   {Rows come from the support $T$ of $w$ and columns from the support $S$ of $z$.}
-  {The supports are disjoint on the boundary. The field equations force this block to kill $z_S$.}
+  {}
   {eq:six-field}
 \ReaderSymbol{app:six}{J}
   {Boundary Jacobian}{Ten-by-ten matrix}
   {Differentiate the five product and five field equations in an affine chart at a boundary point.}
-  {The paper reports rank nine at all thirty boundary points from an exact symbolic computation.}
+  {}
   {thm:six-census}
 \ReaderSymbol{app:six}{G\cup H}
   {Signed permutation symmetries}{Group acting on the interior solutions}
-  {Conjugation by a matrix in $G$ preserves $C_6$. Conjugation by one in $H$ negates $C_6$ and reverses the sign of the energy.}
-  {After quotienting by the common sign, each part has sixty elements.}
+  {The signed permutations modulo common sign for which conjugation preserves or negates $C_6$. The subgroup $G$ preserves the energy and its coset $H$ negates it; each has sixty elements.}
+  {}
   {thm:six-census}
 \ReaderSymbol{app:six}{f(x)}
   {Orbit polynomial}{Quartic over the rationals}
-  {The four roots of $x^4+2x^3+x^2-2x-1$ parameterise four orbits of thirty interior points each.}
-  {Two roots are real. The other two give nonphysical solutions.}
+  {The polynomial $x^4+2x^3+x^2-2x-1$. Each of its four roots produces one orbit of thirty interior equilibria under $G$.}
+  {}
   {thm:six-census}
 \ReaderSymbol{app:six}{\theta(\psi,\phi)}
   {Invariant phase slice}{Two-dimensional torus of phase configurations}
   {The six phases are $(\psi,\pi/2,\pi-\psi,-\pi/2,\phi,-\phi)$. The gradient flow stays in this slice.}
-  {The two descending paths from a representative saddle identify the endpoints of one edge.}
+  {}
   {thm:six-census}
 \ReaderSymbol{app:six}{E_s}
   {Saddle energy}{Real number}
   {The index-one saddles all have energy $-\sqrt{13+16\sqrt2}=-6+\Delta E$.}
-  {Below this level there is a separate well around each of the twenty minima.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{\Delta E}
   {Energy barrier}{Positive energy difference}
   {Subtract the minimum energy $-6$ from the saddle energy $E_s$ to obtain $6-\sqrt{13+16\sqrt2}$.}
-  {All thirty transitions have the same barrier.}
+  {}
   {sec:six}
 \ReaderSymbol{app:six}{\Delta_\phi}
   {Witten Laplacian}{Semiclassical operator on functions}
   {With $\phi=E/2$ and $h=\varepsilon$, the operator is $-h^2\Delta+|\nabla\phi|^2-h\Delta\phi$.}
-  {Its eigenvalues divided by $\varepsilon$ give those of $-L_{\varepsilon,0}$.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{L_{\varepsilon,0}}
   {Diffusion generator}{Differential operator}
   {The unperturbed generator is $\varepsilon\Delta-\nabla E\cdot\nabla$ on the quotient torus.}
-  {The slow decay rates are the small positive eigenvalues of its negative.}
+  {}
   {sec:six}
 \ReaderSymbol{app:six}{\sigma_2}
   {Separating saddle level}{Real number}
   {The common saddle level for the potential $\phi=E/2$ is $E_s/2$.}
-  {Michel's labelling also uses the fictive level $\sigma_1=+\infty$.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{\underline m}
   {Root minimum}{One of the twenty minima}
   {Michel's labelling singles out an arbitrary minimum. The other nineteen form one class.}
-  {The interaction matrix retains the root column.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{\Upsilon^\alpha}
   {Leading interaction matrix}{Real matrix with thirty rows and twenty columns}
   {Each saddle labels a row and each minimum a column. The matrix equals $\sqrt{\varkappa}\,B^\top$.}
-  {Its Gram matrix is the full graph Laplacian scaled by $\varkappa$.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{B}
   {Oriented incidence matrix}{Real matrix with twenty rows and thirty columns}
   {The column for saddle $s$ has a positive one at $m_1(s)$, a negative one at $m_2(s)$ and zeros elsewhere.}
-  {The product $BB^\top$ is independent of the orientation and equals the graph Laplacian.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{\Delta_G}
   {Dodecahedral Laplacian}{Symmetric twenty-by-twenty matrix}
   {The graph has degree three, so $\Delta_G=3I-A_G=BB^\top$.}
-  {The graph is connected. Its Laplacian has one zero eigenvalue and nineteen positive eigenvalues.}
+  {}
   {app:six}
 \ReaderSymbol{app:six}{\mu_k}
   {Graph eigenvalue}{Real number}
   {The eigenvalues of the dodecahedral Laplacian are ordered increasingly with multiplicity, beginning at $\mu_0=0$.}
-  {The positive modes have indices $1$ through $19$.}
+  {}
   {sec:six}
 \ReaderSymbol{app:six}{\varkappa}
   {Single-saddle prefactor}{Positive real number}
   {The unstable eigenvalue and the Hessian determinants at a minimum and a saddle fix the coefficient of the Arrhenius factor.}
-  {It is approximately $0.0308782$ for all thirty saddles.}
+  {}
   {prop:six-arrhenius}
 \ReaderSymbol{app:six}{H_m}
   {Minimum Hessian}{Positive definite five-by-five matrix}
   {This is the Hessian of $E$ at a minimum after removing the common phase direction.}
-  {Its determinant is nine at each minimum.}
-  {app:six}
+  {}
+  {sec:six}
 \ReaderSymbol{app:six}{H_s}
   {Saddle Hessian}{Symmetric five-by-five matrix}
-  {This is the Hessian of $E$ at an index-one saddle on the phase quotient.}
-  {One eigenvalue is negative. Its magnitude enters the transition prefactor.}
+  {The Hessian of the phase energy at an index-one saddle on the quotient, with one negative and four positive eigenvalues.}
+  {}
   {app:six}
 
 % Section 8 and Appendix A use the general graph, not the order-ten special case.
 \ReaderSymbol{sec:general}{U}
   {Potential}{Smooth nonnegative function on a flat torus}
   {The minimum is zero. The points at which $U=0$ form a finite graph of geodesic arcs.}
-  {The theorem requires a nondegenerate normal Hessian along open arcs and a quartic model at each vertex.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\M}
   {Minimum set}{Embedded metric graph}
-  {The zero set of $U$ is made of geodesic arcs. Multiple arcs can join the same pair of vertices.}
-  {Each edge joins distinct vertices. Every vertex meets at least one edge.}
+  {The zero set of $U$. Its embedded geodesic arcs join distinct vertices, with parallel arcs allowed and at least one arc incident to every vertex.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\mathcal I}
   {Vertex set}{Finite index set}
   {Each index labels a junction of the graph. A vector indexed by this set assigns one real value to each vertex.}
-  {The limiting chain moves among these indices.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{N}
   {Ambient dimension}{Positive integer}
   {The flat torus has dimension $N$. At a vertex its tangent space splits into $d$ soft and $f=N-d$ fast directions.}
-  {An open arc has $N-1$ transverse directions.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{f}
   {Fast dimension}{Nonnegative integer}
   {The vertex Hessian is positive definite on the $f=N-d$ directions orthogonal to its kernel.}
-  {Each fast direction contributes a factor of order $\sqrt{\varepsilon}$ to the local mass. The cube example has $f=0$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{H_\perp}
   {Normal Hessian}{Positive definite form along an open arc}
   {Restrict the Hessian of $U$ to the $N-1$ directions perpendicular to the arc at arclength $s$.}
-  {Its determinant sets the Gaussian volume of a normal slice. Positivity is required in the interior of the arc.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{U_{{\rm eff},i}}
-  {Reduced potential at vertex $i$}{Function of the soft coordinates}
-  {For fixed kernel displacement $x$, minimize $U$ locally in the orthogonal fast directions.}
-  {The leading term is the homogeneous quartic $q_i(x)$. The remainder is $O(|x|^5)$.}
+  {Reduced potential at a vertex}{Function of the soft coordinates}
+  {The minimum of $U$ in the fast coordinates near vertex $i$ at fixed soft displacement $x$. It equals the homogeneous quartic $q_i(x)$ up to $O(|x|^5)$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{V}
   {Potential correction}{Smooth real function on the torus}
   {The drift uses $U+\varepsilon V$. In the equilibrium density this adds a factor $e^{-V}$.}
-  {The limiting weight at vertex $i$ is proportional to $m_i e^{-V(i)}$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\varepsilon}
   {Noise parameter}{Positive real number}
   {The diffusion term is $\varepsilon\Delta$. The reversible law weights a point by $e^{-U/\varepsilon-V}$ before normalization.}
-  {The asymptotic statements take $\varepsilon$ down to zero.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\mu_{\varepsilon,V}}
   {Stationary probability}{Reversible measure on the torus}
   {Normalize the volume density $e^{-U/\varepsilon-V}$ to have integral one.}
-  {For $d>2$ the limiting probability is concentrated on the vertices.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{L_{\varepsilon,V}}
   {Original generator}{Differential operator on the torus}
   {The diffusion has generator $\varepsilon\Delta-\nabla(U+\varepsilon V)\cdot\nabla$.}
-  {The Markov-chain limit speeds up its clock by $\varepsilon^{-(d+2)/4}$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{L_\varepsilon}
   {Accelerated generator}{Rescaled diffusion operator}
   {Multiplying $L_{\varepsilon,V}$ by $\varepsilon^{-(d+2)/4}$ brings transitions between junctions onto a time scale of order one.}
-  {For $d=4$ the acceleration factor is $\varepsilon^{-3/2}$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\D_{\varepsilon,V}}
   {Dirichlet form}{Weighted gradient energy}
   {Integrate $\varepsilon|\nabla\psi|^2$ against the unnormalized weight $e^{-U/\varepsilon-V}$ times volume.}
-  {Minimizing this form with prescribed values near the vertices defines the capacity problem.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{A_i^\delta}
   {Vertex ball}{Closed subset of the torus}
   {Points within ambient distance $\delta$ of vertex $i$ form this ball.}
-  {The cutoff is small enough to separate different vertices.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\delta}
   {Vertex cutoff}{Positive length}
-  {This fixes the size of the neighbourhoods around the graph vertices.}
-  {The static estimates allow $\delta\le\delta_1$. The local mixing arguments use the smaller upper bound $\delta_0$.}
+  {The fixed positive radius of a vertex neighbourhood. Static limits use $\delta\le\delta_1$ and the cylinder mixing results use $\delta\le\delta_0$.}
+  {}
   {thm:general}
 \ReaderSymbol{sec:general}{\lambda}
   {Resolvent parameter}{Positive real number}
   {The diffusion and the finite chain are compared at the same parameter by applying $(\lambda-L_\varepsilon)^{-1}$ and $(\lambda-Q)^{-1}$.}
-  {The parameter stays fixed as the noise goes to zero.}
+  {}
   {thm:general}
 
 \ReaderUse{app:poincare}{sec:general}{U}
@@ -966,136 +966,136 @@
 \ReaderSymbol{app:poincare}{d}
   {Soft dimension}{Common kernel dimension greater than two}
   {At a vertex the quadratic energy vanishes on this $d$-dimensional subspace. The leading effective potential there is quartic.}
-  {For the ten-oscillator example $d=4$, $f=5$ and $N=9$.}
+  {}
   {thm:general}
 \ReaderSymbol{app:poincare}{q}
   {Junction quartic}{Nonnegative homogeneous polynomial of degree four}
-  {This is the leading term in the reduced potential at the vertex under study.}
-  {Its zeros are lines along the incident arcs. On the sphere the zeros have positive definite transverse Hessian.}
+  {The leading homogeneous quartic in the soft variables at the current vertex. It vanishes on the incident lines and has positive definite spherical Hessian at their unit directions.}
+  {}
   {lem:static}
 \ReaderSymbol{app:poincare}{\mathcal L}
   {Null lines}{Finite union of lines in the kernel}
   {These are the lines where the junction quartic vanishes. Each gives two opposite directions on the unit sphere.}
-  {Locally, the incident arcs occupy the full line germs.}
+  {}
   {lem:static}
 \ReaderSymbol{app:poincare}{U_{\rm eff}}
   {Reduced potential}{Real function near a vertex}
   {The fast minimizer $y(x)$ gives $U_{\rm eff}(x)=U(x+y(x))$.}
-  {Close to the vertex, the error relative to the quartic is bounded in absolute value by $C'|x|q(x)$.}
+  {}
   {lem:static}
 \ReaderSymbol{app:poincare}{y(x)}
   {Fast minimizer}{Fast displacement determined by $x$}
   {For each small soft displacement $x$, this is the local minimum point in the fast coordinates.}
-  {It vanishes on the null lines and has zero derivative at the origin.}
+  {}
   {lem:static}
 \ReaderSymbol{app:poincare}{\Xi}
   {Quartic remainder}{Smooth function in the soft space}
   {Subtract $q$ from the reduced potential $U_{\rm eff}$. The Taylor polynomial of the remainder through order four is zero.}
-  {Both the remainder and its gradient vanish on the null lines.}
+  {}
   {app:poincare}
 \ReaderSymbol{app:poincare}{\Phi}
   {Fast energy increment}{Real function of the soft and fast displacements}
   {At fixed $x$, displacing the fast coordinate by $Y$ from its minimizer costs $\Phi(x,Y)=U(x+y(x)+Y)-U_{\rm eff}(x)$.}
-  {It vanishes to second order at $Y=0$ and is uniformly comparable to $|Y|^2$ in the local cylinder.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{\delta_0}
   {Local radius bound}{Fixed number in $(0,1]$}
   {The proof chooses one radius small enough for the vertex charts, cap estimates and separation of different junctions.}
-  {This choice precedes the limit in the noise parameter.}
+  {}
   {app:poincare}
 \ReaderSymbol{app:poincare}{\delta_f}
   {Fast cutoff}{Fixed radius in $(0,\delta_0]$}
   {The fast fibre at $x$ is restricted to displacements $|Y|\le\delta_f$ about the minimizing point.}
-  {The fast Hessian is uniformly positive there.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{H_f(x)}
   {Fast Hessian}{Positive definite $f\times f$ matrix}
   {Take the Hessian in the fast directions at $x+y(x)$.}
-  {Gaussian integration contributes a factor proportional to $\det H_f(x)^{-1/2}$.}
+  {}
   {lem:static}
 \ReaderSymbol{app:poincare}{B_H}
   {Hardy bound}{Supremum of products of weighted integrals}
   {At each cut $r$ multiply the mass beyond the cut by the integral of the reciprocal energy weight up to the cut. Take the supremum over cuts.}
-  {The weighted Hardy inequality uses $4B_H$ as its constant.}
+  {}
   {app:poincare}
 \ReaderSymbol{app:poincare}{\omega_k}
   {Null direction}{Unit vector in the soft space}
   {Each null line meets the unit sphere in two points. These points index the angular caps.}
-  {The direction at the start of a particular edge $e$ is written $\omega_e$.}
+  {}
   {lem:cap-geometry}
 \ReaderAlias{app:poincare}{\omega_k}{\omega_e}
 \ReaderSymbol{app:poincare}{\theta_k}
   {Angular distance}{Geodesic distance on the unit sphere}
   {The angle $\theta_k(\omega)$ measures how far the direction $\omega$ lies from $\omega_k$.}
-  {On a cap the reduced potential is comparable to $r^4\theta_k^2$.}
+  {}
   {lem:cap-geometry}
 \ReaderSymbol{app:poincare}{\mathcal C_k}
   {Angular cap}{Closed spherical ball}
   {All directions at angular distance at most $\alpha$ from the null direction $\omega_k$ belong to this cap.}
-  {The caps are disjoint. An incident edge labels its corresponding cap by $e$.}
+  {}
   {lem:cap-geometry}
 \ReaderAlias{app:poincare}{\mathcal C_k}{\mathcal C_e}
 \ReaderSymbol{app:poincare}{\mu_{r,k}}
   {Conditional angular law}{Probability on the cap at radius $r$}
   {Weight spherical area by $e^{-U_{\rm eff}(r\omega)/\varepsilon}$ and normalize over the cap.}
-  {For $r^4/\varepsilon\ge1$, its Poincaré constant is at most $\varepsilon/(c_2r^4)$.}
+  {}
   {lem:cap-measure}
 \ReaderSymbol{app:poincare}{\beta}
   {Angular concentration parameter}{Dimensionless ratio $r^4/\varepsilon$}
   {It compares the quartic energy scale at radius $r$ with the noise.}
-  {The cap concentration estimates apply for $\beta\ge1$.}
+  {}
   {lem:cap-measure}
 \ReaderSymbol{app:poincare}{\mu_x}
   {Conditional fast law}{Probability distribution of $Y$ at fixed $x$}
-  {Inside the fast ball the density is proportional to $e^{-\Phi(x,Y)/\varepsilon-\widetilde V(x,Y)}$.}
-  {Its normalization is $\zeta_\varepsilon(x)$.}
+  {The probability law in the fast coordinate $Y$ at fixed $x$, of density $e^{-\Phi(x,Y)/\varepsilon-\widetilde V(x,Y)}/\zeta_\varepsilon(x)$ on $|Y|\le\delta_f$.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{\zeta_\varepsilon}
   {Fibre integral}{Positive function of $x$}
   {Integrate $e^{-\Phi/\varepsilon-\widetilde V}$ over the fast ball to obtain the weight of the fibre.}
-  {Uniformly in the soft coordinate this is of order $\varepsilon^{f/2}$.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{\nu_\varepsilon}
   {Reduced weight}{Unnormalized measure in the soft coordinates}
   {The density with respect to $dx$ is $e^{-U_{\rm eff}(x)/\varepsilon}$.}
-  {To obtain the actual soft marginal one must also multiply by the fibre integral and normalize.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{\bar\psi}
   {Fibre average}{Function of the soft coordinate}
   {Average the test function over the conditional fast law $\mu_x$ at fixed $x$.}
-  {The derivative estimate controls changes of this average using both soft and fast derivatives.}
+  {}
   {lem:fibre}
 \ReaderSymbol{app:poincare}{r_0}
   {Core scale}{Radius $R_0\varepsilon^{1/4}$}
   {This is where the proof begins the horn estimates. The core extends to twice this radius so the regions overlap.}
-  {The constant $R_0\ge1$ is chosen independently of the noise.}
+  {}
   {lem:core}
 \ReaderSymbol{app:poincare}{\Omega_0}
   {Core}{Soft ball of radius $2r_0$}
-  {This central ball joins the different horns. Its reduced mass is of order $\varepsilon^{d/4}$.}
-  {The core estimate assumes $2r_0\le\delta\le\delta_0$.}
+  {The soft ball of radius $2r_0$, used to connect the horns when $2r_0\le\delta\le\delta_0$.}
+  {}
   {lem:core}
 \ReaderSymbol{app:poincare}{\Omega_k}
   {Polar horn}{Region in the soft space}
   {Take directions in the cap $\mathcal C_k$ and radii from $r_0$ to $\delta$.}
-  {The horn overlaps the core on the inner radial interval $[r_0,2r_0]$ when $2r_0\le\delta$.}
+  {}
   {lem:horn}
 \ReaderSymbol{app:poincare}{\rho_k}
   {Horn radial weight}{Positive density on $[r_0,\delta]$}
   {Integrate the reduced density over the angular cap and multiply by the polar Jacobian $r^{d-1}$.}
-  {Together with the conditional law $\mu_{r,k}$ it reconstructs the reduced measure in this horn.}
+  {}
   {lem:horn}
 \ReaderSymbol{app:poincare}{\bar u_k}
   {Cap average}{Function of the radius}
   {At fixed $r$, average $u(r\omega)$ over directions with law $\mu_{r,k}$.}
-  {For a Sobolev function on the horn the average is absolutely continuous in $r$.}
+  {}
   {lem:horn}
 
 % From the vertex cylinder to a one-dimensional edge.
 \ReaderSymbol{app:poincare}{\widetilde A_i^\delta}
   {Junction cylinder}{Neighbourhood of vertex $i$}
   {Restrict the soft displacement to $|x|\le\delta$ and the fast displacement from its minimizer to $|Y|\le\delta_f$.}
-  {The fast cutoff stays fixed as the soft cutoff shrinks. The cylinders at distinct vertices are disjoint.}
+  {}
   {lem:general-cyl}
 \ReaderAlias{app:poincare}{\widetilde A_i^\delta}{\widetilde A^\delta,\widetilde A_i^{\delta_0}}
 \ReaderUse{app:poincare}{sec:poincare}{Z_i^{\varepsilon,\delta}}
@@ -1104,126 +1104,178 @@
 \ReaderAlias{app:poincare}{\mu_i^{\varepsilon,\delta}}{\mu^{\varepsilon,\delta}}
 \ReaderSymbol{app:poincare}{P_i^\delta}
   {Plateau set}{Region assigned a fixed potential}
-  {In the capacity problem the test function must hold the value $a_i$ on this neighbourhood of vertex $i$.}
-  {The sheared cylinders supply one admissible family. The theorem also covers other sets satisfying (P1) and (P2).}
+  {One of the disjoint closed sets satisfying (P1) and (P2), on which the capacity test function takes the constant value $a_i$. Both the vertex balls and sheared cylinders are admissible examples.}
+  {}
   {thm:general-cap}
 \ReaderSymbol{app:poincare}{\E_\delta}
   {Union of junction cylinders}{Subset of the ambient torus}
   {Take the union of the sheared cylinders over all vertices.}
-  {For fixed admissible cutoff the stationary probability of its complement tends to zero.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{Z_{\varepsilon,V}}
   {Partition function}{Total mass before normalization}
   {Integrate the weight $e^{-U/\varepsilon-V}$ over the whole torus.}
-  {Its leading scale is $\varepsilon^{f/2+d/4}$, the product of the fast and soft volume scales.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{\widetilde m_i}
   {Perturbed vertex weight}{Positive coefficient}
   {Multiply the unperturbed mass coefficient $m_i$ by $e^{-V(i)}$.}
-  {This is the limit of the cylinder mass after division by $\varepsilon^{f/2+d/4}$.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{Z_0}
   {Total limiting weight}{Sum over vertices}
   {The sum of the perturbed vertex weights is the leading coefficient of the partition function.}
-  {Dividing each weight by $Z_0$ gives the limiting vertex probabilities.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{\pi_i}
   {Limiting vertex probability}{Number in $(0,1)$}
   {The stationary probability of the cylinder at $i$ tends to $\widetilde m_i/Z_0$.}
-  {These probabilities sum to one over the graph.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{L_e}
   {Arc length}{Positive real number}
   {The arclength coordinate runs from $0$ at one endpoint of edge $e$ to $L_e$ at the other.}
-  {The capacity problem removes a length $\delta$ at each end.}
-  {lem:general-cyl}
+  {}
+  {thm:general}
 \ReaderSymbol{app:poincare}{y_\perp}
   {Normal tube coordinate}{Vector in $\mathbb R^{N-1}$}
   {Resolve displacement from an arc in an orthonormal frame perpendicular to the arc.}
-  {Near a vertex this splits into $d-1$ transverse soft components and $f$ fast components.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{\xi}
   {Transverse soft displacement}{Vector orthogonal to $\omega_e$}
   {In the vertex chart write $x=s\omega_e+\xi$. The arclength and transverse components are perpendicular.}
-  {Consequently $|x|^2=s^2+|\xi|^2$.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{\mathsf T_R^\varepsilon}
   {Shrinking tube}{Neighbourhood of a truncated arc}
   {Keep the arclength between $\delta/2$ and $L_e-\delta/2$ and take normal displacements smaller than $\sqrt{\varepsilon}R$.}
-  {Rescaling the normal coordinates by $\sqrt{\varepsilon}$ gives a ball of fixed radius $R$.}
+  {}
   {lem:tube-limit}
 \ReaderSymbol{app:poincare}{\Sigma_{r,e}}
   {Horn slice}{Cross-section at fixed soft radius}
   {Take the cap of directions around edge $e$ at radius $r$, then attach the allowed fast fibre at every point.}
-  {The average on this slice connects the vertex and tube estimates.}
+  {}
   {lem:slice}
 \ReaderSymbol{app:poincare}{\rho_e(r)}
   {Slice weight}{Unnormalized density per unit radius}
   {Integrate $e^{-U/\varepsilon-V}$ over the cap and the fast fibre, including the polar factor $r^{d-1}$.}
-  {This weight includes the fast coordinates. The reduced horn weight $\rho_k$ integrates only over directions.}
+  {}
   {lem:slice}
 \ReaderSymbol{app:poincare}{\mu^\Sigma_{r,e}}
   {Conditional slice law}{Probability on $\Sigma_{r,e}$}
   {Normalize the weighted volume on the slice by $\rho_e(r)$.}
-  {First sample the angular marginal $\lambda_r$, then the fast coordinate from the conditional fibre law.}
+  {}
   {lem:slice}
 \ReaderSymbol{app:poincare}{\bar\psi_e}
   {Slice average}{Function of the soft radius}
   {The value at $r$ is the mean of $\psi$ under the conditional law on $\Sigma_{r,e}$.}
-  {At the cutoff the limiting value matches the trace of the tube profile.}
+  {}
   {lem:slice}
 \ReaderSymbol{app:poincare}{\lambda_r}
   {Angular marginal of the slice}{Probability measure on $\mathcal C_e$}
   {Integrate out the fast coordinate. The remaining density is proportional to $e^{-U_{\rm eff}(r\omega)/\varepsilon}\zeta_\varepsilon(r\omega)$.}
-  {The factor $\zeta_\varepsilon$ accounts for differences in fibre mass across directions.}
+  {}
   {lem:slice}
 \ReaderSymbol{app:poincare}{F_e}
   {Limiting tube profile}{One-dimensional Sobolev function}
   {After transverse rescaling and passage to a subsequence, the limit depends only on arclength along edge $e$.}
-  {Its derivative contributes a weighted edge energy to the lower bound.}
+  {}
   {lem:tube-limit}
 \ReaderSymbol{app:poincare}{w_e}
   {Normal volume factor}{Positive function of arclength}
   {Gaussian integration in the $N-1$ normal directions gives $w_e(s)=(2\pi)^{(N-1)/2}/\sqrt{\det H_\perp(s)}$.}
-  {In the edge energy this factor is multiplied by $e^{-V(e(s))}$.}
+  {}
   {lem:tube-limit}
 \ReaderSymbol{app:poincare}{g_{e,\delta,V}}
   {Truncated edge conductance}{Positive real number}
   {Take the reciprocal of the integral of $e^{V(e(s))}/w_e(s)$ from $\delta$ to $L_e-\delta$.}
-  {Shortening the interval increases conductance. The excess over the full-edge value is bounded by a constant times $\delta^d$.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{g_{e,V}}
   {Full edge conductance}{Positive real number}
   {Integrate the resistance density $e^{V(e(s))}/w_e(s)$ along the entire arc and take the reciprocal.}
-  {Parallel arcs contribute separately to the graph energy.}
+  {}
   {lem:general-cyl}
 \ReaderSymbol{app:poincare}{\mathcal C^\delta_{\varepsilon,V}}
   {Capacity functional}{Quadratic form on vertex values}
   {Minimize the Dirichlet energy subject to the prescribed constant value on each plateau.}
-  {Dividing by $\varepsilon^{(N+1)/2}$ gives a limiting graph energy with truncated conductances.}
+  {}
   {thm:general-cap}
 \ReaderSymbol{app:poincare}{\varphi_{e,\eta}}
   {Edge interpolation}{Function of arclength}
-  {This is the one-dimensional energy minimizer between the endpoint values on the interval trimmed by $\delta+\eta$ at both ends.}
-  {Outside the trimmed interval the profile is constant. Inside it the weighted flux is constant.}
+  {The one-dimensional weighted energy minimizer with endpoints $a_i$ and $a_j$ on the interval from $\delta+\eta$ to $L_e-\delta-\eta$, extended constantly to both ends of the full arc.}
+  {}
   {thm:general-cap}
 \ReaderSymbol{app:poincare}{\mathsf T_e}
   {Fixed tube}{Closed neighbourhood of an interior arc segment}
   {The capacity upper bound uses an embedded tube of radius $\varrho_{\mathsf T}$ around the edge between the two half-cutoffs.}
-  {The tubes are chosen disjoint. Unlike the rescaled tubes their radii are fixed before the noise limit.}
+  {}
   {thm:general-cap}
 \ReaderSymbol{app:poincare}{\mathsf v}
   {Vertex observable}{Real vector indexed by the vertices}
   {The finite chain takes the value $\mathsf v_i$ at vertex $i$. The diffusion uses the lifted observable $\mathsf v_\delta$.}
-  {The proof compares the two resolvents at the same positive parameter.}
+  {}
   {thm:general}
 \ReaderSymbol{app:poincare}{f_{\varepsilon,\delta}}
   {Resolvent solution}{Function on the torus}
   {Apply $(\lambda-L_\varepsilon)^{-1}$ to the lifted vertex observable $\mathsf v_\delta$.}
-  {The generator uses accelerated time. The proof compares cylinder averages of the solution with values on the finite graph.}
+  {}
   {thm:general}
 \ReaderSymbol{app:poincare}{P^\varepsilon_t}
   {Accelerated semigroup}{Family of operators for $t\ge0$}
   {The semigroup $e^{tL_\varepsilon}$ evolves observables under the accelerated diffusion.}
-  {Its Laplace transform gives the resolvent used in the proof.}
+  {}
   {thm:general}
+
+\ReaderSymbol{sec:intro}{W_j}{Oscillator noise}{Standard Brownian motions}{The $W_j$ are independent standard Brownian motions driving the phases, with amplitude $\sqrt{2\varepsilon}$ in rescaled time.}{}{eq:sde}
+\ReaderSymbol{sec:geometry}{X}{Phase diffusion}{Process on the quotient}{The phase configuration modulo common rotation, evolving under $L_{\varepsilon,V}$.}{}{eq:generator}
+\ReaderSymbol{sec:geometry}{J_9}{All-ones matrix}{Square matrix}{Every entry is one, and the subscript gives the matrix order.}{}{sec:geometry}
+\ReaderAlias{sec:geometry}{J_9}{J_6}
+\ReaderSymbol{sec:bridge}{J_4}{All-ones matrix of order four}{Square matrix}{Every entry is one, so $J_4-I_4$ is the agreement block of the switched coupling.}{}{sec:bridge}
+\ReaderSymbol{par:arc-speed}{v}{Quotient arc speed}{Positive constant}{The norm of the derivative with respect to $\tau$ in the flat quotient metric, $2\sqrt{|S||T|/10}=\sqrt{48/5}$.}{}{eq:weight}
+\ReaderUse{sec:capacity}{par:arc-speed}{v}
+\ReaderUse{sec:poincare}{par:arc-speed}{v}
+\ReaderUse{sec:capacity}{sec:bridge}{L}
+\ReaderUse{sec:capacity}{sec:bridge}{\tau}
+\ReaderUse{sec:poincare}{sec:bridge}{\tau}
+\ReaderUse{sec:poincare}{sec:bridge}{w}
+\ReaderUse{sec:times}{sec:bridge}{w}
+\ReaderUse{sec:junction}{sec:bridge}{w}
+\ReaderUse{sec:junction}{sec:bridge}{\tau}
+\ReaderSymbol{sec:junction}{x}{Soft phase displacement}{Vector in the Hessian kernel}{Near a switched vertex, $x=Mu$ with $\sum_a u_a=0$. The kernel has dimension four and is orthogonal to the common rotation.}{}{sec:junction}
+\ReaderSymbol{sec:junction}{u}{Incidence coordinates}{Mean-zero vector with five real entries}{The unsigned incidence matrix sends this vector to the soft phase displacement $x=Mu$.}{}{sec:junction}
+\ReaderSymbol{sec:junction}{y}{Fast phase displacement}{Vector in the negative eigenspace}{The fast coordinates lie in the image of the negative spectral projection of the switched coupling. The energy Hessian equals $6I$ on this space.}{}{sec:junction}
+\ReaderSymbol{sec:junction}{Y}{Centered fast displacement}{Fast vector}{For fixed $x$, write $Y=y-y(x)$, the fast displacement measured from the local minimizer.}{}{lem:comparison}
+\ReaderSymbol{sec:junction}{\mathcal L}{Junction null lines}{Union of five lines}{The five lines in the soft phase space on which $q$ vanishes, tangent to the incident arcs through a binary vertex.}{}{lem:comparison}
+\ReaderSymbol{sec:junction}{X}{Rescaled vertex coordinates}{Soft and fast vectors}{The mass proof sets $x=\varepsilon^{1/4}X$ and $Y=\varepsilon^{1/2}Z$ around the fast minimizer.}{}{thm:mass}
+\ReaderAlias{sec:junction}{X}{Z}
+\ReaderSymbol{sec:capacity}{a}{Prescribed voltages}{Vector of six real values and its entries}{Assign $a_i$ to the whole ball about binary state $s_i$ in the capacity variational problem.}{}{eq:variational}
+\ReaderAlias{sec:capacity}{a}{a_i}
+\ReaderSymbol{sec:capacity}{s}{Arc length coordinate}{Real number in $[0,L]$}{Distance along the chosen arc from its initial vertex, related to the angle by $s=v\tau$.}{}{eq:conductances}
+\ReaderSymbol{sec:capacity}{\delta_1}{Ball radius bound}{Positive constant}{At most a quarter of the least edge length and least vertex separation, below half the injectivity radius, and small enough for all vertex stars to be straight within radius $2\delta_1$.}{}{sec:capacity}
+\ReaderSymbol{sec:times}{A}{Starting ball}{Closed vertex neighbourhood}{The ball $A_i^\delta$ about the starting vertex, where the equilibrium potential is one.}{}{sec:times}
+\ReaderSymbol{sec:times}{B}{Target balls}{Union of five closed vertex neighbourhoods}{The union of the balls about the five other vertices, where the equilibrium potential is zero.}{}{sec:times}
+\ReaderSymbol{sec:poincare}{D_{\widetilde m}}{Vertex mass matrix}{Diagonal matrix}{The diagonal entries are the biased vertex coefficients $\widetilde m_i$.}{}{eq:chain}
+\ReaderSymbol{sec:poincare}{\lambda}{Resolvent parameter}{Positive real number}{The common fixed parameter for the resolvents of the accelerated diffusion and the chain.}{}{thm:markov}
+\ReaderSymbol{sec:poincare}{\mathcal I}{Binary vertex indices}{Finite set}{The six binary states are indexed by $\{1,\ldots,6\}$.}{}{sec:poincare}
+\ReaderSymbol{sec:poincare}{\delta_f}{Fast cutoff}{Fixed positive radius}{The radius of the fast ball about the local minimizer, chosen so the fast Hessian is uniformly positive throughout the cylinder.}{}{sec:poincare}
+\ReaderSymbol{sec:general}{Q}{Vertex chain generator}{Linear map on real vertex functions}{At vertex $i$, sum $g_{e,V}(a_j-a_i)$ over all incident arcs $e=ij$ separately and divide by $m_i e^{-V(i)}$.}{}{thm:general}
+\ReaderSymbol{sec:general}{\iota_\delta}{Valley index}{Vertex label or zero}{The function equals $i$ in the cylinder at vertex $i$ and zero off the union of cylinders.}{}{thm:general}
+\ReaderSymbol{app:poincare}{Q}{Vertex chain generator}{Linear map on real vertex functions}{At vertex $i$, sum $g_{e,V}(a_j-a_i)$ over all incident arcs $e=ij$ separately and divide by $m_i e^{-V(i)}$.}{}{thm:general}
+\ReaderSymbol{app:poincare}{\iota_\delta}{Valley index}{Vertex label or zero}{The function equals $i$ in the cylinder at vertex $i$ and zero off the union of cylinders.}{}{thm:general}
+\ReaderSymbol{app:poincare}{\widetilde V}{Bias in centered coordinates}{Smooth function of the soft and fast coordinates}{The original fixed bias evaluated at $x+y(x)+Y$ in the selected vertex chart.}{}{lem:fibre}
+\ReaderSymbol{app:poincare}{\hat Y}{Rescaled normal tube coordinate}{Vector in $\mathbb R^{N-1}$}{The tube proof sets $y_\perp=\sqrt{\varepsilon_n}\hat Y$ along a sequence of diffusivities.}{}{lem:tube-limit}
+\ReaderSymbol{app:poincare}{\Theta(\delta)}{Resolvent error at fixed cutoff}{Nonnegative number}{The upper limit as $\varepsilon\downarrow0$ of $\|f_{\varepsilon,\delta}-a_{\iota_\delta}\|$ in $L^2(\mu_{\varepsilon,V})$, for a cutoff $\delta\in(0,\delta_0]$. Here $a=(\lambda-Q)^{-1}\mathsf v$ solves the chain equation, and $a_{\iota_\delta}$ equals $a_i$ on the cylinder at vertex $i$ and zero elsewhere. The proof shows that this error is zero.}{}{thm:general}
+\ReaderSymbol{app:six}{S}{Boundary supports}{Subsets of the six coordinate indices}{At a boundary point $S$ is the support of $z$ and $T$ the support of $w$. Both sets are nonempty and they are disjoint.}{}{thm:six-census}
+\ReaderAlias{app:six}{S}{T}
+\ReaderSymbol{app:six}{\hat\lambda_1(s)}{Witten saddle eigenvalue}{Negative real number}{The negative Hessian eigenvalue at saddle $s$ for the potential $\phi=E/2$, equal to half the unstable eigenvalue for $E$.}{}{app:six}
+
+\ReaderSymbol{sec:intro}{t}{Elapsed time}{Nonnegative real number}{Time for the diffusion after absorbing the pair strength into the rate unit. A chain observation at time $t$ samples the diffusion at time $\varepsilon^{-3/2}t$.}{}{eq:sde}
+\ReaderSymbol{sec:intro}{\theta}{Phase configuration}{Vector of $n$ angles modulo $2\pi$}{The entries are the $n$ oscillator phases. Simultaneous rotation leaves all phase differences unchanged.}{}{eq:sde}
+\ReaderUse{sec:geometry}{sec:intro}{\theta}
+\ReaderAlias{sec:geometry}{z_j}{z_k}
+\ReaderSymbol{app:poincare}{\Omega}{Domain in the Neumann estimate}{Connected, relatively compact open set}{Its smooth boundary has nonnegative second fundamental form with respect to the outward normal. The weighted Neumann Poincaré inequality integrates over this domain with density proportional to $e^{-W}$.}{}{lem:neumann}
+\ReaderSymbol{par:neumann}{\varrho}{Positive curvature lower bound}{Real number}{The sum of Ricci curvature and the Hessian of $W$ on the domain is bounded below by $\varrho$ times the metric. The resulting Poincaré constant is at most $1/\varrho$.}{}{lem:neumann}
+\ReaderSymbol{app:poincare}{\bar g}{Uniform truncated conductance bound}{Positive constant}{The maximum of $g_{e,\delta_0,V}$ over all arcs.}{}{thm:general}
+\ReaderSymbol{app:poincare}{\gamma_\eta(b)}{Interpolation energy error}{Nonnegative quadratic form}{Sum the squared vertex differences $(b_i-b_j)^2$ weighted by the conductance increase from cutoff $\delta$ to $\delta+\eta$.}{}{lem:profile}

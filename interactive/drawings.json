@@ -1,0 +1,27 @@
+{
+  "fig:model": {
+    "kind": "svg",
+    "number": 1,
+    "alt": "Two rows of oscillators turn through half a turn between binary states while the apex and the third row stay fixed."
+  },
+  "fig:switching": {
+    "kind": "svg",
+    "number": 2,
+    "alt": "Simulated valley changes, agreement over time and the fraction of samples outside the overlap sets compared with predictions."
+  },
+  "fig:tube": {
+    "kind": "svg",
+    "number": 3,
+    "alt": "Transverse volume grows towards both ends of the arc while resistance density peaks at its midpoint."
+  },
+  "fig:quartic": {
+    "kind": "svg",
+    "number": 4,
+    "alt": "An infinite-area planar slice of the quartic beside a sketch of three shrinking transverse widths in four dimensions."
+  },
+  "fig:landscapes": {
+    "kind": "svg",
+    "number": 5,
+    "alt": "Twenty isolated minima for six oscillators beside six junctions joined by thirty flat arcs for ten oscillators."
+  }
+}
